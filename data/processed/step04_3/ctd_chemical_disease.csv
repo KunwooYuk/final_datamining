@@ -1,0 +1,1015 @@
+﻿query_entity,# Input,ChemicalName,ChemicalID,CasRN,DiseaseName,DiseaseID,DiseaseCategories,OmimIDs,PubMedIDs,DirectEvidence
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,Ataxia,MESH:D001259,Nervous system disease|Signs and symptoms,,10215643|25979765,marker/mechanism
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,Catalepsy,MESH:D002375,Nervous system disease|Signs and symptoms,,1685250|18446324,marker/mechanism|therapeutic
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,"Disease Models, Animal",MESH:D004195,Animal disease,,28648819,marker/mechanism
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,Essential Tremor,MESH:D020329,Nervous system disease,,19497322,therapeutic
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,Hyperkinesis,MESH:D006948,Nervous system disease|Signs and symptoms,,11489455|15381829|15610175|16949622|17085854|17434465|18482774|19059234|19098162|9700749,marker/mechanism
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,Learning Disabilities,MESH:D007859,Mental disorder|Nervous system disease|Signs and symptoms,,15645224|19245799,marker/mechanism
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,Nerve Degeneration,MESH:D009410,Pathology (process),,7795658,marker/mechanism
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,Phencyclidine Abuse,MESH:D010623,Mental disorder|Substance-related disorder,,17205118,marker/mechanism
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,"Psychoses, Substance-Induced",MESH:D011605,Mental disorder|Poisoning|Substance-related disorder,,10840127|12680739|18720672|6112883|7795658|9179395,marker/mechanism
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,Schizophrenia,MESH:D012559,Mental disorder,,10840127|18751516|20659557|28648819|29037473,marker/mechanism
+PCP,phencyclidine,Phencyclidine,D010622,77-10-1,Seizures,MESH:D012640,Nervous system disease|Signs and symptoms,,10215643|1847729|2558775|2788249,marker/mechanism|therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Abdomen, Acute",MESH:D000006,Signs and symptoms,,20013613,therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Abdominal Pain,MESH:D015746,Signs and symptoms,,12480020|15700151|18274186|19758501|19761732|9808133,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Abnormalities, Drug-Induced",MESH:D000014,Congenital abnormality,,10560774|10775076|10804054|11408096|14745934|16143741|16686379|17162495|2276252|7513757|7945904|8194290|9650642,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Abnormalities, Multiple",MESH:D000015,Congenital abnormality,,14745934,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Abortion, Spontaneous",MESH:D000022,Pregnancy complication,,1495535|16355064,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Abruptio Placentae,MESH:D000037,Pregnancy complication,,11489591|1495535|2038082|2742283|3537786|6846442|7555128,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Accelerated Idioventricular Rhythm,MESH:D016170,Cardiovascular disease|Pathology (process),,12232568,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Acid-Base Imbalance,MESH:D000137,Metabolic disease,,10452435,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Acidosis,MESH:D000138,Metabolic disease,,11284850|11590577|19062679|20357395,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Acute Coronary Syndrome,MESH:D054058,Cardiovascular disease,,10958127|11423825|11423826|11684250|16521662|17488862|17826394|17956961|18072128|18338668|19231323|19371914|20133495|20206876,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Acute Kidney Injury,MESH:D058186,Urogenital disease (female)|Urogenital disease (male),,10095180|10570114|10745478|11147017|11155017|11217644|11391224|11792999|11971848|12218880|14658178|15104930|15335299|16523435|17338430|18081441|18590504|18946498|2076148|2228713|2272809|2772692|2913784|7944088|8191618|8465100,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Adrenal Insufficiency,MESH:D000309,Endocrine system disease,,16033719,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Agoraphobia,MESH:D000379,Mental disorder,,8896786,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Agranulocytosis,MESH:D000380,Blood disease,,19153405,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,AIDS Dementia Complex,MESH:D015526,Immune system disease|Infection|Mental disorder|Nervous system disease|Viral disease,,11519485,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Akathisia, Drug-Induced",MESH:D017109,Drug-related side effect|Nervous system disease|Poisoning|Signs and symptoms,,10452435|2878216,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Alopecia,MESH:D000505,Pathology (anatomical condition)|Skin disease,,9027629,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Alveolitis, Extrinsic Allergic",MESH:D000542,Immune system disease|Respiratory tract disease,,15483504,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Anaphylaxis,MESH:D000707,Immune system disease,,10425061,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Anemia,MESH:D000740,Blood disease,,10490887,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Anemia, Hemolytic",MESH:D000743,Blood disease,,8766259,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Anemia, Iron-Deficiency",MESH:D018798,Blood disease|Metabolic disease,,14767350,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Aneurysm,MESH:D000783,Cardiovascular disease,,2525157,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Aneurysm, Ruptured",MESH:D017542,Cardiovascular disease,,10807237|12764233|16174948|18312093|7483634|8474641|9182220,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Angina Pectoris,MESH:D000787,Cardiovascular disease|Signs and symptoms,,10910367|15688670|20206876|3976533|8517415,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Angina, Unstable",MESH:D000789,Cardiovascular disease|Signs and symptoms,,11054201,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Angioedema,MESH:D000799,Cardiovascular disease|Immune system disease|Skin disease,,10425061|12381286|18627807,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Anisocoria,MESH:D015875,Eye disease|Nervous system disease|Signs and symptoms,,10499761|2310339|7783812,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Anterior Spinal Artery Syndrome,MESH:D020759,Cardiovascular disease|Nervous system disease,,3399066,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Anterior Wall Myocardial Infarction,MESH:D056988,Cardiovascular disease|Pathology (process),,17883598|17961982,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Anti-Glomerular Basement Membrane Disease,MESH:D019867,Immune system disease|Respiratory tract disease|Urogenital disease (female)|Urogenital disease (male),,10095180|17915623,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Antisocial Personality Disorder,MESH:D000987,Mental disorder,,10360122,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Anuria,MESH:D001002,Urogenital disease (female)|Urogenital disease (male),,1870807|8191618,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Anxiety Disorders,MESH:D001008,Mental disorder,,12409990|12445702|15338105|1584846|16597571|17064759|17150310|17405756|18045627|18083142|18502317|18690112|19653786|19830839|20226229|20412821|20459657|21108959|2770423|3963255|7555128|7663321|7796157|8021807|8514313|9543646,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Aortic Aneurysm,MESH:D001014,Cardiovascular disease,,10069205|10631230|11484694|11928942|12218880|1462931|1491155|15013162|15688670|17251638|17826394|18054711|19129148|2805854|7658692|7774343|8237030|8969594,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Aortic Diseases,MESH:D001018,Cardiovascular disease,,10347264|11678260|12940616|1444754,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Aortic Dissection,MESH:D000784,Cardiovascular disease,,10069205|10631230|11484694|11485859|11928942|12218880|12677286|12783633|1462931|1491155|15013162|15688670|15696837|17251638|17826227|17826394|18054711|19129148|19850267|2805854|7658692|7774343|8237030|8969594,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Aortic Rupture,MESH:D001019,Cardiovascular disease|Wounds and injuries,,1615817|18842920|20513064|3537786,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Aphasia,MESH:D001037,Nervous system disease|Signs and symptoms,,18839005|8650587,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Apnea,MESH:D001049,Respiratory tract disease|Signs and symptoms,,11349507|11930524|2636852|8530250,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Arrhythmias, Cardiac",MESH:D001145,Cardiovascular disease|Pathology (process),,10452435|10598131|10854839|10910367|11111834|11185973|11505892|11792999|12218880|12783633|1462931|15688670|16227066|16355064|16836708|1750225|17695951|18338668|18815938|19463023|20513064|20865684|2304922|2315267|3187482|3537786|7555128|7614278|7627047|7774343|7983233|8322919|8447884|8539739|8987970|9718092|9806222,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Arterial Occlusive Diseases,MESH:D001157,Cardiovascular disease,,10696649|14504335|16426803|17357385|19238875,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Arteriosclerosis,MESH:D001161,Cardiovascular disease,,10069205|9181276,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Arthralgia,MESH:D018771,Musculoskeletal disease|Signs and symptoms,,8834352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Arthritis,MESH:D001168,Musculoskeletal disease,,8834352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Asthma,MESH:D001249,Immune system disease|Respiratory tract disease,,10425061|12218880,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Ataxia,MESH:D001259,Nervous system disease|Signs and symptoms,,11043990|11732755|11812504|7614300|8134208,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Atherosclerosis,MESH:D050197,Cardiovascular disease,,11526352|14975565|16697335|18813882|1929028|8289850|9181711,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Athetosis,MESH:D001264,Nervous system disease|Signs and symptoms,,16756911,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Atresia of small intestine,MESH:C538260,Congenital abnormality|Digestive system disease,,2742283,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Atrial Fibrillation,MESH:D001281,Cardiovascular disease|Pathology (process),,1542908|8447884,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Atrial Flutter,MESH:D001282,Cardiovascular disease|Pathology (process),,20025555,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Atrioventricular Block,MESH:D054537,Cardiovascular disease|Pathology (process),,1615817|17847059|19543086|9918576,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Atrophy,MESH:D001284,Pathology (anatomical condition),,10762735|17299505|18801475|1985292,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Attention Deficit Disorder with Hyperactivity,MESH:D001289,Mental disorder,,11792524|15646857|15939203|17671965|8407743,marker/mechanism|therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Auditory Perceptual Disorders,MESH:D001308,Ear-nose-throat disease|Mental disorder|Nervous system disease|Signs and symptoms,,10578459,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Autoimmune Diseases,MESH:D001327,Immune system disease,,11891282,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Autonomic Nervous System Diseases,MESH:D001342,Nervous system disease,,17380506,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Basal Ganglia Cerebrovascular Disease,MESH:D020144,Cardiovascular disease|Nervous system disease,,2297153,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Basal Ganglia Diseases,MESH:D001480,Nervous system disease,,8422092,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Basal Ganglia Hemorrhage,MESH:D020145,Cardiovascular disease|Nervous system disease|Pathology (process),,7801738,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Bipolar Disorder,MESH:D001714,Mental disorder,,1486093|1816700,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Birth Weight,MESH:D001724,Signs and symptoms,,15280134|18782407|2911419,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Blindness,MESH:D001766,Eye disease|Nervous system disease|Signs and symptoms,,12196670|19458577,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Blood Platelet Disorders,MESH:D001791,Blood disease,,10814631|12935600,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Bone Diseases,MESH:D001847,Musculoskeletal disease,,15929586|9467464,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Bone Resorption,MESH:D001862,Musculoskeletal disease,,16160570,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Botulism,MESH:D001906,Infection|Nervous system disease|Poisoning,,16886143,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Bradycardia,MESH:D001919,Cardiovascular disease|Pathology (process),,10631230|1527734|1615817|17349445|19800183|2213551|652837|7748052|7776599|8906772|9806222,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Brain Damage, Chronic",MESH:D001925,Nervous system disease|Pathology (process),,17299505|17554526|1985292|20064697,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Brain Diseases,MESH:D001927,Nervous system disease,,10762735|11425091|11822992|12022962|12880835|12913994|1750054|18292230|18801475|18941515|19834288|2141159|7930401|9668407,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Brain Edema,MESH:D001929,Nervous system disease,,14531175|9242352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Brain Injuries,MESH:D001930,Nervous system disease|Wounds and injuries,,11853120|12425888|15541319|17202543|17618415|17904770|19217266|7554304,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Brain Ischemia,MESH:D002545,Cardiovascular disease|Nervous system disease,,10765060|11481148|12935600|1420262|16426803|17895173|1866000|19681452|8880753|9543650,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Brain Stem Infarctions,MESH:D020526,Cardiovascular disease|Nervous system disease|Pathology (process),,18365781|2927656,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Bronchial Diseases,MESH:D001982,Respiratory tract disease,,8834352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Bronchial Hyperreactivity,MESH:D016535,Respiratory tract disease,,11948057,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Bronchial Spasm,MESH:D001986,Respiratory tract disease,,10425061|15483504,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Bronchiolitis Obliterans,MESH:D001989,Respiratory tract disease,,15483504,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Brown-Sequard Syndrome,MESH:D018437,Nervous system disease|Signs and symptoms,,11940710,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Bundle-Branch Block,MESH:D002037,Cardiovascular disease|Pathology (process),,10943241|11590577|1601297|16290291|16324590,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Cardiac Complexes, Premature",MESH:D005117,Cardiovascular disease|Pathology (process),,7519976,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cardiomegaly,MESH:D006332,Cardiovascular disease|Pathology (anatomical condition),,16144174|2911419,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cardiomyopathies,MESH:D009202,Cardiovascular disease,,10620750|10631230|11385188|11412628|12783633|12783741|15013162|16227066|16376443|17251638|1749414|19575088|20513064|7555128|9181711,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Cardiomyopathy, Dilated",MESH:D002311,Cardiovascular disease|Genetic disease (inborn),,10069205|11377647|15688670|17482989|17868884|18202230|1926265|19463023|20109599|3766598|7750342|8327745|8465736,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cardiovascular Diseases,MESH:D002318,Cardiovascular disease,,10672977|11064182|12170539|12186111|12576134|12913994|15258626|15795348|16542120|20443920|2141159|2234552|2659563|8245693|8262687|8340700,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Carotid Artery, Internal, Dissection",MESH:D020215,Cardiovascular disease|Nervous system disease|Wounds and injuries,,16426803|19655286,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Catalepsy,MESH:D002375,Nervous system disease|Signs and symptoms,,572056,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Catatonia,MESH:D002389,Nervous system disease|Signs and symptoms,,9812136,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cellulitis,MESH:D002481,Connective tissue disease|Infection|Pathology (process),,2913784|9467464,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Central Nervous System Cysts,MESH:D020863,Cancer|Congenital abnormality|Nervous system disease,,7945904,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Central Nervous System Diseases,MESH:D002493,Nervous system disease,,10327904|11930524|15541849|3537786,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cerebellar Diseases,MESH:D002526,Nervous system disease,,11252123,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cerebral Hemorrhage,MESH:D002543,Cardiovascular disease|Nervous system disease|Pathology (process),,10069205|10696649|10815846|11456006|12218880|12762548|12935600|1420262|1545905|15756411|1623099|1745445|1866000|1957258|20444626|20456585|2320771|2492650|2673163|2679587|2742464|3376742|7483634|7513757|7555128|7801738|8650587|9173019|9182220|9195892,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cerebral Infarction,MESH:D002544,Cardiovascular disease|Nervous system disease|Pathology (process),,10079695|10435258|10696649|11110558|16227066|17216725|1866000|1926265|2297153|2673163|2742283|3950828|7555128|7801738|7886536|8650587,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cerebrovascular Disorders,MESH:D002561,Cardiovascular disease|Nervous system disease,,10331113|11505892|12167555|12629538|12935600|14660005|17578707|2314626|3537786|8452605|8589732|8987970|9413348|9459471,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Chemical and Drug Induced Liver Injury,MESH:D056486,Digestive system disease|Drug-related side effect|Poisoning,,10858171|11368239|12133232|12224146|1471229|15713768|19067679|22008538|2228713|2735952|2886651|30393195|8277979,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Chest Pain,MESH:D002637,Signs and symptoms,,10051900|10339678|10505926|10866328|10910367|10958126|10958127|11423811|11484694|11727696|12082066|12120823|12218880|12443032|12554033|12563578|12571258|12695388|14619364|1542908|15498629|15776696|16029829|1615817|16199339|1620184|16326260|16567228|17551964|17668343|17713317|18022495|18091405|18275443|1854111|18722724|18824277|19081702|19127137|19505405|19655282|19748792|2039098|20498415|20513064|20584958|20700660|20804698|2221513|2251988|2316468|3045382|6727939|7492034|7555128|7614278|7658692|7774343|7856537|8007032|8020262|8187689|8506886|8969996|9247556|9330842|9404801,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Child Behavior Disorders,MESH:D002653,Mental disorder,,15144490|15734269|15734270|16802901|17272597|19695324|19822596|8407743,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Chills,MESH:D023341,Signs and symptoms,,2076148,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Chorea,MESH:D002819,Nervous system disease|Signs and symptoms,,16756911|9754849,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Chromosome Aberrations,MESH:D002869,Pathology (process),,18079037,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Churg-Strauss Syndrome,MESH:D015267,Cardiovascular disease|Immune system disease|Lymphatic disease|Skin disease,,8834352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cleft Lip,MESH:D002971,Congenital abnormality|Mouth disease,,12854855,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cleft Palate,MESH:D002972,Congenital abnormality|Mouth disease|Musculoskeletal disease,,12854855,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cluster Headache,MESH:D003027,Nervous system disease,,10982945|11887017|1469948,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cocaine-Related Disorders,MESH:D019970,Mental disorder|Substance-related disorder,,10023610|10063490|10069205|10080053|10100840|10217549|10217557|10229058|10327424|10327427|10362309|10365197|10395167|10403027|10415704|10415705|10415707|10416739|10418781|10425061|10432116|10432477|10435406|10435411|10437993|10448878|10472516|10485969|10491482|10499761|10516337|10533991|10553755|10598213|10608102|10618047|10633497|10639687|10640298|10653210|10661674|10663416|10708323|10709961|10710173|10713411|10718163|10788762|10799668|10804227|10812287|10821445|10852355|10862808|10867305|10871003|10877109|10880696|10880704|10891628|10911926|10933341|10938303|10940543|10943241|10958077|10958121|10963982|10971643|10995858|11005179|11006959|11027923|11032893|11043651|11057515|11058476|11072100|11097986|11102497|11110994|11124402|11130157|11137283|11147017|11155786|11172061|11173169|11177471|11182539|11203889|11229995|11239908|11249586|11267634|11270508|11270509|11275000|11282686|11311927|11314676|11325394|11331147|11345964|11376920|11377925|11385572|11441423|11449260|11454414|11457434|11458534|11466456|11484694|11485859|11496155|11498721|11519628|11522463|11522464|11534540|11543991|11561070|11569568|11602661|11605092|11687168|11714455|11718321|11742147|11750770|11754709|11772473|11790403|11793422|11794579|11797056|11797060|11826141|11850056|11852027|11862373|11882001|11889649|11900622|11900816|11913063|11916368|11919663|11943825|11955460|11981223|11984441|12021825|12022962|12033655|12042199|12057823|12062461|12062775|12084142|12110995|12117574|12122043|12122083|12122313|12127466|12137929|12147974|12151042|12177564|12186111|12193198|12196670|12199175|12224146|12363403|12369736|12374921|12377391|12393226|12394416|12409990|12422990|12427861|12436114|12445702|12464446|12501110|12505801|12511956|12519101|12525959|12530415|12552220|12554033|12559108|12574402|12589386|12633129|12681530|12687000|12696744|12716959|12716962|12721372|12755456|12797925|12801223|12807430|12873248|12906347|12930145|12931970|12937043|12940134|12944513|12957343|12960878|1311455|14531175|14568033|14580932|14608241|14614084|1462931|14644470|14662608|14684458|14684476|14691264|14725635|14735136|14744174|14754771|14766439|14766440|14767633|14872204|1488036|1488037|15010698|15056481|15061316|15064914|15064918|15083257|15087244|15093855|15122957|15135161|15140200|15219681|15223093|15223299|15245499|15254092|15295023|15303416|15310906|15318330|15343067|15349029|15355331|15369570|15457464|15496303|15545022|15581127|15590917|15659224|15659593|15664692|15672273|15696327|15698899|15708297|15730347|15730351|15734270|15738319|15761112|15789087|15804873|15820419|15837586|1584846|15856078|15857718|15857876|15864074|15866561|15869498|15904719|15919577|15920500|15941493|15950784|15956993|15960570|15966757|15975729|16000629|16005579|16012280|1601297|16026480|16034440|16052248|16075286|16085366|16088949|16123743|16125318|16132061|16139885|16144747|16157230|1615817|16160708|16163523|16175403|1620184|16237382|16272961|16290964|16309631|16326260|16339038|16369835|16414242|16415698|16426478|16458599|16461866|16463605|16473939|16482089|16495937|16520439|16571766|16575427|16581186|16586086|16586151|16597571|16627303|16631323|16671433|16678245|16725282|16738229|16756418|16759341|16765386|16777090|16777145|16780809|16802901|16806092|1683859|16893609|16914679|16914955|16935692|16938279|16952156|16956595|16956698|16956865|16966192|16998418|17001283|17004936|17009060|17064759|17067572|17071819|17079024|17080501|17098729|17110052|17150264|17150310|17156389|17157269|17161392|17202543|17205118|17208657|17220538|17236790|17240083|17276626|17291490|17291573|1729425|17314673|17316157|17318506|17335644|17347848|17360010|17360297|17367959|17369983|17380506|17396246|17403464|17469929|17487224|17505018|17509084|17513029|17514480|17524460|17558499|17559417|17565892|17568397|17568399|17573077|17589830|17596442|17601982|17604891|17609678|17610868|17618281|17621646|17622340|17623047|17650119|17650535|17652583|17661196|17664051|17668348|17669508|17678508|17680995|17686047|17687547|17689506|17706887|17707520|17719727|17720593|17761572|17765877|17851536|17879088|17895914|17895916|17898221|17898226|17900777|17904770|17917719|17920248|17924778|17924779|17931408|17956961|17957218|17974718|17988634|17989775|18045627|18059435|18072128|18092651|18096561|18164822|18164886|18165165|18176854|18195477|18214724|18255035|18265959|18266554|18278040|18281796|1828708|18293236|18321801|18322084|18332677|18338668|18361437|18378407|1839178|18418365|18421441|18425847|18455710|18455875|18464951|18469381|18489020|1854111|18550291|18566976|18584153|18588533|18604521|18604522|18639867|18640911|18685831|18690112|18691612|18692088|18696374|18701074|18716023|18729682|18769473|18775054|18784203|18790706|18813772|18848829|18855244|18855824|18926645|18940048|18940597|18948136|18956528|18977603|18985323|18990547|18992788|18998113|19036973|19058926|19063928|19066856|19077120|19131723|19170441|19192861|19210040|19217379|19222986|19228996|19255376|1926265|19268677|19303486|19303723|19306440|19321768|19328817|19331461|19331462|19339610|19349312|19375236|19379771|19419427|19423244|19436996|19439595|19560290|19578729|19597494|19606084|19650818|19652955|19656173|19695324|19696658|19698738|19710369|19712099|19718540|19744182|19747933|19777216|19798482|19805702|19819485|19826190|19836169|19850267|19859697|19860803|1986094|1986097|19874151|19879859|19879927|19996296|20006974|20007413|20034014|20043431|20053903|20053911|20056891|20104651|2014477|20169577|20226229|2033185|20340176|2036481|20383415|2039098|20393457|20412821|20456009|20494337|20520288|20520599|20526586|20534846|20570051|20576893|20580733|20631994|20676364|20692647|20723251|20736014|20802985|20810894|20823246|20826313|20840845|20849793|20886038|20932851|20939643|20947769|21038934|21084602|21108959|21186707|21345102|2221513|22438930|22803793|2310339|2333406|2343839|23800218|2400545|24015828|25814464|2636852|26558777|27053203|27422367|2742283|2770423|2790454|28194001|2911419|2916547|30158054|30483076|31941717|3226190|3364339|3766598|3785295|3963255|3976533|6727939|7497030|7554304|7587975|7658692|7824548|7856537|7913451|7930402|8021807|8224115|8229755|8237030|8327745|8407743|8422092|8451480|8516418|8539739|8774061|8896786|8969594|9095340|9181276|9215883|9274943|9331482|9377910|9384844|9412525|9414012|9433350|9440158|9457145|9467464|9467765|9468736|9513631|9527502|9543646|9584968|9588488|9598218|9621905|9628710|9643462|9643465|9668665|9715356|9732375|9735588|9738609|9741939|9754849|9765157|9788003|9808133|9822801|9824469|9832960|9833211|9835076|9840253|9862770|9892292,marker/mechanism|therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cognition Disorders,MESH:D003072,Mental disorder,,10395167|10440013|10826040|10881254|10959532|11711247|11831501|15095563|15161895|15517061|15561451|15903150|15956868|15970730|16019965|16320435|17196732|17299505|17582746|17650535|17765877|18096561|18161649|18305460|18555537|18571546|18605824|18781429|19037812|19135471|19263559|19513699|19557181|19578729|19901826|20661285|20823246|2092214|23800218|7511139|7623735|7689727|8589732|9347062|9597365|9989019,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Colitis, Ischemic",MESH:D017091,Cardiovascular disease|Digestive system disease,,10425576|11005354|12194690|1493892|15013162|9548055,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Colonic Diseases,MESH:D003108,Digestive system disease,,16570192,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Color Vision Defects,MESH:D003117,Eye disease|Nervous system disease|Signs and symptoms,,19787615,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Coma,MESH:D003128,Nervous system disease|Signs and symptoms,,10766697|11054142|16104118|20531038|20565405,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Compartment Syndromes,MESH:D003161,Cardiovascular disease|Musculoskeletal disease,,14658178|16355064|2710269,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Confusion,MESH:D003221,Nervous system disease|Signs and symptoms,,17566008,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Constriction, Pathologic",MESH:D003251,Pathology (anatomical condition),,8834352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Coronary Aneurysm,MESH:D003323,Cardiovascular disease,,11485859|12677286|15883217|19850267,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Coronary Artery Disease,MESH:D003324,Cardiovascular disease,,10631230|10751776|11385188|12714198|1444754|15688670|16697335|17251638|19543086|19803679|2033185|3532791|7750342|7856537|8289850|8465736|9696183,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Coronary Disease,MESH:D003327,Cardiovascular disease,,10758979|11526352|12356410|12913405|1643952|7515998|8269221|9181711,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Coronary Occlusion,MESH:D054059,Cardiovascular disease,,16243122|3349515|3754719,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Coronary Stenosis,MESH:D023921,Cardiovascular disease,,2251988|3592445|8184302,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Coronary Thrombosis,MESH:D003328,Cardiovascular disease,,11526352|15084542|15204172|15301905|16243122|17584570|1929028|2014477|2033185|20723251|3592445|3754719|7750342|8941196|9118729|9181711|9671850,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Coronary Vasospasm,MESH:D003329,Cardiovascular disease,,10745478|11386379|12369442|12885998|1586432|1750225|17583376|1869981|1929028|2014477|2033185|20865684|2333406|2774060|3354475|3754719|6727939|7750342|8327809|8511251|9085987,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cough,MESH:D003371,Respiratory tract disease|Signs and symptoms,,2913784|7630845|9404801,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cranial Nerve Diseases,MESH:D003389,Nervous system disease,,12635524|20304337,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cryoglobulinemia,MESH:D003449,Blood disease|Cardiovascular disease|Immune system disease|Skin disease,,11122051,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cystitis,MESH:D003556,Urogenital disease (female)|Urogenital disease (male),,14643836,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Cysts,MESH:D003560,Cancer|Pathology (anatomical condition),,10229608|11425091,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Death, Sudden",MESH:D003645,Pathology (process),,11054142|1462931|16144174|1615817|19785904|19822180|20010287|20071326|20513064|2742464|2757711|3187482|3785295|8074116|8465736|8988571|9707620,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Death, Sudden, Cardiac",MESH:D016757,Cardiovascular disease|Pathology (process),,10598131|10631230|11789664|12232568|12783633|15688670|16836708|17251638|1750225|17826394|1919384|19463023|2033185|2915599|7202510|7555128|7983233|9274943,marker/mechanism|therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Deglutition Disorders,MESH:D003680,Digestive system disease|Ear-nose-throat disease,,11704715,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Delirium,MESH:D003693,Mental disorder|Nervous system disease|Signs and symptoms,,11284850|12064476|16033719|19785904|2590695|7555128|8074116|8134208|8768172|8988571,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Demyelinating Diseases,MESH:D003711,Nervous system disease,,17321725,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Depressive Disorder,MESH:D003866,Mental disorder,,10484960|10815846|11906804|12691787|12726795|15805324|15925122|18045627|1821227|19263559|20226229|20736014|3968551|7555128|8407743,marker/mechanism|therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Developmental Disabilities,MESH:D002658,Mental disorder,,10826040|10972249|11434821|18381539|7513757|7689727|8746551,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Diabetes Insipidus,MESH:D003919,Endocrine system disease|Urogenital disease (female)|Urogenital disease (male),,16033719,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Diarrhea,MESH:D003967,Signs and symptoms,,17405756|2913784,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Disease Models, Animal",MESH:D004195,Animal disease,,11574943|18948136|7930401,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Disorders of Excessive Somnolence,MESH:D006970,Mental disorder|Nervous system disease,,15925122|7662059,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Disruptive, Impulse Control, and Conduct Disorders",MESH:D007174,Mental disorder,,18539927|18640911,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Disseminated Intravascular Coagulation,MESH:D004211,Blood disease,,11971848,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Dizziness,MESH:D004244,Signs and symptoms,,11484694|8134208,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Drug Eruptions,MESH:D003875,Drug-related side effect|Skin disease,,10425061|19087813,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Drug-Related Side Effects and Adverse Reactions,MESH:D064420,Drug-related side effect,,18784203,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Dyskinesia, Drug-Induced",MESH:D004409,Drug-related side effect|Nervous system disease|Poisoning|Signs and symptoms,,10371652|11519485|11673615|12523489|8982660|9832955,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Dyspnea,MESH:D004417,Respiratory tract disease|Signs and symptoms,,1620184|7614278,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Dystonia,MESH:D004421,Nervous system disease|Signs and symptoms,,17484950|1922815|2330125|2739932|3348262|7546010|7990989|9541156,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Edema,MESH:D004487,Signs and symptoms,,10425576|12772079|1565445|1870807|19758501|6742732|8059426|9610997,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Embryo Loss,MESH:D020964,Pathology (process)|Pregnancy complication,,18079037,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Emphysema,MESH:D004646,Pathology (process),,11758511,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Encephalomalacia,MESH:D004678,Nervous system disease,,8515225,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Encephalomyelitis, Acute Disseminated",MESH:D004673,Immune system disease|Nervous system disease|Pathology (process),,17288929,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Encephalomyelitis, Autoimmune, Experimental",MESH:D004681,Immune system disease|Nervous system disease,,17884951,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Endarteritis,MESH:D004692,Cardiovascular disease,,6742732,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Endocarditis,MESH:D004696,Cardiovascular disease,,12147974|12218880|1462931|20513064|7750342|7774343|9181711|9644964,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Endophthalmitis,MESH:D009877,Eye disease|Infection,,18090965,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Enteritis,MESH:D004751,Digestive system disease,,19758501,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Enterocolitis,MESH:D004760,Digestive system disease,,16228819,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Epilepsy, Tonic-Clonic",MESH:D004830,Nervous system disease,,1610031|3132066|9272670,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Epistaxis,MESH:D004844,Ear-nose-throat disease|Pathology (process)|Respiratory tract disease|Signs and symptoms,,11704715|1586432|18830903|2909232,marker/mechanism|therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Erectile Dysfunction,MESH:D007172,Mental disorder|Urogenital disease (male),,10928957|17420086|17420087,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Exanthema,MESH:D005076,Skin disease,,20506546|8834352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Exophthalmos,MESH:D005094,Eye disease,,19458577,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Eye Abnormalities,MESH:D005124,Congenital abnormality|Eye disease,,1565445,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Eye Diseases,MESH:D005128,Eye disease,,14662608,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Eye Hemorrhage,MESH:D005130,Eye disease|Pathology (process)|Signs and symptoms,,17488469,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Eyelid Diseases,MESH:D005141,Eye disease,,1565445,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Facial Injuries,MESH:D005151,Nervous system disease|Wounds and injuries,,12029282|12940134|18165165|18555000,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Facial Pain,MESH:D005157,Signs and symptoms,,11913063,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Fatigue,MESH:D005221,Signs and symptoms,,15925122,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Fetal Diseases,MESH:D005315,Fetal disease|Pregnancy complication,,10775076|11943500|1464255|1870807|1957258|7945904|8059426|8262687,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Fetal Distress,MESH:D005316,Signs and symptoms,,10786976,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Fetal Growth Retardation,MESH:D005317,Fetal disease|Pathology (process)|Pregnancy complication,,10909947|11731653|12423853|15541849|2392777|2748245|2756964|7930401|8041492|8499039|9917443,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Fever,MESH:D005334,Signs and symptoms,,11185973|11252123|11913063|12044126|17042991|1838195|18719317|19030648|2025483|2772692|2913784|3173196|3537786|8134208|8834352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Fibromuscular Dysplasia,MESH:D005352,Cardiovascular disease,,17868884,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Fibrosis,MESH:D005355,Pathology (process),,16144174|17720593|19067679|8125204|8224115|9242352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Finger Injuries,MESH:D005383,Wounds and injuries,,11642523,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Fistula,MESH:D005402,Pathology (anatomical condition),,10224723,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Flank Pain,MESH:D021501,Signs and symptoms,,17533030,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Gastroenteritis,MESH:D005759,Digestive system disease,,9808133,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Gastrointestinal Hemorrhage,MESH:D006471,Digestive system disease|Pathology (process),,10425576|12480020|1870807|19718540|20010287|9810535,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Gastroschisis,MESH:D020139,Congenital abnormality|Musculoskeletal disease|Pathology (anatomical condition),,7945904,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Gingival Diseases,MESH:D005882,Mouth disease,,15646684|18408681,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Gingival Recession,MESH:D005889,Mouth disease,,16160570,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Granuloma,MESH:D006099,Lymphatic disease|Pathology (process),,12180747,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Granuloma, Foreign-Body",MESH:D015745,Pathology (process)|Wounds and injuries,,15235787,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Granuloma, Lethal Midline",MESH:D006103,Ear-nose-throat disease|Respiratory tract disease,,19747317,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Granulomatosis with Polyangiitis,MESH:D014890,Cardiovascular disease|Immune system disease|Respiratory tract disease|Skin disease,,19002345,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Growth Disorders,MESH:D006130,Pathology (process),,11943500|16298510|17893189,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hallucinations,MESH:D006212,Nervous system disease|Signs and symptoms,,11054142|15894433|17196067|1752853|18393050|1880755,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Headache,MESH:D006261,Signs and symptoms,,1927636|6743055|7555128|7630845|8650587,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hearing Disorders,MESH:D006311,Ear-nose-throat disease|Nervous system disease|Signs and symptoms,,11063784|14754949|7523082,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hearing Loss,MESH:D034381,Ear-nose-throat disease|Nervous system disease|Signs and symptoms,,17993909,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hearing Loss, Bilateral",MESH:D006312,Ear-nose-throat disease|Nervous system disease|Signs and symptoms,,19253779|19806646,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hearing Loss, Sensorineural",MESH:D006319,Ear-nose-throat disease|Nervous system disease|Signs and symptoms,,1882346|19253779|19806646|3192362,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hearing Loss, Sudden",MESH:D003639,Ear-nose-throat disease|Nervous system disease|Signs and symptoms,,18620828|19806646,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Heart Arrest,MESH:D006323,Cardiovascular disease,,10069205|10452435|11590577|11971848|15475793|15774410|18036703|19933255|20357395|20565405|3354475|3754719|7776599|8515225|9718092|9806222|9918576,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Heart Defects, Congenital",MESH:D006330,Cardiovascular disease|Congenital abnormality,,11349507|1986094|1986097|2014477,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Heart Diseases,MESH:D006331,Cardiovascular disease,,11794231|11930524|15336802|16144174|16563922|1671228|17217956|1729425|17720593|19067679|19704103|20566328|3537786|7515998|8125204|8224115|8227824|8854579|8966408,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Heart Failure,MESH:D006333,Cardiovascular disease,,18336935|19463023|19575088|3766598|7614278|7748052|7774343|8906772,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Heart Rupture, Post-Infarction",MESH:D006342,Cardiovascular disease,,1469169,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Heart Septal Defects, Atrial",MESH:D006344,Cardiovascular disease|Congenital abnormality,,2911419,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Heart Septal Defects, Ventricular",MESH:D006345,Cardiovascular disease|Congenital abnormality,,2911419,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Heart Valve Diseases,MESH:D006349,Cardiovascular disease,,12147974|14719313|2805854,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Heat Stroke,MESH:D018883,Wounds and injuries,,12190212,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Helicobacter Infections,MESH:D016481,Infection,,11100087,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hematoma,MESH:D006406,Pathology (process),,11678260|14587061|16570192|8650587,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hematoma, Epidural, Spinal",MESH:D046748,Pathology (process),,8179749,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hematoma, Subdural",MESH:D006408,Cardiovascular disease|Nervous system disease|Pathology (process)|Wounds and injuries,,20531038,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hematoma, Subdural, Acute",MESH:D020199,Cardiovascular disease|Nervous system disease|Pathology (process)|Wounds and injuries,,10955678,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hematuria,MESH:D006417,Pathology (process)|Urogenital disease (female)|Urogenital disease (male),,2076148,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hemolytic-Uremic Syndrome,MESH:D006463,Blood disease|Urogenital disease (female)|Urogenital disease (male),,7679450,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hemoperitoneum,MESH:D006465,Digestive system disease|Pathology (process),,18274186,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hemorrhage,MESH:D006470,Pathology (process),,15483504|16158539|18274186|18782407|2314626|8059425|8059426|8941196|9610997,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hepatic Encephalopathy,MESH:D006501,Digestive system disease|Metabolic disease|Nervous system disease,,10896028,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Heroin Dependence,MESH:D006556,Mental disorder|Substance-related disorder,,9824469,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,HIV Infections,MESH:D015658,Immune system disease|Infection|Viral disease,,14741422|16204638,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hot Flashes,MESH:D019584,Signs and symptoms,,14732425,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hydranencephaly,MESH:D006832,Congenital abnormality|Nervous system disease,,2276252,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hyperammonemia,MESH:D022124,Pathology (process),,14531175,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypercalcemia,MESH:D006934,Metabolic disease,,16033719,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hyperkalemia,MESH:D006947,Metabolic disease,,10869388|11971848|2790454,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hyperkinesis,MESH:D006948,Nervous system disease|Signs and symptoms,,10103106|10327425|10418781|10490917|10494572|10640298|10817525|11063919|11268215|11270509|11325394|11396515|11525773|11812522|11860464|11990720|12019200|12122313|12126999|12604093|12619911|12721372|129788|14499944|14725635|15056481|15223299|15254092|15318330|15388288|15580483|15680187|15698899|15764424|15820525|15904719|15961074|16026479|16139885|16146672|16292324|16300424|16300631|16542420|16710312|17004936|17072589|17079348|17113052|17220538|17291490|17395255|17596442|17609678|17687547|18021764|18176854|18347339|18355967|1839178|18588534|18762916|19063928|19500601|19606084|19629448|19756525|1983356|20700049|20826313|20947769|21038934|2160623|23499958|2400545|2623021|6276192|6682440|6684721|6952075|7957603|8001143|8616504|8829141|8868372|9095340|9225304|9384223|9431546|9527502|9566027|9754849,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hyperplasia,MESH:D006965,Pathology (process),,19047443|9808133,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hyperprolactinemia,MESH:D006966,Endocrine system disease|Nervous system disease,,2257288|2584360,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypertension,MESH:D006973,Cardiovascular disease,,10433872|10745478|11021182|11054142|11217644|11532684|11981223|12772079|1495535|15248075|15252272|15475793|15925741|1640300|1646895|16820655|17251638|17530270|17566008|17719727|1870806|18719317|1927636|19800183|2038082|20513064|2213551|2327446|2572185|3337355|3376742|3603597|4037272|7555128|7776599|8650587|8987970|9247556|9330917|9657630|9832169|9862770,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hypertension, Malignant",MESH:D006974,Cardiovascular disease,,18081441|8969619,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hypertension, Pulmonary",MESH:D006976,Cardiovascular disease|Respiratory tract disease,,17166979|1757314,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypertensive Encephalopathy,MESH:D020343,Nervous system disease,,1927636,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hypertrophy, Left Ventricular",MESH:D017379,Cardiovascular disease|Pathology (anatomical condition),,12783633|12808488|19463023|19543086|7750342|9455993|9644964,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypesthesia,MESH:D006987,Nervous system disease|Signs and symptoms,,15359203,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hyphema,MESH:D006988,Eye disease|Pathology (process),,16424912,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypoglycemia,MESH:D007003,Metabolic disease,,11435200|16033719,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypokalemia,MESH:D007008,Metabolic disease,,12082066,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypokalemic Periodic Paralysis,MESH:D020514,Genetic disease (inborn)|Metabolic disease|Musculoskeletal disease|Nervous system disease,,11054760,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypopituitarism,MESH:D007018,Endocrine system disease|Nervous system disease,,16033719|19114541,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypotension,MESH:D007022,Cardiovascular disease,,1527734|16033719|20357395|3173196,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypothermia,MESH:D007035,Signs and symptoms,,18719317|652837,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Hypothyroidism,MESH:D007037,Endocrine system disease,,10657535,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hypoxia, Brain",MESH:D002534,Nervous system disease|Signs and symptoms,,12709072,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Hypoxia-Ischemia, Brain",MESH:D020925,Cardiovascular disease|Nervous system disease|Signs and symptoms,,15228774|8515225,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,IgA Vasculitis,MESH:D011695,Blood disease|Cardiovascular disease|Immune system disease|Pathology (process)|Signs and symptoms|Skin disease,,15016489|7634555,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Iliac Aneurysm,MESH:D017543,Cardiovascular disease,,8969594,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Immune System Diseases,MESH:D007154,Immune system disease,,11789664,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Infant, Newborn, Diseases",MESH:D007232,Infant-newborn disease,,10969117|11930524|2742283|7513757|7523082|9445496,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Infant, Premature, Diseases",MESH:D007235,Infant-newborn disease,,11425091,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Infarction,MESH:D007238,Pathology (process),,12196670|12940616|17167348|18590504|18716023|18946498|19761732,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Infarction, Posterior Cerebral Artery",MESH:D020762,Cardiovascular disease|Nervous system disease|Pathology (process),,2243239|2927656,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Infections,MESH:D007239,Infection,,10224723|10450397,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Inflammation,MESH:D007249,Pathology (process),,19458577|8125204,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Intestinal Diseases,MESH:D007410,Digestive system disease,,8890811|9810535,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Intestinal Obstruction,MESH:D007415,Digestive system disease,,15700151,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Intracranial Arterial Diseases,MESH:D020765,Cardiovascular disease|Nervous system disease,,2389042,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Intracranial Embolism and Thrombosis,MESH:D002542,Cardiovascular disease|Nervous system disease,,1926265,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Intracranial Hemorrhages,MESH:D020300,Cardiovascular disease|Nervous system disease|Pathology (process),,10545554|10631230|11223669|16227066|17895173|2927656|3603597|3806910|8465736|8649582|9242352|9585919,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Intracranial Thrombosis,MESH:D020767,Cardiovascular disease|Nervous system disease,,18679392|9242352|9543650,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Intraoperative Complications,MESH:D007431,Pathology (process),,18338668,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Intussusception,MESH:D007443,Digestive system disease,,16570192,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Ischemia,MESH:D007511,Pathology (process),,11155017|11396501|11642523|11940710|1326132|15313520|16355064|16570192|16733438|17357385|3537786|9523545|9808133,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Ischemic Attack, Transient",MESH:D002546,Cardiovascular disease|Nervous system disease,,10668454|10696649|20444626|3399066|8650587|9585919|9824966,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Jaundice,MESH:D007565,Pathology (process)|Signs and symptoms,,11147017,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Keratitis,MESH:D007634,Eye disease,,10450397,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Kidney Diseases,MESH:D007674,Urogenital disease (female)|Urogenital disease (male),,10775076|12940616|15013162|1569994|19761732|7740552|8194290|9181276|9786294,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Kidney Failure, Chronic",MESH:D007676,Pathology (process)|Urogenital disease (female)|Urogenital disease (male),,10745478|11532684|15335299,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Kidney Tubular Necrosis, Acute",MESH:D007683,Urogenital disease (female)|Urogenital disease (male),,12772079|2710269,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Kleeblattschaedel syndrome,MESH:C536884,Congenital abnormality|Musculoskeletal disease,,10804054,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Labyrinth Diseases,MESH:D007759,Ear-nose-throat disease,,16158539,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Lacrimal Duct Obstruction,MESH:D007767,Eye disease,,10604666,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Language Development Disorders,MESH:D007805,Nervous system disease|Signs and symptoms,,11141028|11331686|11437064|12009485|12584484|15347702|17606552|8001318|8746551,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Laryngeal Diseases,MESH:D007818,Ear-nose-throat disease|Respiratory tract disease,,10229608,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Laryngeal Edema,MESH:D007819,Ear-nose-throat disease|Respiratory tract disease,,17098729,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Lateral Medullary Syndrome,MESH:D014854,Cardiovascular disease|Nervous system disease|Pathology (process),,3399066,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Learning Disabilities,MESH:D007859,Mental disorder|Nervous system disease|Signs and symptoms,,10699225|10706975|15078575|15451042|16012352|16174667|16940772|17083299|17453830|17609932|17761572|17976927|18422020|19513699|19578729|20477932|7623735|7796719,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Lethargy,MESH:D053609,Nervous system disease|Signs and symptoms,,2913784|8134208,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Leukocytosis,MESH:D007964,Blood disease|Pathology (process),,14513990|15700151|19758501,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Leukoencephalopathies,MESH:D056784,Nervous system disease,,15965216|16249600|20661285,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Leukoencephalopathy, Progressive Multifocal",MESH:D007968,Infection|Nervous system disease|Viral disease,,21353145|7955717,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Limb Deformities, Congenital",MESH:D017880,Congenital abnormality|Musculoskeletal disease,,1326132,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Lip Diseases,MESH:D008047,Mouth disease,,10696558,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Liver Failure,MESH:D017093,Digestive system disease,,2772692,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Liver Failure, Acute",MESH:D017114,Digestive system disease,,11792999|14531175|15013162,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Long QT Syndrome,MESH:D008133,Cardiovascular disease|Congenital abnormality|Pathology (process),,10910367|11590577|15615354|17349445,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Low Back Pain,MESH:D017116,Signs and symptoms,,17042991,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Lung Diseases,MESH:D008171,Respiratory tract disease,,11796467|15235787|15688670,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Lung Diseases, Interstitial",MESH:D017563,Respiratory tract disease,,12218880,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Lupus Erythematosus, Systemic",MESH:D008180,Connective tissue disease|Immune system disease,,19966204,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Magnesium Deficiency,MESH:D008275,Nutrition disorder,,1420262,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Meconium Aspiration Syndrome,MESH:D008471,Fetal disease|Infant-newborn disease|Pregnancy complication|Respiratory tract disease,,2911419,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mediastinal Emphysema,MESH:D008478,Pathology (process)|Respiratory tract disease,,11534320|15483504|17713317|19748792|3044045,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Memory Disorders,MESH:D008569,Nervous system disease|Signs and symptoms,,10699225|10989779|11574943|11711247|12220044|15451042|16414242|17450963|17453830|17609932|18033234|18266554|18590801|18605824|19037812|19578729|19699795|19932146|20477932|24015828|7796719|9581634|9892260,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Meningitis,MESH:D008581,Nervous system disease,,14513990,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mental Disorders,MESH:D001523,Mental disorder,,1224190|12935600|15763743|17105942|18199307|1821227|7630845,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mesenteric Ischemia,MESH:D065666,Cardiovascular disease|Digestive system disease,,15688670|9539655,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mesenteric Vascular Occlusion,MESH:D008641,Cardiovascular disease|Digestive system disease,,9808133,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Microcephaly,MESH:D008831,Congenital abnormality|Musculoskeletal disease|Nervous system disease,,10927740|11408096|11943500|2748245|2756964|8041492|8059425,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Migraine Disorders,MESH:D008881,Nervous system disease,,1640245|1955899|2716132|8650587,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mitral Valve Insufficiency,MESH:D008944,Cardiovascular disease,,17961982,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mobius Syndrome,MESH:D020331,Congenital abnormality|Eye disease|Infant-newborn disease|Mouth disease|Nervous system disease,,15797189|8452605,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mononeuropathies,MESH:D020422,Nervous system disease,,8834352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mood Disorders,MESH:D019964,Mental disorder,,10365197|12505801|17445519|7884020,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Motor Skills Disorders,MESH:D019957,Mental disorder,,10533991|12646333,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mouth Abnormalities,MESH:D009056,Congenital abnormality|Mouth disease,,12960878|16379139|9833211,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mouth Diseases,MESH:D009059,Mouth disease,,10971991|11203889|12374921|12496564|15602430|16155536|16220857|16648760|16929087|17643265|17993909|18165165|18321801|20105673,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Movement Disorders,MESH:D009069,Nervous system disease,,10376125|10403027|11458534|11948669|12008023|12369736|12935600|15857718|17067572|17559417|18992788|19620976|19769590|19830839|19959345|8021807|8474485,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Moyamoya Disease,MESH:D009072,Cardiovascular disease|Nervous system disease,,10871003|11110558,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Multiple Organ Failure,MESH:D009102,Pathology (process),,14531175|19077772,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Muscle Cramp,MESH:D009120,Musculoskeletal disease|Nervous system disease|Signs and symptoms,,17405756,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Muscle Hypertonia,MESH:D009122,Nervous system disease|Signs and symptoms,,8499039|9917443,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Muscle Rigidity,MESH:D009127,Musculoskeletal disease|Nervous system disease|Signs and symptoms,,2025483,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Muscle Spasticity,MESH:D009128,Musculoskeletal disease|Nervous system disease|Signs and symptoms,,17167348,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Muscle Weakness,MESH:D018908,Musculoskeletal disease|Nervous system disease|Pathology (process)|Signs and symptoms,,12082066,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Muscular Atrophy,MESH:D009133,Nervous system disease|Pathology (anatomical condition)|Signs and symptoms,,15204026,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mutism,MESH:D009155,Mental disorder|Nervous system disease|Signs and symptoms,,10435258,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Myasthenia Gravis,MESH:D009157,Cancer|Immune system disease|Nervous system disease,,11262695,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Mydriasis,MESH:D015878,Eye disease,,15248075|16104118,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Myocardial Infarction,MESH:D009203,Cardiovascular disease|Pathology (process),,10067115|10069205|10339678|10339845|10351966|10402051|10505926|10631230|10751776|10999580|11054142|11054201|11157713|11481962|11792999|12112887|12359538|12554033|12571258|12783633|12885998|12913405|14531175|1462931|1464165|1488528|14975565|15013162|15204172|15227000|15301905|1542908|15475793|1550606|15685203|15688670|15776696|1586432|15883217|1601297|16034268|1607624|1615817|16199339|16227066|16243122|16290964|16326260|16352277|16355064|16426803|1646895|16697335|16866061|16988320|17251638|17488862|1749407|17551964|17583376|17664236|17715617|17847059|18054711|18056026|18072171|18225436|18464951|1891433|18929694|1894719|19047443|19127137|19229154|19282257|1929028|19463023|19505405|19543086|1971166|2018966|2039098|20513064|20584958|2070623|20804698|20865684|2251988|2333406|2343839|2766821|3187482|3349515|3354475|3389394|3532791|3537786|3592445|3719487|3741668|3766598|3785295|3812228|3866990|3953405|3976533|3999356|4061303|6727939|7492040|7555128|7614278|7630845|7662059|7748052|7750312|7750342|7772323|7774343|7776599|7832117|7963391|8184302|8187689|8240585|8327809|8451480|8465736|8765720|8795497|8890811|8941196|9118729|9181711|9217565|9247556|9311083|9330842|9367107|9475673|9696183,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Myocardial Ischemia,MESH:D017202,Cardiovascular disease,,10339678|10526815|10758979|11054201|11505892|11526352|12218880|12474686|12677286|14619364|1586432|16199339|1620184|1646895|17251638|17488862|18815938|1894719|19655282|2033185|20513064|2251988|3045382|3585303|7566005|7748052|7774343|8187689|8505272|8511251|8517415|8559212|8559215|8795497|8987970|9247556|9330842|9475673,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Myocardial Reperfusion Injury,MESH:D015428,Cardiovascular disease|Pathology (process),,15685203,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Myocardial Stunning,MESH:D017682,Cardiovascular disease|Signs and symptoms,,3354475|7772323,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Myocarditis,MESH:D009205,Cardiovascular disease,,10069205|15013162|16290291|19463023|20513064|2729073|3187482|3364339|3785295|7555128|7750342|9181711,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Nasal Obstruction,MESH:D015508,Ear-nose-throat disease|Respiratory tract disease,,11704715|11913063|12501110|14692833|15016489,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Nausea,MESH:D009325,Signs and symptoms,,16033719|18468752|2913784|9404801,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Necrosis,MESH:D009336,Pathology (process),,10425576|10491482|10604166|11027056|11283516|11368239|11642523|11913063|11998527|12133232|12843832|12940134|1471229|15602430|15929586|16220857|17643265|17993909|18023268|18830903|19047443|19114541|19127137|19183502|19458577|20506546|20513844|20600547|9833211,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Neonatal Abstinence Syndrome,MESH:D009357,Infant-newborn disease|Mental disorder|Substance-related disorder,,15280134,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Neoplasms, Fibrous Tissue",MESH:D018218,Cancer,,14692833,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Nephritis, Interstitial",MESH:D009395,Urogenital disease (female)|Urogenital disease (male),,17338430|18468752,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Nerve Degeneration,MESH:D009410,Pathology (process),,18033234,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Nervous System Diseases,MESH:D009422,Nervous system disease,,10617702|15013162|15258626|1800867|1876110|1935340|2907000|8499039|8688482|9733920,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Nervous System Malformations,MESH:D009421,Congenital abnormality|Nervous system disease,,11406810|16814973,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Neural Tube Defects,MESH:D009436,Congenital abnormality|Nervous system disease,,8059425|8059426,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Neurobehavioral Manifestations,MESH:D019954,Nervous system disease|Signs and symptoms,,10815846|11792523|11960537|15095563|15254092|17299505|19699795|20661285|23800218|9404634|9585919,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Neurodevelopmental Disorders,MESH:D065886,Mental disorder,,8262687,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Neuroleptic Malignant Syndrome,MESH:D009459,Nervous system disease|Poisoning,,7955717|8801378,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Neuromuscular Diseases,MESH:D009468,Nervous system disease,,8499039,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Neutropenia,MESH:D009503,Blood disease,,19969562|20304523|20513844|21284272,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Nose Deformities, Acquired",MESH:D009667,Ear-nose-throat disease|Respiratory tract disease,,11214057|12374921|15093855|15646684|16379139|16686379|16929087|17894723|17993909|18023268|18165165|18317151|18408681|18555000|18572780|19114541|19186454|20105673|9833211,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Nose Diseases,MESH:D009668,Ear-nose-throat disease|Respiratory tract disease,,10224723|10604166|10685640|10696558|10971991|11027056|11605572|11998527|12029282|12180747|12199175|12693654|12960878|15490567|15602430|15789087|15929586|16402528|17402651|18281796|18427365|18438818|18830903|19114541|19186454|19303486|9467464,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Nose Neoplasms,MESH:D009669,Cancer|Ear-nose-throat disease|Musculoskeletal disease|Respiratory tract disease,,14692833,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Obsessive-Compulsive Disorder,MESH:D009771,Mental disorder,,7987186,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Obstetric Labor, Premature",MESH:D007752,Pregnancy complication,,2911419,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Ocular Motility Disorders,MESH:D015835,Eye disease|Nervous system disease,,8499039|8778277|9371945|9597667,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Olfaction Disorders,MESH:D000857,Nervous system disease|Signs and symptoms,,11913063|2909232|5652633|7623735,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Oligospermia,MESH:D009845,Urogenital disease (male),,31059705,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Ophthalmoplegia,MESH:D009886,Eye disease|Nervous system disease|Signs and symptoms,,11262695,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Optic Nerve Diseases,MESH:D009901,Eye disease|Nervous system disease,,11998527|1565445|19458577|3334775,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Oral Fistula,MESH:D016155,Mouth disease|Pathology (anatomical condition),,10224723|11027056|11913063|12199175|12960878|15646684|15789087|17402651|18408681|18427365|18555000|18572780|19131723,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Orbital Cellulitis,MESH:D054517,Connective tissue disease|Eye disease,,10604666|19458577,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Orbital Diseases,MESH:D009916,Eye disease,,12196670|12501110|15545138|9467464,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Osteolysis,MESH:D010014,Musculoskeletal disease,,3334775,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Osteomyelitis,MESH:D010019,Infection|Musculoskeletal disease,,11214057|11283516|11605572,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Osteonecrosis,MESH:D010020,Musculoskeletal disease|Pathology (process),,11027056|16160570,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pain,MESH:D010146,Signs and symptoms,,11079580|11704715|11887017|12906347|15303416|18468752|18830903,marker/mechanism|therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pancreatic Neoplasms,MESH:D010190,Cancer|Digestive system disease|Endocrine system disease,,10612544,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pancreatitis,MESH:D010195,Digestive system disease,,15959761|19523719,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Panic Disorder,MESH:D016584,Mental disorder,,1314016|15776977|1744635|2036481|20441448|2912249|2916547|8896786,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Panniculitis,MESH:D015434,Connective tissue disease|Skin disease,,9027629,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Papilledema,MESH:D010211,Eye disease|Nervous system disease,,1927636,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Paranasal Sinus Diseases,MESH:D010254,Ear-nose-throat disease|Respiratory tract disease,,10696558|12068479|15545138|19458577|2909232,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Paranoid Disorders,MESH:D010259,Mental disorder,,11054142|11955469|12064476|12920420|15725428|15894433|16137832|16355064|16413147|17079024|17106427|17157269|1752853|18365934|18393050|18438686|19142124|19255376|1957934|19944543|2006696|2876452|3270328|7555128|7663321|7718680|7865100|7987186|8854309|9584968,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Paresis,MESH:D010291,Nervous system disease|Signs and symptoms,,17167348|18839005|8650587,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Paresthesia,MESH:D010292,Nervous system disease|Signs and symptoms,,2405865,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Peptic Ulcer Perforation,MESH:D010439,Digestive system disease,,20013613,therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Periodontal Diseases,MESH:D010510,Mouth disease,,11887017,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Peripheral Vascular Diseases,MESH:D016491,Cardiovascular disease,,11103072|11396501|11694118|12843832|15190411|15297823|16733438|17357385|6742732|9523545,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Peritonitis,MESH:D010538,Digestive system disease|Infection,,16228819|7945904,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Personality Disorders,MESH:D010554,Mental disorder,,12028941|12062775|1488036|15734270|15817190|15827351|1683859|17604891|18365934|19066856|19170441|20526586|7913451|9588488,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Photosensitivity Disorders,MESH:D010787,Skin disease,,6743055,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Placenta Accreta,MESH:D010921,Pregnancy complication,,18622325,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Placenta Diseases,MESH:D010922,Pregnancy complication,,10786976|9610997,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pneumonia,MESH:D011014,Infection|Respiratory tract disease,,16935692|19204526,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pneumopericardium,MESH:D011026,Cardiovascular disease,,3044045|9644964,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pneumothorax,MESH:D011030,Respiratory tract disease,,20939403,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Poisoning,MESH:D011041,Poisoning,,11054142,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Poland Syndrome,MESH:D011045,Congenital abnormality|Musculoskeletal disease,,15797189,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Polycythemia,MESH:D011086,Blood disease,,10493323,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Postoperative Complications,MESH:D011183,Pathology (process),,17584570|2025483,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pregnancy Complications,MESH:D011248,Pregnancy complication,,10560774|12218880|1495535|8443855,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Pregnancy Complications, Cardiovascular",MESH:D011249,Cardiovascular disease|Pregnancy complication,,1870806|2038082,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Pregnancy Complications, Hematologic",MESH:D011250,Blood disease|Pregnancy complication,,1870806|8262687,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Premature Birth,MESH:D047928,Pregnancy complication,,11331724|11349507|11943500|15280134|18221930|19447321,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Premature Rupture of Fetal Membranes,MESH:D005322,Pregnancy complication,,11489591,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Prenatal Exposure Delayed Effects,MESH:D011297,Pregnancy complication,,10355807|10533991|10560768|10608102|10617702|10745478|10959532|11141028|11318199|11331686|11349507|11434821|11437064|11440822|11454414|11574943|11711247|11792523|11792524|11852031|11960537|12009485|12030692|12193516|12365131|12415229|12431317|12456917|12584484|12633734|12640376|12689539|12691787|14622900|14754949|1488037|15161895|15230078|15308926|15347702|15381734|15451042|15677681|15685203|15734269|15734270|15827351|15939203|1595633|15956868|16143741|16298510|1640300|16414242|16463605|1667678|16802901|16940772|17043317|17083299|17272597|17380506|17453830|17487224|17565286|17606552|17868884|17974718|18202230|18335493|18382688|18571546|1882346|19380615|19695324|19699795|19704103|19822596|1986094|1986097|20025555|2296491|2299141|2464279|2636852|2679587|2742283|2911419|3950828|7511139|7513757|7523082|7546010|7554304|7623735|7644135|7689727|7913451|7930401|8001318|8194290|8277927|8407743|8452605|8746551|8835189|9352101|9445497|9581634|9588488|9597364|9597365|9621400|9621403|9668407|9668440|9733920|9761595,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Prenatal Injuries,MESH:D049188,Pregnancy complication,,14745934|17622340|18782407|7945904|9733920,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Priapism,MESH:D011317,Urogenital disease (male),,12837464|18996674|20016438|2299732|9669540,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Proteinuria,MESH:D011507,Signs and symptoms|Urogenital disease (female)|Urogenital disease (male),,1495535,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Psychomotor Agitation,MESH:D011595,Nervous system disease|Signs and symptoms,,11054142|11590577|12768274|15248075|15919577|16473939|16765386|17566008,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Psychomotor Disorders,MESH:D011596,Nervous system disease|Signs and symptoms,,1335535|15230078|16678245|20459657|8392199|8746551,marker/mechanism|therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Psychoses, Substance-Induced",MESH:D011605,Mental disorder|Poisoning|Substance-related disorder,,10914291|11331147|1224190|12411264|1486093|15725428|15763743|15764424|15894433|1752853|1816700|18199307|7177254|7313740|7718680|9645173,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Psychotic Disorders,MESH:D011618,Mental disorder,,16048728|16134406|17314673|7555128,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Puerperal Disorders,MESH:D011644,Pregnancy complication,,2492650,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pulmonary Edema,MESH:D011654,Respiratory tract disease,,12218880|15483504|15776696|1757314|2327446|8001214|9404801|9608079,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pulmonary Emphysema,MESH:D011656,Pathology (process)|Respiratory tract disease,,12797925,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pulmonary Infarction,MESH:D054060,Cardiovascular disease|Pathology (process)|Respiratory tract disease,,16355064,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pupil Disorders,MESH:D011681,Eye disease|Nervous system disease|Signs and symptoms,,11262695|8854309,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Purpura,MESH:D011693,Blood disease|Pathology (process)|Signs and symptoms,,20304523|20738457,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Purpura, Thrombotic Thrombocytopenic",MESH:D011697,Blood disease|Pathology (process)|Signs and symptoms,,15959761|8766259,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Putaminal Hemorrhage,MESH:D020146,Cardiovascular disease|Nervous system disease|Pathology (process),,8650587,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Pyoderma Gangrenosum,MESH:D017511,Skin disease,,19087813,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Quadriplegia,MESH:D011782,Nervous system disease|Signs and symptoms,,8179749|8499039,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Raynaud Disease,MESH:D011928,Cardiovascular disease|Skin disease,,11642523|12296288,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Reactive Attachment Disorder,MESH:D019962,Mental disorder,,12030692,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Reflex, Abnormal",MESH:D012021,Nervous system disease|Signs and symptoms,,20412821,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Reflex Sympathetic Dystrophy,MESH:D012019,Nervous system disease,,11079580,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Renal Artery Obstruction,MESH:D012078,Cardiovascular disease|Urogenital disease (female)|Urogenital disease (male),,15696837,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Renal Insufficiency,MESH:D051437,Urogenital disease (female)|Urogenital disease (male),,10069205|11560204|16355064|16542120|19030648|21983858|7555128|8465736|8969619|9404801,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Reperfusion Injury,MESH:D015427,Cardiovascular disease|Pathology (process),,1326132|15677681|9650642,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Respiration Disorders,MESH:D012120,Respiratory tract disease,,10478337|2636852|7486043|8163794|8289593,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Respiratory Distress Syndrome, Newborn",MESH:D012127,Infant-newborn disease|Respiratory tract disease,,15280134,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Respiratory Insufficiency,MESH:D012131,Respiratory tract disease,,11812504|1527734|1570902,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Respiratory Tract Fistula,MESH:D016156,Pathology (anatomical condition)|Respiratory tract disease,,18427365,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Retinal Artery Occlusion,MESH:D015356,Cardiovascular disease|Eye disease,,3334923,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Retinal Diseases,MESH:D012164,Eye disease,,18662808|19787615,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Retroperitoneal Fibrosis,MESH:D012185,Pathology (process),,11005354,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Rhabdomyolysis,MESH:D012206,Musculoskeletal disease,,10863119|11155017|11792999|11971848|12218880|14531175|14658178|16355064|16542120|16883771|18221716|18446076|18946498|19030648|2076148|2710269|2712062|2913784|7555128|7774343|8327809|8465736|8988571|9404801|9413348,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Rhinitis,MESH:D012220,Ear-nose-throat disease|Infection|Respiratory tract disease,,15016489|2909232,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Schizophrenia,MESH:D012559,Mental disorder,,7718680,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Scleroderma, Systemic",MESH:D012595,Connective tissue disease|Skin disease,,1569994|2799446|9786294,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Scotoma,MESH:D012607,Eye disease|Nervous system disease|Signs and symptoms,,373453,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Seizures,MESH:D012640,Nervous system disease|Signs and symptoms,,10086994|10215643|10334496|10336510|10452435|10454489|10456426|10478337|10541732|10618468|10650168|10663420|10668454|10698007|10743914|10758352|10764922|10773209|10817525|10850552|10952077|10991973|11043990|11054142|11111834|11164383|11166519|11301071|11349507|11421588|11426838|11505892|11519485|11590577|11684152|11732755|11792999|11812504|11932084|12128006|12218537|12218880|12573515|12639573|12649362|12813312|12921865|12935600|1322085|1386882|1464255|1470303|14732425|14745842|1486093|1498673|15099923|15145701|1527734|1545905|15461242|15475793|15582832|1570902|1586430|1592014|1595778|16005948|1603706|1610717|16125150|1623406|16272682|16542420|16725121|16797004|1684527|17126860|17241657|17314673|1745445|1750225|17576772|18072097|18072153|18187534|18323757|18329701|1838195|1847729|18566292|18719317|19013687|19217723|1924638|1975084|19800183|19904018|1996793|20094107|20357395|2054648|20565405|20823966|20927585|2107459|2126913|2162541|2215083|2217500|2240552|2299141|2325832|2344093|2400545|25933444|2625524|26283212|2742283|2757711|2772692|2788249|2790457|2927655|29673861|32209479|3335951|3399066|3537786|4070335|414826|563334|6538659|7073000|7312914|7486043|7507577|7516559|7555128|7583232|7614300|7630845|7644135|7654917|7675859|7713372|7724703|7901394|7905595|8028798|8029253|8134208|8135424|8163794|8179767|8192750|8239099|8245693|8287272|8289593|8355185|8358618|8435746|8450469|8465736|8613919|8650587|8667461|8814101|8959046|9057896|9085399|9117389|9187330|9266613|9272670|9352101|9424017|9439844|9585919|9610951|9666168|9668440|9707620|9810535|9814229|9865234,marker/mechanism|therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Self Mutilation,MESH:D012652,Wounds and injuries,,17259032,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Sensation Disorders,MESH:D012678,Nervous system disease|Signs and symptoms,,8896786,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Sexual Dysfunction, Physiological",MESH:D012735,,,7630845,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Sexual Dysfunctions, Psychological",MESH:D020018,Mental disorder,,6520658,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Shock,MESH:D012769,Pathology (process),,10360634,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Shock, Cardiogenic",MESH:D012770,Cardiovascular disease|Pathology (process),,20723251,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Sialometaplasia, Necrotizing",MESH:D012797,Mouth disease,,18427364,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Sialorrhea,MESH:D012798,Mouth disease,,8134208,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Sinoatrial Block,MESH:D012848,Cardiovascular disease|Pathology (process),,1919384,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Sinus Arrest, Cardiac",MESH:D054138,Cardiovascular disease|Pathology (process),,1615817,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Sinusitis,MESH:D012852,Ear-nose-throat disease|Infection|Respiratory tract disease,,3334775,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Skin Diseases, Vascular",MESH:D017445,Skin disease,,11122051|12843832|15887436,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Sleep Deprivation,MESH:D012892,Mental disorder|Nervous system disease|Signs and symptoms,,18855824,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Sleep Initiation and Maintenance Disorders,MESH:D007319,Mental disorder|Nervous system disease,,15925122,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Sleep Wake Disorders,MESH:D012893,Mental disorder|Nervous system disease|Signs and symptoms,,10609968|15672273|1595633|17361073|19099117|19379771|19653786|20080983|6625009|8835189,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Spasm,MESH:D013035,Nervous system disease|Signs and symptoms,,623942,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Speech Disorders,MESH:D013064,Nervous system disease|Signs and symptoms,,11913063|15230078,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Spinal Cord Ischemia,MESH:D020760,Cardiovascular disease|Nervous system disease,,17167348,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Splenic Infarction,MESH:D013159,Cardiovascular disease|Lymphatic disease|Pathology (process),,15013162|1984755,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Status Epilepticus,MESH:D013226,Nervous system disease|Signs and symptoms,,11185973|15158010|1527734|19822180|19967565|20094107|20823966|2788249|3173196|3345324|7667346|7713372,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Stereotypic Movement Disorder,MESH:D019956,Mental disorder,,9718280|9802839,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Stomach Ulcer,MESH:D013276,Digestive system disease,,11005354|20013613|20930894,marker/mechanism|therapeutic
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Stomatognathic Diseases,MESH:D009057,Mouth disease,,16379139,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Strabismus,MESH:D013285,Eye disease|Nervous system disease,,8823601|9148264,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Stroke,MESH:D020521,Cardiovascular disease|Nervous system disease,,10631230|10668454|10696649|10815846|11054142|11481148|12218880|1420262|1486093|15228774|1542908|15688670|16355064|1745445|19655286|20112221|2334297|2673163|7555128|8414060|8823601|8880753|8890811|8944401|9585919|9799166,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Subarachnoid Hemorrhage,MESH:D013345,Cardiovascular disease|Nervous system disease|Pathology (process),,10069205|10696649|10871003|11588323|11792999|12764233|12935600|16174948|20444626|20849793|2525157|2673163|3376742|6743055|7483634|7801738|8474641|8649582|8650587|9173019,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Subcutaneous Emphysema,MESH:D013352,Pathology (process),,19748792|20939403,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Substance Abuse, Intravenous",MESH:D015819,Mental disorder|Substance-related disorder,,26803499,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Substance-Related Disorders,MESH:D019966,Mental disorder|Substance-related disorder,,12062567|12122080|12425888|15805324|2070623|26888056|3044045|3537786|3953405|4061303|9181711|9668407,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Substance Withdrawal Syndrome,MESH:D013375,Mental disorder|Substance-related disorder,,10023610|10657535|10812287|10873923|10880685|10989779|11032893|11072100|11270508|11275000|11316375|11417946|11449260|11817766|11850056|12042199|12062775|12363403|12377391|12409990|12425888|12511956|12574402|12716959|12721372|12931970|14622900|15010698|15091306|15223093|15355331|15856078|15866561|15941493|15950784|16005579|16138316|16184376|17081954|17122286|17161392|17276626|17314673|17335644|1749406|17513029|17621646|17623047|17652583|17765877|18045627|18265959|18580876|18596687|18848829|19036973|19306440|19375236|19379771|19423244|1955899|19653786|19656173|19830839|20080983|2018966|20226229|20412821|20534846|20676364|20826313|22860061|2330125|26803499|2739932|2756964|2817640|30158054|6625009|7796157|8021807|8080348|8516418|9742166|9824469,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Sudden Infant Death,MESH:D013398,Pathology (process),,2636852,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Syncope,MESH:D013575,Nervous system disease|Signs and symptoms,,10631230|10891628|11484694|8752022|8969594|9928709,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Syphilis, Congenital",MESH:D013590,Infant-newborn disease|Infection,,15280134,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Systemic Vasculitis,MESH:D056647,Cardiovascular disease,,7555128,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Tachycardia,MESH:D013610,Cardiovascular disease|Pathology (process),,10069205|11027921|11054142|15248075|1527734|15475793|15925741|16820655|17237731|17251638|17566008|1838195|18719317|19846066|2314194|2911419|7378007|7776599,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Tachycardia, Sinus",MESH:D013616,Cardiovascular disease|Pathology (process),,10526815|11484694|1620184,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Tachycardia, Supraventricular",MESH:D013617,Cardiovascular disease|Pathology (process),,7748052,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Tachycardia, Ventricular",MESH:D017180,Cardiovascular disease|Pathology (process),,11229942|1542908|15475793|16054011|1615817|19505405|2035378|20357395|2464279|3351156|3785295|7748052|8906772|9814229,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Takotsubo Cardiomyopathy,MESH:D054549,Cardiovascular disease,,18180533,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Taste Disorders,MESH:D013651,Nervous system disease|Signs and symptoms,,11913063,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Temporomandibular Joint Disorders,MESH:D013705,Mouth disease|Musculoskeletal disease,,11889649,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Temporomandibular Joint Dysfunction Syndrome,MESH:D013706,Mouth disease|Musculoskeletal disease,,18356857,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Thromboangiitis Obliterans,MESH:D013919,Cardiovascular disease,,10888980|12105344,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Thrombocytopenia,MESH:D013921,Blood disease,,15713768|1870806,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Thrombocytosis,MESH:D013922,Blood disease,,14513990,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Thromboembolism,MESH:D013923,Cardiovascular disease,,9523545,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Thrombophilia,MESH:D019851,Blood disease,,8987970,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Thrombophlebitis,MESH:D013924,Cardiovascular disease,,3612513,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Thrombosis,MESH:D013927,Cardiovascular disease,,10347264|10685640|10814631|12067926|12539009|12940616|15013162|15696837|16355064|16733438|17492789|18081441|18172224|18775054|19238875|7689042|7832117|9732428,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Tic Disorders,MESH:D013981,Mental disorder|Nervous system disease,,2345623|8089696|8659625,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Tooth Erosion,MESH:D014077,Mouth disease,,14705578|15646684|18408681,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Torsades de Pointes,MESH:D016171,Cardiovascular disease|Pathology (process),,10758602|11441329|12232568|15774410|19114159|19655286|2220552|9928709,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Torticollis,MESH:D014103,Signs and symptoms,,2878216,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Tremor,MESH:D014202,Nervous system disease|Signs and symptoms,,10880685|14732425|2025483|8474485|8516418|8904970|9917443,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Trichotillomania,MESH:D014256,Mental disorder,,15679755|20391272,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Ulcer,MESH:D014456,Pathology (process),,10696558|12374921,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Unconsciousness,MESH:D014474,Nervous system disease|Signs and symptoms,,14732425|2025483,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Upper Extremity Deformities, Congenital",MESH:D038062,Congenital abnormality|Musculoskeletal disease,,7945904,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Urethral Stricture,MESH:D014525,Urogenital disease (female)|Urogenital disease (male),,7945904,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Urinary Incontinence,MESH:D014549,Signs and symptoms|Urogenital disease (female)|Urogenital disease (male),,2913784,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Urinary Retention,MESH:D016055,Urogenital disease (female)|Urogenital disease (male),,18468752,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Urogenital Abnormalities,MESH:D014564,Congenital abnormality|Urogenital disease (female)|Urogenital disease (male),,10745478|2742283,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Uterine Rupture,MESH:D014597,Pregnancy complication|Urogenital disease (female)|Wounds and injuries,,7631697,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Vascular Diseases,MESH:D014652,Cardiovascular disease,,10775076|10864098|1646895|7945904|8890811,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Vascular Headaches,MESH:D014653,Cardiovascular disease|Nervous system disease,,1955899,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Vascular Malformations,MESH:D054079,Cardiovascular disease|Congenital abnormality,,8194290,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Vasculitis,MESH:D014657,Cardiovascular disease,,10583098|11054142|11103072|11694118|12180747|16788735|20506546|20513844|7634555|9027629,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Vasculitis, Central Nervous System",MESH:D020293,Cardiovascular disease|Immune system disease|Nervous system disease,,10069205|10815846|12935600|14513990|1750054|18839005|3656626|7502122|7555128|8650587,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Vasospasm, Intracranial",MESH:D020301,Cardiovascular disease|Nervous system disease,,10765060|10815846|11481148|11588323|12924699|12935600|1420262|1486093|15926730|2124040|3603597|8138965|8880753,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Venous Insufficiency,MESH:D014689,Cardiovascular disease,,7975873,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Venous Thrombosis,MESH:D020246,Cardiovascular disease,,12623006|15688670|17533030|7669887,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Ventricular Dysfunction,MESH:D018754,Cardiovascular disease,,15312149,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,"Ventricular Dysfunction, Left",MESH:D018487,Cardiovascular disease,,11377647|11481962|12218880|12415229|14576513|15677681|15685203|15688670|15776696|15936005|16426803|1757314|1869981|20109599|2013159|7750342|8269221|9570197,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Ventricular Fibrillation,MESH:D014693,Cardiovascular disease|Pathology (process),,11971848|15032500|1518666|17847059|18853606|19114159|3181653|3785295|7750342|7909562|8238564|8331569|9806222,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Vertebrobasilar Insufficiency,MESH:D014715,Cardiovascular disease|Nervous system disease,,18679392,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Vision Disorders,MESH:D014786,Eye disease|Nervous system disease|Signs and symptoms,,1565445,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Vomiting,MESH:D014839,Signs and symptoms,,12480020|16033719|2076148|2913784|8530250|9404801,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Weight Loss,MESH:D015431,Signs and symptoms,,10490887|1452400|18608065|8834352,marker/mechanism
+COCAINE,cocaine,Cocaine,D003042,50-36-2,Xerostomia,MESH:D014987,Mouth disease,,16104118|18356857,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Abdominal Pain,MESH:D015746,Signs and symptoms,,11506132,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,"Abnormalities, Drug-Induced",MESH:D000014,Congenital abnormality,,4586767|6178811,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Acute Kidney Injury,MESH:D058186,Urogenital disease (female)|Urogenital disease (male),,1436354|4936579,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Anencephaly,MESH:D000757,Congenital abnormality|Nervous system disease,,4586767,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Apnea,MESH:D001049,Respiratory tract disease|Signs and symptoms,,16997682|4936579,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Arrhythmias, Cardiac",MESH:D001145,Cardiovascular disease|Pathology (process),,12820821|15568612|15972261|17378505,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Ataxia,MESH:D001259,Nervous system disease|Signs and symptoms,,19808992,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Back Pain,MESH:D001416,Signs and symptoms,,16089243|19996237,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Bile Duct Diseases,MESH:D001649,Digestive system disease,,12838240,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Blindness,MESH:D001766,Eye disease|Nervous system disease|Signs and symptoms,,4367894,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Bradycardia,MESH:D001919,Cardiovascular disease|Pathology (process),,12222559|15961013|16395081|4743335,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Brain Edema,MESH:D001929,Nervous system disease,,16997682|19782326,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Cardiotoxicity,MESH:D066126,Cardiovascular disease|Drug-related side effect|Pathology (process)|Wounds and injuries,,35604418,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Catalepsy,MESH:D002375,Nervous system disease|Signs and symptoms,,2899450|987911|990037,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Central Nervous System Diseases,MESH:D002493,Nervous system disease,,18022786,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Cerebrovascular Disorders,MESH:D002561,Cardiovascular disease|Nervous system disease,,12629538,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Child Behavior Disorders,MESH:D002653,Mental disorder,,7121694|7683453,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Chorea,MESH:D002819,Nervous system disease|Signs and symptoms,,11783819|6108101|9754849,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Cocaine-Related Disorders,MESH:D019970,Mental disorder|Substance-related disorder,,10372794|10545663|10631964|10708326|10723850|10934576|11173169|11470055|12028741|12884887|14616189|15677600|16597572|16785218|16930857|16956865|17278675|17668330|18990547|19192861|19692689|20180662|20532873|20565154|20716302|9888118|9892294,marker/mechanism|therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Cognition Disorders,MESH:D003072,Mental disorder,,12062778|12628632|15893159|17565668,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Coma,MESH:D003128,Nervous system disease|Signs and symptoms,,1436354|15278196|19808992|4936579,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Confusion,MESH:D003221,Nervous system disease|Signs and symptoms,,11145498|2886842,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Constipation,MESH:D003248,Signs and symptoms,,8874346,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Cyanosis,MESH:D003490,Signs and symptoms,,1436354|16997682,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Dehydration,MESH:D003681,Metabolic disease|Pathology (process),,2554359,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Delirium,MESH:D003693,Mental disorder|Nervous system disease|Signs and symptoms,,11303498|17906213,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Dental Caries,MESH:D003731,Mouth disease,,17687962,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Depressive Disorder,MESH:D003866,Mental disorder,,17055063|19110885,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Developmental Disabilities,MESH:D002658,Mental disorder,,19219093|6178811,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Disorders of Excessive Somnolence,MESH:D006970,Mental disorder|Nervous system disease,,11145498,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Drug Overdose,MESH:D062787,Mental disorder|Substance-related disorder,,11744587|16910150|16997682|17852162|19263068|20028962|21439157|4936579,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Drug-Related Side Effects and Adverse Reactions,MESH:D064420,Drug-related side effect,,20206647,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Dyskinesia, Drug-Induced",MESH:D004409,Drug-related side effect|Nervous system disease|Poisoning|Signs and symptoms,,810889,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Embryo Loss,MESH:D020964,Pathology (process)|Pregnancy complication,,4586767,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Erectile Dysfunction,MESH:D007172,Mental disorder|Urogenital disease (male),,18093096|4474860,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Eye Diseases,MESH:D005128,Eye disease,,6178811,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Flatulence,MESH:D005414,Signs and symptoms,,4028630,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Gait Disorders, Neurologic",MESH:D020233,Nervous system disease|Signs and symptoms,,11783819,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Galactorrhea-Hyperprolactinemia,MESH:C535402,Endocrine system disease|Nervous system disease|Pregnancy complication|Skin disease,,16675813,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Granuloma,MESH:D006099,Lymphatic disease|Pathology (process),,16931994,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hallucinations,MESH:D006212,Nervous system disease|Signs and symptoms,,10199103|15454842|2886842,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Hearing Loss, Sudden",MESH:D003639,Ear-nose-throat disease|Nervous system disease|Signs and symptoms,,19263068|20028962,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Heart Arrest,MESH:D006323,Cardiovascular disease,,15774410,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hepatic Insufficiency,MESH:D048550,Digestive system disease,,16997682,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hepatopulmonary Syndrome,MESH:D020065,Digestive system disease|Respiratory tract disease,,20583080,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Heroin Dependence,MESH:D006556,Mental disorder|Substance-related disorder,,10768702|11173169|12859171|15477802|15608471|15717844|15964714|15986265|16085366|16162728|16238992|16389204|16496034|16759341|16814005|16865634|17026725|17222284|17278675|17378505|17628351|17784892|19150250|19339140|19540702|19930027|20180662|20532873|20827272|4028630|56139|6108101|7869468,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,HIV Infections,MESH:D015658,Immune system disease|Infection|Viral disease,,14556883|15156430,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Hydrocephalus,MESH:D006849,Nervous system disease,,16997682,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hyperalgesia,MESH:D006930,Nervous system disease|Signs and symptoms,,11027904|11376918|11427327|17325516|17906213|19818750|20163921|20178837|20184918,marker/mechanism|therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Hypercapnia,MESH:D006935,Signs and symptoms,,19819313,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hyperglycemia,MESH:D006943,Metabolic disease,,2554359,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hyperglycemic Hyperosmolar Nonketotic Coma,MESH:D006944,Endocrine system disease,,16997682,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hyperkinesis,MESH:D006948,Nervous system disease|Signs and symptoms,,7197331,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hyperprolactinemia,MESH:D006966,Endocrine system disease|Nervous system disease,,21094671,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hypertension,MESH:D006973,Cardiovascular disease,,1069196,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hypothermia,MESH:D007035,Signs and symptoms,,19819313,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Hypoxia,MESH:D000860,Signs and symptoms,,16997682|19819313,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Infant, Newborn, Diseases",MESH:D007232,Infant-newborn disease,,17376175,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Ischemia,MESH:D007511,Pathology (process),,4367894,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Leukoencephalopathies,MESH:D056784,Nervous system disease,,19892815,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Long QT Syndrome,MESH:D008133,Cardiovascular disease|Congenital abnormality|Pathology (process),,14527710|14556883|15232338|15550974|15875343|15918160|15986265|16100543|16144878|16178046|16801510|17026725|17101952|17101953|17110841|17319250|17344330|17376175|17394991|17480178|18032235|18072176|18178408|18686025|18774239|19042586|19386945|20177760|20390695,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Lung Neoplasms,MESH:D008175,Cancer|Respiratory tract disease,,7848904,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Memory Disorders,MESH:D008569,Nervous system disease|Signs and symptoms,,12062778,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Miosis,MESH:D015877,Eye disease|Nervous system disease|Signs and symptoms,,11782325,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Motor Skills Disorders,MESH:D019957,Mental disorder,,7121697|7121699,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Multiple Organ Failure,MESH:D009102,Pathology (process),,16997682,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Mutism,MESH:D009155,Mental disorder|Nervous system disease|Signs and symptoms,,17187532,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Myocardial Infarction,MESH:D009203,Cardiovascular disease|Pathology (process),,15477802,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Myoclonus,MESH:D009207,Nervous system disease|Signs and symptoms,,11406880|17906213|18715174|7486124,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Myoglobinuria,MESH:D009212,Musculoskeletal disease,,4936579,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Nausea,MESH:D009325,Signs and symptoms,,15972261,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Necrosis,MESH:D009336,Pathology (process),,16931994|20691259|4586767,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Neonatal Abstinence Syndrome,MESH:D009357,Infant-newborn disease|Mental disorder|Substance-related disorder,,11042868|11454944|17291325|17701668|1883657|19219093|19690513|19931991|21142534|2567922|4748595|6178811|7820717|7873960,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Neuromuscular Manifestations,MESH:D020879,Nervous system disease|Signs and symptoms,,6178811|7121699,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Neurotoxicity Syndromes,MESH:D020258,Nervous system disease|Poisoning,,19808992,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Oliguria,MESH:D009846,Signs and symptoms|Urogenital disease (female)|Urogenital disease (male),,4936579,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Opioid-Related Disorders,MESH:D009293,Mental disorder|Substance-related disorder,,10215673|10934576|11164690|12028741|12230351|12628632|12884887|15039761|15063917|15568612|15677600|15774410|15857742|15875343|15961013|15977920|16675813|17286641|17373567|17394991|17480178|17517480|17565668|17668330|18032235|18720267|18956527|19258204|19392907|19760630|19931991|20177760|21142534|2449617|2540995|8434657|9649976|9888118|9892294,marker/mechanism|therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Otitis Media,MESH:D010033,Ear-nose-throat disease,,6178811,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Pain,MESH:D010146,Signs and symptoms,,11145498|11303498|11406880|11744587|11783819|12230351|15454842|15471646|15795907|15810761|15857742|15972261|16238992|16877186|17319250|17378505|17394991|17480178|17906213|18715174|19317728|19437394|19824814|2886842|4028630|7486124|7562497|7892029|8874346,marker/mechanism|therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Panic Disorder,MESH:D016584,Mental disorder,,1314016,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Paralysis,MESH:D010243,Nervous system disease|Signs and symptoms,,4367894,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Paraparesis, Spastic",MESH:D020336,Nervous system disease|Signs and symptoms,,14622789,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Peripheral Nervous System Diseases,MESH:D010523,Nervous system disease,,20184918,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,"Pneumonia, Aspiration",MESH:D011015,Infection|Respiratory tract disease,,16997682,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Poisoning,MESH:D011041,Poisoning,,21439157,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Postoperative Complications,MESH:D011183,Pathology (process),,4069717,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Postoperative Pain,MESH:D010149,Pathology (process)|Signs and symptoms,,11782325|15310347|4069717,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Prenatal Exposure Delayed Effects,MESH:D011297,Pregnancy complication,,11454944|17701668|19219093|19690513|20189732|21142534|2636852|2742277|7121697|7121699|7683453,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Psychomotor Agitation,MESH:D011595,Nervous system disease|Signs and symptoms,,19808992|2886842,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Psychomotor Disorders,MESH:D011596,Nervous system disease|Signs and symptoms,,12062778|19219093,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Psychoses, Substance-Induced",MESH:D011605,Mental disorder|Poisoning|Substance-related disorder,,10199103,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Psychotic Disorders,MESH:D011618,Mental disorder,,17890983,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Pulmonary Edema,MESH:D011654,Respiratory tract disease,,16997682|19782326|4936579,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Pupil Disorders,MESH:D011681,Eye disease|Nervous system disease|Signs and symptoms,,9173676,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Reflex Sympathetic Dystrophy,MESH:D012019,Nervous system disease,,11783819,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Respiration Disorders,MESH:D012120,Respiratory tract disease,,14550686|18022786,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Respiratory Aspiration,MESH:D053120,Pathology (process)|Respiratory tract disease,,16997682,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Respiratory Distress Syndrome,MESH:D012128,Respiratory tract disease,,1436354,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Respiratory Insufficiency,MESH:D012131,Respiratory tract disease,,11145498|11744587|15278196|15454842|17968993|19819313,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Retinal Diseases,MESH:D012164,Eye disease,,4367894,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Rhabdomyolysis,MESH:D012206,Musculoskeletal disease,,1436354|19392810,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Serotonin Syndrome,MESH:D020230,Drug-related side effect,,17187532|19996237,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Sexual Dysfunction, Physiological",MESH:D012735,,,15784526|565588,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Shock, Cardiogenic",MESH:D012770,Cardiovascular disease|Pathology (process),,16997682,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Sleep Apnea, Central",MESH:D020182,Nervous system disease|Respiratory tract disease,,11255580|16162728,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Sleep Initiation and Maintenance Disorders,MESH:D007319,Mental disorder|Nervous system disease,,19775835,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Sleep Wake Disorders,MESH:D012893,Mental disorder|Nervous system disease|Signs and symptoms,,16154297|20483171,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Spasm,MESH:D013035,Nervous system disease|Signs and symptoms,,14622789,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Speech Disorders,MESH:D013064,Nervous system disease|Signs and symptoms,,19808992|6108101,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Spinal Cord Diseases,MESH:D013118,Nervous system disease,,4586767,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Spinal Dysraphism,MESH:D016135,Congenital abnormality|Nervous system disease,,4586767,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Spinal Stenosis,MESH:D013130,Musculoskeletal disease,,16089243,therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Stroke,MESH:D020521,Cardiovascular disease|Nervous system disease,,19392810,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Stupor,MESH:D053608,Nervous system disease|Signs and symptoms,,4367894,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Substance-Related Disorders,MESH:D019966,Mental disorder|Substance-related disorder,,10862807|10934576|11058673|1436354|14665804|2742277|3177071|5036504,marker/mechanism|therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Substance Withdrawal Syndrome,MESH:D013375,Mental disorder|Substance-related disorder,,10786356|10862807|10993435|1163365|11765307|12628632|12793936|15538140|15830825|16395081|19760630|2449617|2498296|2540995|4028630|4433085|45902|56139|6734421|6794076|7224382|7869468|8201637|8434657|9649976,marker/mechanism|therapeutic
+METHADONE,methadone,Methadone,D008691,76-99-3,Syncope,MESH:D013575,Nervous system disease|Signs and symptoms,,14556883|16865634|17344330|18686025,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Tachycardia, Sinus",MESH:D013616,Cardiovascular disease|Pathology (process),,16144878,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,"Tachycardia, Ventricular",MESH:D017180,Cardiovascular disease|Pathology (process),,15232338,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Tooth Injuries,MESH:D018677,Mouth disease|Wounds and injuries,,17687962,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Tooth Loss,MESH:D016388,Mouth disease,,17687962,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Torsades de Pointes,MESH:D016171,Cardiovascular disease|Pathology (process),,12230351|14556883|14587370|15232338|15387312|15471174|15550974|15774410|15795907|15875343|15918160|15977920|15986265|16178046|16865634|16911733|17026725|17394991|17480178|17697226|18022786|18032235|18178408|18277734|18686025|19358226|19386945|19437394|19930027,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Tremor,MESH:D014202,Nervous system disease|Signs and symptoms,,11783819,marker/mechanism
+METHADONE,methadone,Methadone,D008691,76-99-3,Vomiting,MESH:D014839,Signs and symptoms,,15454842,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Abnormalities, Drug-Induced",MESH:D000014,Congenital abnormality,,29106691,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Acute Kidney Injury,MESH:D058186,Urogenital disease (female)|Urogenital disease (male),,16161930,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Acute Lung Injury,MESH:D055371,Respiratory tract disease,,32612530|32754917,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Airway Obstruction,MESH:D000402,Respiratory tract disease,,32612530,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Alzheimer Disease,MESH:D000544,Mental disorder|Nervous system disease,,27567873,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Amyotrophic Lateral Sclerosis,MESH:D000690,Metabolic disease|Nervous system disease,,15204022,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Anhedonia,MESH:D059445,Nervous system disease|Signs and symptoms,,32725198,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Anorexia Nervosa,MESH:D000856,Mental disorder,,29735812,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Anxiety Disorders,MESH:D001008,Mental disorder,,28093016|29750976|30115766|32209479|32725198|8788864,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Ataxia,MESH:D001259,Nervous system disease|Signs and symptoms,,27422357|32209479|32923660,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Atherosclerosis,MESH:D050197,Cardiovascular disease,,15815632,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Binge-Eating Disorder,MESH:D056912,Mental disorder,,23072421,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Bipolar Disorder,MESH:D001714,Mental disorder,,6295192,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Bradycardia,MESH:D001919,Cardiovascular disease|Pathology (process),,30002406|652837|885163|9190833,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Brain Edema,MESH:D001929,Nervous system disease,,11517236|19782326,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Catalepsy,MESH:D002375,Nervous system disease|Signs and symptoms,,10318961|11080195|12970091|18789920|19041390|2530142|27149200|27527584|27535976|28087785|28442584|28905207|30115766|3031535|31311288|31877572|32688070|32860777|8788864,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Cerebral Infarction,MESH:D002544,Cardiovascular disease|Nervous system disease|Pathology (process),,17289082,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Cleft Palate,MESH:D002972,Congenital abnormality|Mouth disease|Musculoskeletal disease,,31690747,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Cocaine-Related Disorders,MESH:D019970,Mental disorder|Substance-related disorder,,31941717,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Cognition Disorders,MESH:D003072,Mental disorder,,16510488|17578508|24776491|26826191|27422357|28220044|28481360|29982505|31982904,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Colonic Neoplasms,MESH:D003110,Cancer|Digestive system disease,,32942172,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Craniofacial Abnormalities,MESH:D019465,Congenital abnormality|Musculoskeletal disease,,31690747,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Cytokine Release Syndrome,MESH:D000080424,Pathology (process),,32872332,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Depressive Disorder,MESH:D003866,Mental disorder,,29982505|32725198,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Diabetes Mellitus, Experimental",MESH:D003921,Endocrine system disease|Metabolic disease,,11357882,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Disease Models, Animal",MESH:D004195,Animal disease,,23072421|27567873,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Disseminated Intravascular Coagulation,MESH:D004211,Blood disease,,16161930,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Drug-Related Side Effects and Adverse Reactions,MESH:D064420,Drug-related side effect,,12813001,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Dysbiosis,MESH:D064806,Pathology (process),,32754917,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Ecchymosis,MESH:D004438,Blood disease|Pathology (process)|Signs and symptoms,,16161930,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Embryo Loss,MESH:D020964,Pathology (process)|Pregnancy complication,,30002406,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Endotoxemia,MESH:D019446,Infection|Pathology (process),,32385136,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Epilepsy,MESH:D004827,Nervous system disease,,821787,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Extravasation of Diagnostic and Therapeutic Materials,MESH:D005119,Pathology (process)|Wounds and injuries,,32754917,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Fetal Growth Retardation,MESH:D005317,Fetal disease|Pathology (process)|Pregnancy complication,,28578322|31953475,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Fetal Weight,MESH:D020567,Signs and symptoms,,31690747,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Glioblastoma,MESH:D005909,Cancer,,27635674,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Glioma,MESH:D005910,Cancer,,10700234,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Hallucinations,MESH:D006212,Nervous system disease|Signs and symptoms,,29748632,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Hepatomegaly,MESH:D006529,Digestive system disease|Pathology (anatomical condition),,26884397,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,HIV Infections,MESH:D015658,Immune system disease|Infection|Viral disease,,26733986,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Holoprosencephaly,MESH:D016142,Congenital abnormality|Genetic disease (inborn)|Musculoskeletal disease|Nervous system disease,,31690747,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Huntington Disease,MESH:D006816,Genetic disease (inborn)|Mental disorder|Nervous system disease,,20929960,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Hyperalgesia,MESH:D006930,Nervous system disease|Signs and symptoms,,26824325|30225659,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Hyperglycemia,MESH:D006943,Metabolic disease,,29181404,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Hyperkinesis,MESH:D006948,Nervous system disease|Signs and symptoms,,112635|6256790|9988095,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Hypersensitivity, Delayed",MESH:D006968,Immune system disease,,27038180,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Hypertrophy, Left Ventricular",MESH:D017379,Cardiovascular disease|Pathology (anatomical condition),,29181404,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Hypokinesia,MESH:D018476,Nervous system disease|Signs and symptoms,,26361728,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Hypotension,MESH:D007022,Cardiovascular disease,,6257883|9190833,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Hypothermia,MESH:D007035,Signs and symptoms,,10318961|11168564|17289082|19041390|26361728|26799708|27149200|27527584|27535976|28442584|28592614|28846955|30965351|31029878|31110286|31524960|31877572|32385136|32688070|32860777|32923660|3666037|652837|9748483,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Hypovolemia,MESH:D020896,Pathology (process),,16161930,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Inflammation,MESH:D007249,Pathology (process),,27268054|30225659|7689702,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Learning Disabilities,MESH:D007859,Mental disorder|Nervous system disease|Signs and symptoms,,12895676|15812570,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Leukemia, Myeloid, Acute",MESH:D015470,Blood disease|Cancer,,32272438,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Leukopenia,MESH:D007970,Blood disease,,30130528,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Lung Injury,MESH:D055370,Respiratory tract disease|Wounds and injuries,,32385136,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Marijuana Abuse,MESH:D002189,Mental disorder|Substance-related disorder,,18563365,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Memory Disorders,MESH:D008569,Nervous system disease|Signs and symptoms,,16406104|16510488|16936704|21767554|26799708|27422357|27567873|28093016|30610611,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Mood Disorders,MESH:D019964,Mental disorder,,29735812,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Morphine Dependence,MESH:D009021,Mental disorder|Substance-related disorder,,10727732|9734704,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Motor Skills Disorders,MESH:D019957,Mental disorder,,26460022|32773031,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Movement Disorders,MESH:D009069,Nervous system disease,,10802025|15882845|16137723|20929960|22226049|9748483,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Musculoskeletal Abnormalities,MESH:D009139,Congenital abnormality|Musculoskeletal disease,,30002406,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Nausea,MESH:D009325,Signs and symptoms,,15323605|30195587|31897571,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Neoplasms, Experimental",MESH:D009374,Cancer,,27635674,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Nerve Degeneration,MESH:D009410,Pathology (process),,11517236|15640759,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Neuralgia,MESH:D009437,Nervous system disease|Signs and symptoms,,26824325,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Neural Tube Defects,MESH:D009436,Congenital abnormality|Nervous system disease,,19040278|31690747,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Neurobehavioral Manifestations,MESH:D019954,Nervous system disease|Signs and symptoms,,26976041,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Obesity,MESH:D009765,Nutrition disorder|Signs and symptoms,,26633823,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Opioid-Related Disorders,MESH:D009293,Mental disorder|Substance-related disorder,,16823391,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Pain,MESH:D010146,Signs and symptoms,,11168564|11359533|12467995|19041390,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Personality Disorders,MESH:D010554,Mental disorder,,6324245,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Placenta Diseases,MESH:D010922,Pregnancy complication,,28578322,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Placental Insufficiency,MESH:D010927,Pregnancy complication,,31953475,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Pneumonia,MESH:D011014,Infection|Respiratory tract disease,,32872332,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Poisoning,MESH:D011041,Poisoning,,23494106,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Pregnancy Complications,MESH:D011248,Pregnancy complication,,16886060,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Prenatal Exposure Delayed Effects,MESH:D011297,Pregnancy complication,,10727732|12456917|17578508|21820648|26460022|26976041|30594692|31982904|36529297|7776847|8968950|9188039|9734704,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Prenatal Injuries,MESH:D049188,Pregnancy complication,,31690747,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Psychoses, Substance-Induced",MESH:D011605,Mental disorder|Poisoning|Substance-related disorder,,16612464|28220044|29982505,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Psychotic Disorders,MESH:D011618,Mental disorder,,27422357,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Pulmonary Edema,MESH:D011654,Respiratory tract disease,,19782326,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Purpura,MESH:D011693,Blood disease|Pathology (process)|Signs and symptoms,,16161930,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Quadriplegia,MESH:D011782,Nervous system disease|Signs and symptoms,,16161930,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Respiratory Distress Syndrome,MESH:D012128,Respiratory tract disease,,32612530|32754917,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Retinal Diseases,MESH:D012164,Eye disease,,31680560,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Rhabdomyolysis,MESH:D012206,Musculoskeletal disease,,16161930,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Schizophrenia,MESH:D012559,Mental disorder,,28648819,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Seizures,MESH:D012640,Nervous system disease|Signs and symptoms,,12954810|22079489|26460022|28874764|30420360|30949046|32209479|6268703|6299864|7689702|841172|982057,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Sexual Dysfunctions, Psychological",MESH:D020018,Mental disorder,,15323605,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Sialorrhea,MESH:D012798,Mouth disease,,32561684,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Splenomegaly,MESH:D013163,Pathology (anatomical condition),,32942172,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Stereotypic Movement Disorder,MESH:D019956,Mental disorder,,9988095,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Substance Abuse, Intravenous",MESH:D015819,Mental disorder|Substance-related disorder,,26803499,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Substance-Related Disorders,MESH:D019966,Mental disorder|Substance-related disorder,,21300050|26888056|28087785|30378732,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Substance Withdrawal Syndrome,MESH:D013375,Mental disorder|Substance-related disorder,,10727732|11359533|2560590|26937020|30071445|988178,marker/mechanism|therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Tachycardia,MESH:D013610,Cardiovascular disease|Pathology (process),,29689453|6257883|885163,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,"Tachycardia, Supraventricular",MESH:D013617,Cardiovascular disease|Pathology (process),,10587776,marker/mechanism
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Tourette Syndrome,MESH:D005879,Genetic disease (inborn)|Mental disorder|Nervous system disease,,15108190|30058466,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Tremor,MESH:D014202,Nervous system disease|Signs and symptoms,,31696510,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Vomiting,MESH:D014839,Signs and symptoms,,31738934|32561684|7689702,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Weight Gain,MESH:D015430,Signs and symptoms,,26633823,therapeutic
+THC9,delta-9-tetrahydrocannabinol,Dronabinol,D013759,,Weight Loss,MESH:D015431,Signs and symptoms,,28093016|30130528|32942172,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Abnormalities, Drug-Induced",MESH:D000014,Congenital abnormality,,10560774|17676605|18926900|22298809|26074427,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Abnormalities, Severe Teratoid",MESH:D009008,Congenital abnormality,,23733920,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Acidosis,MESH:D000138,Metabolic disease,,11192467,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Acidosis, Lactic",MESH:D000140,Metabolic disease,,2054009|404836,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Acute Kidney Injury,MESH:D058186,Urogenital disease (female)|Urogenital disease (male),,28285099|3747662,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Acute Lung Injury,MESH:D055371,Respiratory tract disease,,20159407,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Adenoma,MESH:D000236,Cancer,,27840117,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Adrenal Cortex Diseases,MESH:D000303,Endocrine system disease,,26188107|29524503,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Airway Obstruction,MESH:D000402,Respiratory tract disease,,12166551,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Alcoholic Intoxication,MESH:D000435,Mental disorder|Substance-related disorder,,16402636|22280800|31074060|7617798|8115696|8723618,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Alcohol-Induced Disorders,MESH:D020751,Substance-related disorder,,123503|22298809|22486589|26711020|29800586|35713687|37860953,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Alcohol-Induced Disorders, Nervous System",MESH:D020268,Nervous system disease|Poisoning|Substance-related disorder,,15451039|15451040|24223948|24336307,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Alcoholism,MESH:D000437,Mental disorder|Substance-related disorder,,10708326|12237745|15542752|16923153|19968830|27905406|28194850|2866286|34553211|6142366|6542488|6685307|7885422,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Alcohol-Related Disorders,MESH:D019973,Mental disorder|Substance-related disorder,,21360948|23291223|4062453|9164573,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Alcohol Withdrawal Delirium,MESH:D000430,Mental disorder|Nervous system disease|Poisoning|Substance-related disorder,,25307574,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Alcohol Withdrawal Seizures,MESH:D020270,Nervous system disease|Poisoning|Signs and symptoms|Substance-related disorder,,16923153|7573789,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Amnesia,MESH:D000647,Mental disorder|Nervous system disease|Signs and symptoms,,15671690|15832823|19345205,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Amnesia, Transient Global",MESH:D020236,Mental disorder|Nervous system disease|Signs and symptoms,,3613025,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Amphetamine-Related Disorders,MESH:D019969,Mental disorder|Substance-related disorder,,20636664,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Anemia,MESH:D000740,Blood disease,,32894639,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Anophthalmos,MESH:D000853,Congenital abnormality|Eye disease,,15513904|31690747,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Anorexia,MESH:D000855,Signs and symptoms,,6663657,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Anxiety Disorders,MESH:D001008,Mental disorder,,11141031|12783153|23419392|26948279|29018328|29944862|32497709|33161052|35181401|7617798,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Aortopulmonary Septal Defect,MESH:D001028,Cardiovascular disease|Congenital abnormality,,20374213,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Asthenia,MESH:D001247,Signs and symptoms,,8590611,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Ataxia,MESH:D001259,Nervous system disease|Signs and symptoms,,1621360|2556616|6663657|7193248|7965752|8731063|9972844,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Atherosclerosis,MESH:D050197,Cardiovascular disease,,9601935,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Atrial Fibrillation,MESH:D001281,Cardiovascular disease|Pathology (process),,28284858|34864093,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Atrioventricular Block,MESH:D054537,Cardiovascular disease|Pathology (process),,1444808|19918387,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Atrophy,MESH:D001284,Pathology (anatomical condition),,14594753|18801475,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Attention Deficit Disorder with Hyperactivity,MESH:D001289,Mental disorder,,25209690,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Autonomic Nervous System Diseases,MESH:D001342,Nervous system disease,,8590611,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Bipolar Disorder,MESH:D001714,Mental disorder,,3711369,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Birth Weight,MESH:D001724,Signs and symptoms,,32437893,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Blindness,MESH:D001766,Eye disease|Nervous system disease|Signs and symptoms,,404836|4367894,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Body Weight,MESH:D001835,Signs and symptoms,,19100286,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Body Weight Changes,MESH:D001836,Signs and symptoms,,17582586,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Bone Diseases, Developmental",MESH:D001848,Musculoskeletal disease,,31887396|32767777,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Bone Diseases, Metabolic",MESH:D001851,Metabolic disease|Musculoskeletal disease,,23376407|31887396,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Bone Resorption,MESH:D001862,Musculoskeletal disease,,24872432,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Bradycardia,MESH:D001919,Cardiovascular disease|Pathology (process),,11486246|7672010|8113962|9309312,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Brain Diseases,MESH:D001927,Nervous system disease,,18801475|20487539|23907025|6857682,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Brain Edema,MESH:D001929,Nervous system disease,,17645627,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Brain Injuries,MESH:D001930,Nervous system disease|Wounds and injuries,,22960445|33516661|35227807|36085217,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Brain Ischemia,MESH:D002545,Cardiovascular disease|Nervous system disease,,3764016,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Breast Neoplasms,MESH:D001943,Cancer|Skin disease,,24020587,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Bronchial Spasm,MESH:D001986,Respiratory tract disease,,1422404,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Burns,MESH:D002056,Wounds and injuries,,16374292,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cachexia,MESH:D002100,Signs and symptoms,,34116071,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Carcinoma, Hepatocellular",MESH:D006528,Cancer|Digestive system disease,,12637151|15289165|15763234|1679055|18788625|23707493|32894639|8025892,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cardiomegaly,MESH:D006332,Cardiovascular disease|Pathology (anatomical condition),,35066094,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cardiomyopathies,MESH:D009202,Cardiovascular disease,,16227066|21945864|33645892|5387726,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Cardiomyopathy, Alcoholic",MESH:D002310,Cardiovascular disease|Substance-related disorder,,20109599|22497828|23448468|24296114|25598224,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Cardiomyopathy, Dilated",MESH:D002311,Cardiovascular disease|Genetic disease (inborn),,12198386,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Cardiomyopathy, Hypertrophic",MESH:D002312,Cardiovascular disease,,25549548,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cardiotoxicity,MESH:D066126,Cardiovascular disease|Drug-related side effect|Pathology (process)|Wounds and injuries,,30368987|31059573|35066094,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cardiovascular Diseases,MESH:D002318,Cardiovascular disease,,12186111,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Carotid Artery, Internal, Dissection",MESH:D020215,Cardiovascular disease|Nervous system disease|Wounds and injuries,,19655286,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cataract,MESH:D002386,Eye disease,,20716509,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Cell Transformation, Neoplastic",MESH:D002471,Cancer|Pathology (process),,29769550,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Central Nervous System Diseases,MESH:D002493,Nervous system disease,,22298809,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cerebellar Diseases,MESH:D002526,Nervous system disease,,25511929,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cerebellar Hypoplasia,MESH:C562568,Congenital abnormality|Mental disorder|Nervous system disease,,12700235,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cerebral Hemorrhage,MESH:D002543,Cardiovascular disease|Nervous system disease|Pathology (process),,12507409|17645627,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Chemical and Drug Induced Liver Injury,MESH:D056486,Digestive system disease|Drug-related side effect|Poisoning,,11032766|11331107|11566570|12508366|12829987|14871588|16540368|16698589|1828327|18304714|20020850|20116195|20465419|20637825|20923693|21414402|22056766|22484158|22627062|23692951|23994557|24144995|24569067|24769256|24892905|25645596|25859307|25881548|26033013|26747958|26769846|26858005|27688165|27795452|27984176|27989594|28419832|28442378|28545106|28689299|28935932|28964808|29044621|29085585|29317476|30248482|30976847|31711802|31785310|32151596|32492475|32894639|33017621|33022287|34116071|34192554|34346143|34405320|3511825|35143882|35156864|35526736|36085217|37271273|37860953|39862944|39988212|42036057|5581500|6681608|7130740|920871,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Chemical and Drug Induced Liver Injury, Chronic",MESH:D056487,Digestive system disease|Drug-related side effect|Pathology (process)|Poisoning,,22525864|35078862,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cholestasis,MESH:D002779,Digestive system disease,,6872919,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cleft Lip,MESH:D002971,Congenital abnormality|Mouth disease,,15513904,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cleft Palate,MESH:D002972,Congenital abnormality|Mouth disease|Musculoskeletal disease,,15513904|31690747,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cocaine-Related Disorders,MESH:D019970,Mental disorder|Substance-related disorder,,10708326|12186111|19631491,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Cognition Disorders,MESH:D003072,Mental disorder,,10881254|12151022|16019965|18571546|23422878|30372842|9589271,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Colitis,MESH:D003092,Digestive system disease,,10830784,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Coma,MESH:D003128,Nervous system disease|Signs and symptoms,,6862465|8115696|8693299,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Confusion,MESH:D003221,Nervous system disease|Signs and symptoms,,2068441,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Congenital Abnormalities,MESH:D000013,Congenital abnormality,,26188107,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Conotruncal cardiac defects,MESH:C535464,Cardiovascular disease|Congenital abnormality,,20374213,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Consciousness Disorders,MESH:D003244,Mental disorder|Nervous system disease|Signs and symptoms,,18418024,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Corneal Injuries,MESH:D065306,Eye disease|Nervous system disease|Wounds and injuries,,21058936,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Craniofacial Abnormalities,MESH:D019465,Congenital abnormality|Musculoskeletal disease,,10194807|11198716|11873399|15451039|15451040|15513904|19302082|22298809|24646710|28919490|32767777,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,cyclopia sequence,MESH:C562573,Congenital abnormality|Genetic disease (inborn)|Musculoskeletal disease|Nervous system disease,,25883026,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Death, Sudden",MESH:D003645,Pathology (process),,6082192,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Death, Sudden, Cardiac",MESH:D016757,Cardiovascular disease|Pathology (process),,11789664,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Delirium,MESH:D003693,Mental disorder|Nervous system disease|Signs and symptoms,,2054009,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Dental Caries,MESH:D003731,Mouth disease,,17687962,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Depressive Disorder,MESH:D003866,Mental disorder,,18625256|32497709|35181401,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Developmental Disabilities,MESH:D002658,Mental disorder,,18381539,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Diabetes Complications,MESH:D048909,Endocrine system disease,,23500772,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Diabetes Mellitus, Type 2",MESH:D003924,Endocrine system disease|Metabolic disease,,35713687,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Disease Models, Animal",MESH:D004195,Animal disease,,27474069|27983966|28119953|9314248,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Disease Progression,MESH:D018450,Pathology (process),,22331491,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Dizziness,MESH:D004244,Signs and symptoms,,18418024,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Drug-Related Side Effects and Adverse Reactions,MESH:D064420,Drug-related side effect,,21172400,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Dysbiosis,MESH:D064806,Pathology (process),,31785310|42036057,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Dyskinesias,MESH:D020820,Nervous system disease|Signs and symptoms,,2054009,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Dyslipidemias,MESH:D050171,Metabolic disease,,24275070|26220516,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Dysostoses,MESH:D004413,Musculoskeletal disease,,28919490,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Dyspnea,MESH:D004417,Respiratory tract disease|Signs and symptoms,,19657887,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Ear Diseases,MESH:D004427,Ear-nose-throat disease,,24646710,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Edema,MESH:D004487,Signs and symptoms,,17559993|26522475|26970604|29339218,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Edema, Cardiac",MESH:D004489,Cardiovascular disease|Signs and symptoms,,24296114,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Embryo Loss,MESH:D020964,Pathology (process)|Pregnancy complication,,19091803|28919490,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Endomyocardial Fibrosis,MESH:D004719,Cardiovascular disease,,25598224,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Endotoxemia,MESH:D019446,Infection|Pathology (process),,24239723|35526736,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Epilepsy, Tonic-Clonic",MESH:D004830,Nervous system disease,,3420461,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Esophageal Neoplasms,MESH:D004938,Cancer|Digestive system disease,,16704527|37406968,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Essential Tremor,MESH:D020329,Nervous system disease,,15765150,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Eye Abnormalities,MESH:D005124,Congenital abnormality|Eye disease,,19091803|24646710|25883026,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Fatty Liver,MESH:D005234,Digestive system disease,,11032766|16317704|16409862|18620774|18718457|18755807|18793633|19167417|19236843|19371623|19588123|20637825|21051528|21736892|22459179|22486562|23832548|24144995|24146112|24746831|25162931|25859307|26033013|26769846|26854922|26858005|26884397|27664470|27984176|28119953|28882574|29085585|29361514|29630881|29940154|31912162|32237978|35143882|37860953|39862944|40712772|42036057|6681608|844254,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Fatty Liver, Alcoholic",MESH:D005235,Digestive system disease|Substance-related disorder,,12036955|15016835|17920746|18703563|19951287|20007851|20116195|20118189|21449565|22019745|22138249|22413959|24498295|24892905|24946281|25455889|25927324|26747958|27688165|27795452|27837167|28131861|28419832|28852734|28935932|28964808|29317476|31785310|34116071|34405320|35526736|37562971|40347464|4735055,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Feeding and Eating Disorders,MESH:D001068,Mental disorder|Signs and symptoms,,17582586,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Fetal Alcohol Spectrum Disorders,MESH:D063647,Fetal disease|Pregnancy complication|Substance-related disorder,,10194807|10518076|15451040|15513904|16946407|18992320|20374213|20438829|21658441|22666445|23544149|23733920|24244464|25155611|25511929|26074427|29109170|9314248,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Fetal Death,MESH:D005313,Pathology (process)|Pregnancy complication,,1370119|8563186,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Fetal Growth Retardation,MESH:D005317,Fetal disease|Pathology (process)|Pregnancy complication,,22298809|24275070|26188107|26220516|28919490|29524503|29802914|31075344|8563186,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Fetal Weight,MESH:D020567,Signs and symptoms,,31887396|32535229|34470993,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Fibrosis,MESH:D005355,Pathology (process),,18793633|22280800|23707493|29548890|31811911|6681608,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Flushing,MESH:D005483,Signs and symptoms,,17220694|19657887|21053676|8903321,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Gastritis,MESH:D005756,Digestive system disease,,15046732|24144632|27261847|28013186|6663657,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Gastrointestinal Diseases,MESH:D005767,Digestive system disease,,17709257|7481522,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Genetic Predisposition to Disease,MESH:D020022,Pathology (process),,35764155,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Gliosis,MESH:D005911,Pathology (process),,34547370,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Glomerulosclerosis, Focal Segmental",MESH:D005923,Urogenital disease (female)|Urogenital disease (male),,29548890|31039417,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Glucose Intolerance,MESH:D018149,Metabolic disease,,23544086|34116071,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Glucose Metabolism Disorders,MESH:D044882,Metabolic disease,,23907025|25456265,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Growth Disorders,MESH:D006130,Pathology (process),,16634859,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hallucinations,MESH:D006212,Nervous system disease|Signs and symptoms,,7859199,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Heart Arrest,MESH:D006323,Cardiovascular disease,,20159407|3718622,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Heart Defects, Congenital",MESH:D006330,Cardiovascular disease|Congenital abnormality,,20374213|24646710|3719451,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Heart Diseases,MESH:D006331,Cardiovascular disease,,34864093|6645200,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Heart Injuries,MESH:D006335,Wounds and injuries,,23500772|36085217,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Heart Septal Defects, Atrial",MESH:D006344,Cardiovascular disease|Congenital abnormality,,20374213,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Heart Septal Defects, Ventricular",MESH:D006345,Cardiovascular disease|Congenital abnormality,,20374213,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hemangioma,MESH:D006391,Cancer,,27840117,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hematuria,MESH:D006417,Pathology (process)|Urogenital disease (female)|Urogenital disease (male),,25859307|29085585,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hemorrhage,MESH:D006470,Pathology (process),,24972622|26522475|26970604|30368987|7411781,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hemostatic Disorders,MESH:D020141,Blood disease|Cardiovascular disease,,6547757,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hepatic Insufficiency,MESH:D048550,Digestive system disease,,26747958,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hepatitis,MESH:D006505,Digestive system disease,,1937386,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Hepatitis, Alcoholic",MESH:D006519,Digestive system disease|Substance-related disorder,,24946281|35526736|920871,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hepatomegaly,MESH:D006529,Digestive system disease|Pathology (anatomical condition),,12036955|19637192|26115886|26858005|27688165|27989594|31711802|32237978|32492475|34346143|34405320|35143882|35526736|37271273|37860953|40712772|42036057,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,HIV Infections,MESH:D015658,Immune system disease|Infection|Viral disease,,26733986,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Holoprosencephaly,MESH:D016142,Congenital abnormality|Genetic disease (inborn)|Musculoskeletal disease|Nervous system disease,,31690747,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hydronephrosis,MESH:D006869,Urogenital disease (female)|Urogenital disease (male),,9314248,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hyperalgesia,MESH:D006930,Nervous system disease|Signs and symptoms,,10323274|17319957|18234883|20726883|9239313,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hypercholesterolemia,MESH:D006937,Metabolic disease,,31075344,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hyperemia,MESH:D006940,Cardiovascular disease,,15314997|29339218,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hyperglycemia,MESH:D006943,Metabolic disease,,24275070|37271273,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hyperhidrosis,MESH:D006945,Skin disease,,21053676,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hyperkinesis,MESH:D006948,Nervous system disease|Signs and symptoms,,7546334|8447966,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hyperplasia,MESH:D006965,Pathology (process),,20116195|27840117|31039417,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hypertension,MESH:D006973,Cardiovascular disease,,1422404|25151222|25598224|33645892|4732960|9330917,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hypertriglyceridemia,MESH:D015228,Metabolic disease,,6663657,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Hypertrophy, Left Ventricular",MESH:D017379,Cardiovascular disease|Pathology (anatomical condition),,22497828|28962519,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hypotension,MESH:D007022,Cardiovascular disease,,11486246|15196476|17220694|17620917|19657887|21053676|22613216|2402817|3718622|9309312|9756044,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Hypothermia,MESH:D007035,Signs and symptoms,,23419392|2556616|28194850|29944862|3718622,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Immune System Diseases,MESH:D007154,Immune system disease,,11789664,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Inflammation,MESH:D007249,Pathology (process),,15016835|20116195|24144632|24946281|25478868|28964808|30368987|34553211|6681608,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Intellectual Disability,MESH:D008607,Mental disorder|Nervous system disease|Signs and symptoms,,22298809,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Intracranial Aneurysm,MESH:D002532,Cardiovascular disease|Nervous system disease,,25245553,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Intracranial Hemorrhages,MESH:D020300,Cardiovascular disease|Nervous system disease|Pathology (process),,16227066|2190362|5008389,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Ischemia,MESH:D007511,Pathology (process),,4367894,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Jaundice,MESH:D007565,Pathology (process)|Signs and symptoms,,3511825,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Jaw Abnormalities,MESH:D007569,Congenital abnormality|Mouth disease|Musculoskeletal disease,,15513904,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Kidney Diseases,MESH:D007674,Urogenital disease (female)|Urogenital disease (male),,25859307|31811911|32894639|36085217,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Kidney Tubular Necrosis, Acute",MESH:D007683,Urogenital disease (female)|Urogenital disease (male),,9297132,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Korsakoff Syndrome,MESH:D020915,Nervous system disease|Signs and symptoms,,25307574,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Learning Disabilities,MESH:D007859,Mental disorder|Nervous system disease|Signs and symptoms,,15451040|26747301|7637548|7796719,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Lethargy,MESH:D053609,Nervous system disease|Signs and symptoms,,34864093,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Limb Deformities, Congenital",MESH:D017880,Congenital abnormality|Musculoskeletal disease,,17676605,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Liver Cirrhosis,MESH:D008103,Digestive system disease|Pathology (process),,10803778|15289165|22149461|24239723|28419832|28689299|2920047|30543783|52258|5581500|7130740|920871,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Liver Cirrhosis, Alcoholic",MESH:D008104,Digestive system disease|Pathology (process)|Substance-related disorder,,18295389|19731237|22446813|23274713|28545106|28964808,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Liver Cirrhosis, Experimental",MESH:D008106,Digestive system disease|Pathology (process),,18166357|21863215|26115886,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Liver Diseases,MESH:D008107,Digestive system disease,,16865776|6685305,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Liver Diseases, Alcoholic",MESH:D008108,Digestive system disease|Substance-related disorder,,17207112|17347304|21086752|22525864|27765815|27840117|28119953|28419832|29704510|29940154|31374322|32151596|32492475|34346143|35078862|35429548|35685625|37562971|39862944|40712772|6732388,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Liver Failure, Acute",MESH:D017114,Digestive system disease,,15811896|1602296|3747662|7364436,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Liver Neoplasms,MESH:D008113,Cancer|Digestive system disease,,25058030|28108177,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Liver Neoplasms, Experimental",MESH:D008114,Cancer|Digestive system disease,,2867966|3957177,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Long QT Syndrome,MESH:D008133,Cardiovascular disease|Congenital abnormality|Pathology (process),,23155471|35066094,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Lung Injury,MESH:D055370,Respiratory tract disease|Wounds and injuries,,36085217,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Lung Neoplasms,MESH:D008175,Cancer|Respiratory tract disease,,19933698|27840117,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Major Depressive Disorder,MESH:D003865,Mental disorder,,6663657,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Marchiafava-Bignami Disease,MESH:D054319,Nervous system disease,,25307574,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Melanosis,MESH:D008548,Skin disease,,30721697,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Memory Disorders,MESH:D008569,Nervous system disease|Signs and symptoms,,15451040|16125021|18411066|29018328|29800586|7796719,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Microcephaly,MESH:D008831,Congenital abnormality|Musculoskeletal disease|Nervous system disease,,19091803|19442832|30648819,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Micronuclei, Chromosome-Defective",MESH:D048629,Pathology (process),,22535522|32199159,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Microphthalmos,MESH:D008850,Congenital abnormality|Eye disease,,21658441|24355176|30648819|31690747|32472575,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Motor Skills Disorders,MESH:D019957,Mental disorder,,34492310,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Mouth Diseases,MESH:D009059,Mouth disease,,17559993,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Movement Disorders,MESH:D009069,Nervous system disease,,10802025|23419392,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Multiple Organ Failure,MESH:D009102,Pathology (process),,20159407,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Muscular Diseases,MESH:D009135,Musculoskeletal disease|Nervous system disease,,20442652|24492484,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Myelinolysis, Central Pontine",MESH:D017590,Metabolic disease|Nervous system disease,,25307574,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Myocardial Infarction,MESH:D009203,Cardiovascular disease|Pathology (process),,19225254|3764016,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Myocardial Ischemia,MESH:D017202,Cardiovascular disease,,17620917,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Nausea,MESH:D009325,Signs and symptoms,,21053676,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Necrosis,MESH:D009336,Pathology (process),,15016835|18793633|19167417|20116195|20442652|21051528|21410490|24296114|2524618|26033013|26522475|26769846|3865005|6645200|6681608,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Neoplasm Invasiveness,MESH:D009361,Cancer|Pathology (process),,22331491|26014148,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Neoplasm Metastasis,MESH:D009362,Cancer|Pathology (process),,22331491|26014148,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Nephrotic Syndrome,MESH:D009404,Urogenital disease (female)|Urogenital disease (male),,29548890,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Nerve Degeneration,MESH:D009410,Pathology (process),,25029343|29339456|32360496|33314588|35181401,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Nervous System Diseases,MESH:D009422,Nervous system disease,,12486488|1665979|21783534|2554183,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Nervous System Malformations,MESH:D009421,Congenital abnormality|Nervous system disease,,23907025,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Neuralgia, Postherpetic",MESH:D051474,Nervous system disease|Signs and symptoms,,15220798,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Neural Tube Defects,MESH:D009436,Congenital abnormality|Nervous system disease,,19091803|24646710|8563186,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Neurobehavioral Manifestations,MESH:D019954,Nervous system disease|Signs and symptoms,,22253472|23227189|25511929|30664321,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Neurogenic Inflammation,MESH:D020078,Nervous system disease|Pathology (process),,23500890|24223948,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Neurotoxicity Syndromes,MESH:D020258,Nervous system disease|Poisoning,,19442832|23770283|26747301,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Non-alcoholic Fatty Liver Disease,MESH:D065626,Digestive system disease,,24275070,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Oligospermia,MESH:D009845,Urogenital disease (male),,23819932,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Oliguria,MESH:D009846,Signs and symptoms|Urogenital disease (female)|Urogenital disease (male),,20159407,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Optic Nerve Diseases,MESH:D009901,Eye disease|Nervous system disease,,17262233,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Osteoarthritis,MESH:D010003,Musculoskeletal disease,,26220516,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Osteonecrosis,MESH:D010020,Musculoskeletal disease|Pathology (process),,37024064,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Osteoporosis,MESH:D010024,Metabolic disease|Musculoskeletal disease,,22892342,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Pain,MESH:D010146,Signs and symptoms,,2587434|7473002,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Pancreatic Neoplasms,MESH:D010190,Cancer|Digestive system disease|Endocrine system disease,,12384795|40392909,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Pancreatitis,MESH:D010195,Digestive system disease,,12713032|30248482,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Pancreatitis, Alcoholic",MESH:D019512,Digestive system disease|Substance-related disorder,,15056978,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Pancreatitis, Chronic",MESH:D050500,Digestive system disease|Pathology (process),,22280800,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Paralysis,MESH:D010243,Nervous system disease|Signs and symptoms,,4367894,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Peripheral Nervous System Diseases,MESH:D010523,Nervous system disease,,17319957|20726883|7552481,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Peritonitis,MESH:D010538,Digestive system disease|Infection,,20624996,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Phobic Disorders,MESH:D010698,Mental disorder,,7769598,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Poisoning,MESH:D011041,Poisoning,,1665979,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Polyneuropathies,MESH:D011115,Nervous system disease,,6538276,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Porphyria Cutanea Tarda,MESH:D017119,Digestive system disease|Genetic disease (inborn)|Metabolic disease|Skin disease,,11586030,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Prenatal Exposure Delayed Effects,MESH:D011297,Pregnancy complication,,123503|12456917|12700235|18571546|21382472|22253472|23702218|24275070|25209690|26188107|26220516|29524503|29548890|29769550|29802914|31075344|32173352|32437893|32497709|34454011|34565211|42786645,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Prenatal Injuries,MESH:D049188,Pregnancy complication,,25883026|27112526|27338645|31039417|31690747|31887396|34470993|34492310|36174738|8563186,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Prolactinoma,MESH:D015175,Cancer|Endocrine system disease|Nervous system disease,,1472301|29769550,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Proteinuria,MESH:D011507,Signs and symptoms|Urogenital disease (female)|Urogenital disease (male),,29548890|7748275|8194094,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Psychomotor Disorders,MESH:D011596,Nervous system disease|Signs and symptoms,,2050169|30943441,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Psychoses, Substance-Induced",MESH:D011605,Mental disorder|Poisoning|Substance-related disorder,,7859199,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Pulmonary Edema,MESH:D011654,Respiratory tract disease,,4732960,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Pulmonary Emphysema,MESH:D011656,Pathology (process)|Respiratory tract disease,,27840117,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Recurrence,MESH:D012008,Pathology (process),,28194850,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Reflex, Abnormal",MESH:D012021,Nervous system disease|Signs and symptoms,,23419392,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Reperfusion Injury,MESH:D015427,Cardiovascular disease|Pathology (process),,22022451|26747958,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Respiratory Tract Infections,MESH:D012141,Infection|Respiratory tract disease,,12166551,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Retinal Diseases,MESH:D012164,Eye disease,,4367894,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Rhabdomyolysis,MESH:D012206,Musculoskeletal disease,,10863119|20159407,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Seizures,MESH:D012640,Nervous system disease|Signs and symptoms,,11812504|123503|16769170|17364644|17418694|2406529|2734334|2827698|3010161|4732960|6353625|7870991|9754883,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Sepsis,MESH:D018805,Infection|Pathology (process),,20624996,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Sexual Dysfunctions, Psychological",MESH:D020018,Mental disorder,,6520658,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Sleepiness,MESH:D000077260,Signs and symptoms,,28397836,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Stomach Diseases,MESH:D013272,Digestive system disease,,11567657|12438555|18237473|20678495|26460608|3613839,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Stomach Neoplasms,MESH:D013274,Cancer|Digestive system disease,,18456281,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Stomach Ulcer,MESH:D013276,Digestive system disease,,10422768|10674923|11025360|11390426|11787760|11906479|12123631|14504662|15177919|15241933|16015682|16259727|16425415|16425418|16755016|17139445|17189318|17409556|17603938|17918041|18385449|19088804|19410566|19497430|19570992|19783516|19853593|20805684|20934418|22178775|22257724|22465177|24121185|24300194|24337826|24972622|25168850|25289771|25451594|25478868|26522475|26970604|27474069|27545833|27780710|27871896|27894855|27983966|28456544|28963034|29248831|29339218|32006539|32531310|38341112|3865005|8405073|8913705|9055195|9211565|9324159|9528125|9562338|9872509,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Stroke,MESH:D020521,Cardiovascular disease|Nervous system disease,,19655286|21053676,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Stupor,MESH:D053608,Nervous system disease|Signs and symptoms,,4367894|7172122,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Subarachnoid Hemorrhage,MESH:D013345,Cardiovascular disease|Nervous system disease|Pathology (process),,12507409|3696399,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Substance-Related Disorders,MESH:D019966,Mental disorder|Substance-related disorder,,21360948,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Substance Withdrawal Syndrome,MESH:D013375,Mental disorder|Substance-related disorder,,10823403|12500104|15542752|1557510|18004067|2587434|2742726|2866286|3365642|3395463|4048228|6142366|6542488|6687130|7862907|8174503|8279662|8590611|9754883,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Tachycardia,MESH:D013610,Cardiovascular disease|Pathology (process),,19657887|21053676|22613216|9309312,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Tachycardia, Ventricular",MESH:D017180,Cardiovascular disease|Pathology (process),,11229942,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Telangiectasia, Hereditary Hemorrhagic",MESH:D013683,Blood disease|Cardiovascular disease|Congenital abnormality,,1251813,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Teratogenesis,MESH:D064793,Pathology (process),,19091803|30648819|32767777,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Testicular Diseases,MESH:D013733,Endocrine system disease|Urogenital disease (male),,25637669|36085217,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Tetralogy of Fallot,MESH:D013771,Cardiovascular disease|Congenital abnormality,,20374213,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Thiamine Deficiency,MESH:D013832,Nutrition disorder,,25307574,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Tooth Injuries,MESH:D018677,Mouth disease|Wounds and injuries,,17687962,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Tooth Loss,MESH:D016388,Mouth disease,,17687962,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Torsades de Pointes,MESH:D016171,Cardiovascular disease|Pathology (process),,19114159|19655286,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Tremor,MESH:D014202,Nervous system disease|Signs and symptoms,,17220694|21053676|24336307|37838252,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Ulcer,MESH:D014456,Pathology (process),,22113419|25637687|26689173|33245926|33301711,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Unconsciousness,MESH:D014474,Nervous system disease|Signs and symptoms,,6281507,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Urinary Bladder Neoplasms,MESH:D001749,Cancer|Urogenital disease (female)|Urogenital disease (male),,35764155,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Urinary Retention,MESH:D016055,Urogenital disease (female)|Urogenital disease (male),,16263650,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Vascular Malformations,MESH:D054079,Cardiovascular disease|Congenital abnormality,,20442652,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Ventricular Dysfunction,MESH:D018754,Cardiovascular disease,,23500772,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,"Ventricular Dysfunction, Left",MESH:D018487,Cardiovascular disease,,20109599|22497828,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Ventricular Fibrillation,MESH:D014693,Cardiovascular disease|Pathology (process),,19114159|2465450,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Ventricular Premature Complexes,MESH:D018879,Cardiovascular disease|Pathology (process),,4185489,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Ventricular Remodeling,MESH:D020257,Pathology (anatomical condition),,25598224,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Vitamin E Deficiency,MESH:D014811,Nutrition disorder,,4735055,therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Vomiting,MESH:D014839,Signs and symptoms,,21053676|6663657,marker/mechanism
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Weight Gain,MESH:D015430,Signs and symptoms,,18755807|21051528|27989594|30372842|31075344|32360496|37271273,marker/mechanism|therapeutic
+ETHANOL,ethanol,Ethanol,D000431,64-17-5,Weight Loss,MESH:D015431,Signs and symptoms,,20020850|23623904|26033013|26115886|29800586|30368987|31711802|31887396|31954762|32535229|33161052|33645892|34547370|34565211|34864093|35143882|35227807|37271273|37860953|38880189|39862944|41161374|6685307,marker/mechanism

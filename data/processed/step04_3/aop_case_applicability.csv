@@ -1,0 +1,4 @@
+﻿aop_id,outcome_id,case_id,chemical_link_status,reason
+12,AO 341,CORE_PCP_THC,NOT_ASSERTED,PCP exposure was a single neonatal exposure followed by sub-acute early-adult THC; the cited sequence is not established as a full AOP 12/13/48 chain. Event-level endpoints and receptor direction require condition-matched evidence review.
+13,AO 341,CORE_PCP_THC,NOT_ASSERTED,PCP exposure was a single neonatal exposure followed by sub-acute early-adult THC; the cited sequence is not established as a full AOP 12/13/48 chain. Event-level endpoints and receptor direction require condition-matched evidence review.
+48,AO 341,CORE_PCP_THC,NOT_ASSERTED,PCP exposure was a single neonatal exposure followed by sub-acute early-adult THC; the cited sequence is not established as a full AOP 12/13/48 chain. Event-level endpoints and receptor direction require condition-matched evidence review.

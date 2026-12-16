@@ -16,13 +16,13 @@ The report is within the 20-page limit. Preferred word/page guidance is advisory
 From the project root:
 
 ```powershell
-.venv\Scripts\python.exe report\build_report.py
+.venv\Scripts\python.exe report\build_report.py --output report\reproduced.docx
 ```
 
 ```bash
-.venv/bin/python report/build_report.py
+.venv/bin/python report/build_report.py --output report/reproduced.docx
 ```
 
-The formatter emits word-budget warnings without blocking DOCX generation. It validates report structure, Table 1, references, required Figure directives and insertion, and document styles. Page-count verification requires the configured Word-compatible renderer; Linux/WSL remains unverified.
+Use a fresh output path because the formatter refuses to overwrite an existing DOCX. The formatter emits word-budget warnings without blocking DOCX generation. It validates report structure, Table 1, references, required Figure directives and insertion, and document styles. Page-count verification requires the configured Word-compatible renderer; Linux/WSL remains unverified.
 
 

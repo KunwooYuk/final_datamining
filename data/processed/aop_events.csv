@@ -1,0 +1,28 @@
+﻿aop_id,event_id,event_type,event_name,source_url
+12,201,MolecularInitiatingEvent,"Binding of antagonist, NMDA receptors",https://aopwiki.org/events/201
+12,195,KeyEvent,"Inhibition, NMDARs",https://aopwiki.org/events/195
+12,52,KeyEvent,"Decreased, Calcium influx",https://aopwiki.org/events/52
+12,381,KeyEvent,Reduced levels of BDNF,https://aopwiki.org/events/381
+12,55,KeyEvent,"Increase, Cell injury/death",https://aopwiki.org/events/55
+12,188,KeyEvent,Neuroinflammation,https://aopwiki.org/events/188
+12,352,AdverseOutcome,"N/A, Neurodegeneration",https://aopwiki.org/events/352
+12,341,AdverseOutcome,"Impairment, Learning and memory",https://aopwiki.org/events/341
+13,201,MolecularInitiatingEvent,"Binding of antagonist, NMDA receptors",https://aopwiki.org/events/201
+13,52,KeyEvent,"Decreased, Calcium influx",https://aopwiki.org/events/52
+13,195,KeyEvent,"Inhibition, NMDARs",https://aopwiki.org/events/195
+13,381,KeyEvent,Reduced levels of BDNF,https://aopwiki.org/events/381
+13,382,KeyEvent,"Aberrant, Dendritic morphology",https://aopwiki.org/events/382
+13,385,KeyEvent,Decrease of synaptogenesis,https://aopwiki.org/events/385
+13,386,KeyEvent,Decrease of neuronal network function,https://aopwiki.org/events/386
+13,383,KeyEvent,"Reduced, Presynaptic release of glutamate",https://aopwiki.org/events/383
+13,55,KeyEvent,"Increase, Cell injury/death",https://aopwiki.org/events/55
+13,341,AdverseOutcome,"Impairment, Learning and memory",https://aopwiki.org/events/341
+48,875,MolecularInitiatingEvent,"Binding of agonist, Ionotropic glutamate receptors",https://aopwiki.org/events/875
+48,177,KeyEvent,"Increase, Mitochondrial dysfunction",https://aopwiki.org/events/177
+48,55,KeyEvent,"Increase, Cell injury/death",https://aopwiki.org/events/55
+48,352,KeyEvent,"N/A, Neurodegeneration",https://aopwiki.org/events/352
+48,388,KeyEvent,"Overactivation, NMDARs",https://aopwiki.org/events/388
+48,389,KeyEvent,"Increased, Intracellular Calcium overload",https://aopwiki.org/events/389
+48,618,KeyEvent,"Decreased, Neuronal network function in adult brain",https://aopwiki.org/events/618
+48,188,KeyEvent,Neuroinflammation,https://aopwiki.org/events/188
+48,341,AdverseOutcome,"Impairment, Learning and memory",https://aopwiki.org/events/341

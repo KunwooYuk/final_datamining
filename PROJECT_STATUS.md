@@ -1,4 +1,4 @@
-# Project status ? submission staging
+﻿# Project status ? submission staging
 
 ## Scope
 
@@ -121,3 +121,12 @@ The verified STEP 10 Solar Pro 4 (`upstage/solar-pro4`) report is now the canoni
 The report meets required document conditions and stays within the 20-page maximum. Preferred length and minor editorial issues remain advisory. All required Manifest entries exist (87 total; 12 absent entries are optional historical/PDF figures). The four final PNGs are included in the GitHub candidate allowlist with source-specific reuse notes. Git index remains empty; no commit or upload occurred. Full GitHub-only analytical reproduction and Linux/WSL execution are not verified; public release still requires final review of individual external-source terms and the actual Git-filtered payload. See `README.md`, `report/README.md`, Manifest, and `experiment/logs/ai_validation_log.md`.
 
 Public candidate-set detail: 66 non-ignored untracked files, 11,842,537 bytes (~11.29 MiB); Git index has zero tracked files. No API/token-like patterns or personal profile paths were found in this candidate scan. Four final Figure PNGs are included; their PDF counterparts remain withheld. Although all 48 Required Manifest files exist locally, 13 are absent from the GitHub-filtered set because of source/publication holds: chemical master and mapping/manual-review validation files; two CTD tables; AOP applicability and audit files; literature validation and claim-validation records; two historical/figure-source tables; STEP05 fix summary; and Table 1 extraction summary. Exact paths are enumerated in `experiment/logs/ai_validation_log.md`. GitHub-only analysis/report reproduction is not complete.
+
+
+## GitHub reproducibility input supplement ? 2026-12-17
+
+This update supersedes earlier status text stating that 13 Required inputs were withheld, that only 35 of 48 Required entries were in the public set, or that GitHub publication was not ready. The allowlisted candidate now contains 94 files (35,183,092 bytes before this status-only edit), including all 56 Manifest entries marked Required or with a Required qualifier. The 28 supplemental files and their source-specific conditions are recorded in the Manifest and README.
+
+The candidate was copied into `.archive/github_repro_test_20261217` and tested using a new isolated environment built from `requirements.txt`. The saved-data analysis completed with zero API calls; the four regenerated Figure PNGs were pixel-identical to the canonical images; and the Formatter rendered the unchanged canonical Markdown into a separate 13-page DOCX with four images and 11 pt body text. This validates the documented Windows offline workflow. Linux/WSL and a new Solar Pro 4 generation were not tested.
+
+No canonical report, Markdown, Skill, Formatter, Figure, research input, or saved analysis result was changed. The current change set is staged for the authorized GitHub update; remote verification follows the push. Historical cleanup and upload status entries above are retained as audit history.

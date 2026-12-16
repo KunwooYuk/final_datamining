@@ -1,0 +1,6 @@
+﻿target_chembl_id,target_name,target_type,organism,tax_id,uniprot_accession,component_id
+CHEMBL233,Mu-type opioid receptor,SINGLE PROTEIN,Homo sapiens,9606,P35372,349
+CHEMBL238,Sodium-dependent dopamine transporter,SINGLE PROTEIN,Homo sapiens,9606,Q01959,346
+CHEMBL218,Cannabinoid receptor 1,SINGLE PROTEIN,Homo sapiens,9606,P21554,172
+CHEMBL253,Cannabinoid receptor 2,SINGLE PROTEIN,Homo sapiens,9606,P34972,104
+CHEMBL228,Sodium-dependent serotonin transporter,SINGLE PROTEIN,Homo sapiens,9606,P31645,226

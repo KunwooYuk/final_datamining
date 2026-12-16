@@ -1,0 +1,30 @@
+﻿aop_id,ker_id,upstream_event_id,upstream_event,downstream_event_id,downstream_event,adjacency,evidence_level,quantitative_understanding,source_url
+12,229,201,"Binding of antagonist, NMDA receptors",195,"Inhibition, NMDARs",adjacent,High,,https://aopwiki.org/relationships/229
+12,213,195,"Inhibition, NMDARs",52,"Decreased, Calcium influx",adjacent,Moderate,,https://aopwiki.org/relationships/213
+12,347,52,"Decreased, Calcium influx",381,Reduced levels of BDNF,adjacent,Low,,https://aopwiki.org/relationships/347
+12,353,381,Reduced levels of BDNF,55,"Increase, Cell injury/death",adjacent,Low,,https://aopwiki.org/relationships/353
+12,365,55,"Increase, Cell injury/death",188,Neuroinflammation,adjacent,Moderate,,https://aopwiki.org/relationships/365
+12,208,188,Neuroinflammation,352,"N/A, Neurodegeneration",adjacent,Low,,https://aopwiki.org/relationships/208
+12,1069,352,"N/A, Neurodegeneration",341,"Impairment, Learning and memory",adjacent,High,,https://aopwiki.org/relationships/1069
+12,207,352,"N/A, Neurodegeneration",188,Neuroinflammation,adjacent,Moderate,,https://aopwiki.org/relationships/207
+13,229,201,"Binding of antagonist, NMDA receptors",195,"Inhibition, NMDARs",adjacent,High,,https://aopwiki.org/relationships/229
+13,213,195,"Inhibition, NMDARs",52,"Decreased, Calcium influx",adjacent,Moderate,,https://aopwiki.org/relationships/213
+13,358,385,Decrease of synaptogenesis,386,Decrease of neuronal network function,adjacent,Low,,https://aopwiki.org/relationships/358
+13,347,52,"Decreased, Calcium influx",381,Reduced levels of BDNF,adjacent,Low,Low,https://aopwiki.org/relationships/347
+13,348,381,Reduced levels of BDNF,382,"Aberrant, Dendritic morphology",adjacent,High,Low,https://aopwiki.org/relationships/348
+13,354,381,Reduced levels of BDNF,383,"Reduced, Presynaptic release of glutamate",adjacent,Low,Low,https://aopwiki.org/relationships/354
+13,355,55,"Increase, Cell injury/death",385,Decrease of synaptogenesis,adjacent,Low,,https://aopwiki.org/relationships/355
+13,356,382,"Aberrant, Dendritic morphology",385,Decrease of synaptogenesis,adjacent,Low,,https://aopwiki.org/relationships/356
+13,359,386,Decrease of neuronal network function,341,"Impairment, Learning and memory",adjacent,Low,,https://aopwiki.org/relationships/359
+13,353,381,Reduced levels of BDNF,55,"Increase, Cell injury/death",adjacent,Low,,https://aopwiki.org/relationships/353
+13,357,383,"Reduced, Presynaptic release of glutamate",385,Decrease of synaptogenesis,adjacent,Low,,https://aopwiki.org/relationships/357
+48,361,388,"Overactivation, NMDARs",389,"Increased, Intracellular Calcium overload",adjacent,Moderate,,https://aopwiki.org/relationships/361
+48,364,55,"Increase, Cell injury/death",352,"N/A, Neurodegeneration",adjacent,Moderate,,https://aopwiki.org/relationships/364
+48,208,188,Neuroinflammation,352,"N/A, Neurodegeneration",adjacent,Moderate,,https://aopwiki.org/relationships/208
+48,207,352,"N/A, Neurodegeneration",188,Neuroinflammation,adjacent,Moderate,,https://aopwiki.org/relationships/207
+48,919,875,"Binding of agonist, Ionotropic glutamate receptors",388,"Overactivation, NMDARs",adjacent,High,,https://aopwiki.org/relationships/919
+48,362,389,"Increased, Intracellular Calcium overload",177,"Increase, Mitochondrial dysfunction",adjacent,High,Moderate,https://aopwiki.org/relationships/362
+48,363,177,"Increase, Mitochondrial dysfunction",55,"Increase, Cell injury/death",adjacent,Moderate,Low,https://aopwiki.org/relationships/363
+48,365,55,"Increase, Cell injury/death",188,Neuroinflammation,adjacent,Low,Low,https://aopwiki.org/relationships/365
+48,634,618,"Decreased, Neuronal network function in adult brain",341,"Impairment, Learning and memory",adjacent,Moderate,Low,https://aopwiki.org/relationships/634
+48,647,352,"N/A, Neurodegeneration",618,"Decreased, Neuronal network function in adult brain",adjacent,Low,,https://aopwiki.org/relationships/647

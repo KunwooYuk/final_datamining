@@ -1,0 +1,11 @@
+﻿database,research_question_role,stored_record_count,data_type,source_file,limitation
+INCB,Chemical list scope and identity provenance,373,List records and schedule,data/processed/chemical_master.csv,373 are list entries; not unique chemical structures.
+PubChem,Chemical identifiers and structure crosswalk,373,CID/CAS/SMILES/InChIKey where available,data/processed/chemical_master.csv; data/processed/mapping_validation.csv,Mapping validation status is preserved; unresolved forms remain queued.
+ChEMBL,Assay activity and target records,4488,"Activity, endpoint, target and species annotation",data/processed/step04_3/chembl_activities.csv,Records are not independent experiments; endpoints are not pooled.
+UniProt,Protein accession to gene mapping,5,Protein/accession/gene cross-reference,data/processed/step04_3/uniprot_proteins.csv,Selected mapped proteins do not represent all ChEMBL targets.
+Reactome,Protein pathway membership,16,Stable pathway ID and name,data/processed/step04_3/reactome_pathways.csv,Membership is not chemical perturbation of a pathway.
+CTD,Curated chemical-gene-disease evidence,33802,Curated associations and cited PMIDs,data/processed/step04_3/evidence_table.csv,"Large, uneven counts are not effect size or causal evidence."
+AOP-Wiki,Official AOP Event/KER context,56,AOP/Event/KER and evidence context,data/processed/aops.csv; data/processed/aop_events.csv; data/processed/aop_kers.csv,Official AOP structures are contextual; no chemical-specific full AOP asserted.
+PubMed / CPIC,Published case and guideline evidence,486,"PMID, case appraisal, guideline evidence",experiment/tables/literature_validation.csv,Some key papers remain abstract-level in this project.
+Open Targets,Gene-disease associations,15,Selected target-disease associations,data/processed/step04_3/opentargets_target_disease_associations.csv,Association does not establish chemical-caused disease.
+ClinPGx,Supplementary PGx annotation search,0,Normalized candidate annotation rows,data/processed/step04_3/clinpgx_annotations.csv,No normalized candidate annotation rows; CPIC guideline evidence is reported separately.

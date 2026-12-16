@@ -44,22 +44,31 @@ python3 -m venv .venv
 .venv/bin/python report/build_report.py
 ```
 
-The analysis entry point uses saved data; collection scripts may access external services and are not needed for report rendering. The current formatter was run on Windows and verified the canonical Markdown-to-DOCX conversion, required structure, four embedded images, citations, Times New Roman, and 11 pt body. Microsoft Word rendered the final report to 13 pages. Linux/WSL execution is not verified. The current Git-filtered candidate contains 66 files (~11.84 MB), but only 35 of 48 Required Manifest paths are in that set. Thirteen required source/validation inputs remain excluded under unresolved or source-specific redistribution conditions; therefore GitHub-only report/analysis reproduction is not complete. Consult the Manifest and validation log.
+The documented workflow uses saved data and makes no network calls: first run `experiment/scripts/analyze_step05.py`, then `experiment/scripts/build_step05_visual_final.py` to recreate Figures 1?4 from saved inputs, then `report/build_report.py` to render the unchanged Solar-authored Markdown. Collection scripts may access external services and are not needed. The final report was previously rendered in Microsoft Word to 13 pages with 11 pt body text. Windows execution is verified; Linux/WSL execution is not verified. This repository includes the saved inputs required by the documented analysis and figure-generation commands; the reproducibility test is described in the AI validation log.
 
-## Figure sources and reuse
+## Figure and data sources, licenses, and reuse
 
-The four final PNGs are original project visualizations and are included as public-submission candidates with source-specific conditions:
+The four final PNGs are original project visualizations included in this GitHub repository with source-specific reuse conditions:
 
 - Figure 1: project-created identifier-linkage schematic; underlying database records remain subject to their source terms.
 - Figure 2: derived from ChEMBL data. ChEMBL data are CC BY-SA 3.0; credit ChEMBL and preserve applicable share-alike terms ([ChEMBL licensing](https://chembl.github.io/chembl-licensing/)).
 - Figure 3: project-created visualization of AOP-Wiki AOP 12. Attribute the AOP authors/source and preserve the page's BY-SA terms ([AOP-Wiki AOP 12](https://aopwiki.org/aops/12)).
 - Figure 4: project appraisal using CTD, AOP-Wiki and other project evidence. CTD use is limited to research and educational purposes; do not use or reproduce it commercially without the required permission ([CTD source terms](https://pubchem.ncbi.nlm.nih.gov/source/Comparative%20Toxicogenomics%20Database)).
 
-These are source-specific reuse notes, not a blanket license for every repository file. Raw external exports and other restricted source material are excluded from the GitHub candidate file set. User confirmation that instructor-provided course materials may be used for this assignment applies only to those course materials.
+These are source-specific reuse notes, not a blanket license for every repository file. Terms for included reproducibility inputs are:
+
+- ChEMBL-derived tables (activities, targets, assays, molecules, target components, and adapted analyses) and Figure 2 use ChEMBL data under CC BY-SA 3.0. Attribute ChEMBL/EMBL-EBI and retain the applicable share-alike terms for adapted data ([ChEMBL license](https://chembl.github.io/chembl-licensing/)).
+- AOP-Wiki source tables and derived audit/analysis data concern AOPs 12, 13, and 48. Each of these pages currently displays BY-SA; Event and KER pages are BY-SA. Attribute the source authors, link the pages, and retain share-alike terms. AOP 12 authors: Florianne Tschudi-Monnet and Rex FitzGerald (with Anna Price and Magdalini Sachana acknowledged for contributions); AOPs 13 and 48 authors: Magdalini Sachana, Sharon Munn, and Anna Bal-Price ([AOP 12](https://aopwiki.org/aops/12), [AOP 13](https://aopwiki.org/aops/13), [AOP 48](https://aopwiki.org/aops/48), [AOP-Wiki licensing guidance](https://aopwiki.org/handbooks/5)).
+- The two included CTD exports and CTD-derived project tables/Figure 4 are for research and educational use. Commercial reproduction/use requires prior written permission; this material is not offered under an open license ([CTD terms](https://pubchem.ncbi.nlm.nih.gov/source/Comparative%20Toxicogenomics%20Database)).
+- Open Targets Platform data are CC0 1.0; cite the platform and retain source provenance ([Open Targets license](https://platform-docs.opentargets.org/licence)).
+- `pubmed_records.csv` contains bibliographic citation metadata only; it contains no abstracts or full text. Abstract rights may remain with publishers/authors, so the project links to publications rather than reproducing their text ([NCBI policies](https://www.ncbi.nlm.nih.gov/home/about/policies/)).
+- Instructor-provided course materials are included based on the user?s confirmation for this course submission only.
+
+The repository has mixed, source-specific terms. No blanket license is asserted for the entire repository.
 
 ## Public release status
 
-The repository is prepared for review, not uploaded. `.archive/`, `.venv/`, caches, credentials, and source files marked local-only are excluded. Figure PNGs are explicitly included in the candidate set; optional historical Figure PDFs are withheld. The working tree has no tracked files or commit. Review the exact untracked, non-ignored candidate list and source-specific conditions before committing or publishing. No API keys, credentials, personal profile paths, or private OpenCode event databases belong in the public repository.
+This GitHub repository contains the public course-submission project. The current candidate has 94 files (approximately 35.2 MB), including all 56 Manifest entries marked Required or with a Required qualifier. `.archive/`, `.venv/`, caches, credentials, and source files marked local-only are excluded. Final Figure PNGs and the saved inputs for the documented offline analysis and visualization workflow are included. Source-specific reuse terms above apply; historical figures and PubMed abstract/full-text payloads are not included. No API keys, credentials, personal profile paths, or private OpenCode event databases belong in the public repository.
 
 
 

@@ -1,0 +1,16 @@
+﻿ensembl_id,gene,disease_id,disease,association_score,evidence_class
+ENSG00000108576,SLC6A4,MONDO_0005090,schizophrenia,0.4165727482059107,Open Targets target-disease association; not chemical causation
+ENSG00000108576,SLC6A4,MONDO_0004975,Alzheimer disease,0.3987450844193122,Open Targets target-disease association; not chemical causation
+ENSG00000108576,SLC6A4,HP_0100543,Cognitive impairment,0.31791906849703416,Open Targets target-disease association; not chemical causation
+ENSG00000112038,OPRM1,MONDO_0005090,schizophrenia,0.5232631319622011,Open Targets target-disease association; not chemical causation
+ENSG00000118432,CNR1,MONDO_0004975,Alzheimer disease,0.3567317194407651,Open Targets target-disease association; not chemical causation
+ENSG00000118432,CNR1,MONDO_0005090,schizophrenia,0.35340603151798494,Open Targets target-disease association; not chemical causation
+ENSG00000118432,CNR1,MONDO_0005559,neurodegenerative disease,0.30556029576941207,Open Targets target-disease association; not chemical causation
+ENSG00000142319,SLC6A3,MONDO_0004975,Alzheimer disease,0.614357671883495,Open Targets target-disease association; not chemical causation
+ENSG00000142319,SLC6A3,MONDO_0005559,neurodegenerative disease,0.44295553100709034,Open Targets target-disease association; not chemical causation
+ENSG00000142319,SLC6A3,MONDO_0005090,schizophrenia,0.42424273294537584,Open Targets target-disease association; not chemical causation
+ENSG00000142319,SLC6A3,HP_0100543,Cognitive impairment,0.3426352108905115,Open Targets target-disease association; not chemical causation
+ENSG00000142319,SLC6A3,EFO_0007948,HIV-associated neurocognitive disorder,0.262215880063714,Open Targets target-disease association; not chemical causation
+ENSG00000142319,SLC6A3,MONDO_0002039,cognitive disorder,0.0972354331568376,Open Targets target-disease association; not chemical causation
+ENSG00000188822,CNR2,MONDO_0005559,neurodegenerative disease,0.21371346681099423,Open Targets target-disease association; not chemical causation
+ENSG00000188822,CNR2,MONDO_0004975,Alzheimer disease,0.09857325751553878,Open Targets target-disease association; not chemical causation
