@@ -1,0 +1,5 @@
+﻿target_organism_group,activity_records,share_percent,analysis_role,denominator,count_basis
+Human,755,16.822638146167556,Primary analysis,4488,Target organism; not assay organism
+Mouse,229,5.102495543672014,Supporting evidence,4488,Target organism; not assay organism
+Rat,2931,65.30748663101605,Supporting evidence,4488,Target organism; not assay organism
+Other / unknown,573,12.767379679144387,Outside primary scope,4488,Target organism; not assay organism

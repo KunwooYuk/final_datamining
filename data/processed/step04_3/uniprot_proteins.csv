@@ -1,0 +1,6 @@
+﻿accession,entry_name,protein_name,gene,organism,tax_id,gene_ids,ensembl_ids
+P34972,CNR2_HUMAN,Cannabinoid receptor 2,CNR2,Homo sapiens,9606,1269,ENSG00000188822
+P21554,CNR1_HUMAN,Cannabinoid receptor 1,CNR1,Homo sapiens,9606,1268,ENSG00000118432
+P35372,OPRM_HUMAN,Mu-type opioid receptor,OPRM1,Homo sapiens,9606,4988,ENSG00000112038
+Q01959,SC6A3_HUMAN,Sodium-dependent dopamine transporter,SLC6A3,Homo sapiens,9606,6531,ENSG00000142319;ENSG00000276996
+P31645,SC6A4_HUMAN,Sodium-dependent serotonin transporter,SLC6A4,Homo sapiens,9606,6532,ENSG00000108576

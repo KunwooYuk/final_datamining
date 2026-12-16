@@ -1,0 +1,17 @@
+﻿uniprot_accession,pathway_id,pathway_name,species,species_id,evidence_class
+P21554,R-HSA-373076,Class A/1 (Rhodopsin-like receptors),Homo sapiens,,pathway membership only
+P21554,R-HSA-418594,G alpha (i) signalling events,Homo sapiens,,pathway membership only
+P35372,R-HSA-111885,Opioid Signalling,Homo sapiens,,pathway membership only
+P35372,R-HSA-202040,G-protein activation,Homo sapiens,,pathway membership only
+P35372,R-HSA-375276,Peptide ligand-binding receptors,Homo sapiens,,pathway membership only
+P35372,R-HSA-418594,G alpha (i) signalling events,Homo sapiens,,pathway membership only
+P35372,R-HSA-6785807,Interleukin-4 and Interleukin-13 signaling,Homo sapiens,,pathway membership only
+P35372,R-HSA-9022699,MECP2 regulates neuronal receptors and channels,Homo sapiens,,pathway membership only
+Q01959,R-HSA-379401,Dopamine clearance from the synaptic cleft,Homo sapiens,,pathway membership only
+Q01959,R-HSA-442660,SLC-mediated transport of neurotransmitters,Homo sapiens,,pathway membership only
+Q01959,R-HSA-5619081,Defective neurotransmitter clearance by SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS),Homo sapiens,,pathway membership only
+Q01959,R-HSA-5660724,Defective transport of neurotransmitters by SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS),Homo sapiens,,pathway membership only
+P34972,R-HSA-373076,Class A/1 (Rhodopsin-like receptors),Homo sapiens,,pathway membership only
+P34972,R-HSA-418594,G alpha (i) signalling events,Homo sapiens,,pathway membership only
+P31645,R-HSA-380615,Serotonin clearance from the synaptic cleft,Homo sapiens,,pathway membership only
+P31645,R-HSA-442660,SLC-mediated transport of neurotransmitters,Homo sapiens,,pathway membership only

@@ -1,0 +1,255 @@
+﻿target_chembl_id,target_name,target_type,organism,taxonomy_id,target_components,uniprot_accessions,query_status,component_status
+CHEMBL1075138,Tyrosyl-DNA phosphodiesterase 1,SINGLE PROTEIN,Homo sapiens,9606,4128:PROTEIN:Q9NUW8:Tyrosyl-DNA phosphodiesterase 1,Q9NUW8,SUCCESS,AVAILABLE
+CHEMBL1075319,Transient receptor potential cation channel subfamily M member 8,SINGLE PROTEIN,Homo sapiens,9606,1656:PROTEIN:Q7Z2W7:Transient receptor potential cation channel subfamily M member 8,Q7Z2W7,SUCCESS,AVAILABLE
+CHEMBL1075322,G-protein coupled receptor 55,SINGLE PROTEIN,Homo sapiens,9606,5467:PROTEIN:Q9Y2T6:G-protein coupled receptor 55,Q9Y2T6,SUCCESS,AVAILABLE
+CHEMBL1626541,Phospholipidosis,PHENOTYPE,,,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL1641355,Aldehyde oxidase 1,SINGLE PROTEIN,Rattus norvegicus,10116,5244:PROTEIN:Q9Z0U5:Aldehyde oxidase 1,Q9Z0U5,SUCCESS,AVAILABLE
+CHEMBL1697861,Hepatotoxicity,PHENOTYPE,,,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL1741186,Nuclear receptor ROR-gamma,SINGLE PROTEIN,Homo sapiens,9606,5336:PROTEIN:P51449:Nuclear receptor ROR-gamma,P51449,SUCCESS,AVAILABLE
+CHEMBL1743126,Multidrug and toxin extrusion protein 1,SINGLE PROTEIN,Homo sapiens,9606,5521:PROTEIN:Q96FL8:Multidrug and toxin extrusion protein 1,Q96FL8,SUCCESS,AVAILABLE
+CHEMBL1743127,Multidrug and toxin extrusion protein 2,SINGLE PROTEIN,Homo sapiens,9606,5522:PROTEIN:Q86VL8:Multidrug and toxin extrusion protein 2,Q86VL8,SUCCESS,AVAILABLE
+CHEMBL1770032,Solute carrier family 22 member 2,SINGLE PROTEIN,Rattus norvegicus,10116,5380:PROTEIN:Q9R0W2:Solute carrier family 22 member 2,Q9R0W2,SUCCESS,AVAILABLE
+CHEMBL1790,Vasopressin V2 receptor,SINGLE PROTEIN,Homo sapiens,9606,81:PROTEIN:P30518:Vasopressin V2 receptor,P30518,SUCCESS,AVAILABLE
+CHEMBL1798,Cysteinyl leukotriene receptor 1,SINGLE PROTEIN,Homo sapiens,9606,89:PROTEIN:Q9Y271:Cysteinyl leukotriene receptor 1,Q9Y271,SUCCESS,AVAILABLE
+CHEMBL1821,Muscarinic acetylcholine receptor M4,SINGLE PROTEIN,Homo sapiens,9606,117:PROTEIN:P08173:Muscarinic acetylcholine receptor M4,P08173,SUCCESS,AVAILABLE
+CHEMBL1824,Receptor tyrosine-protein kinase erbB-2,SINGLE PROTEIN,Homo sapiens,9606,120:PROTEIN:P04626:Receptor tyrosine-protein kinase erbB-2,P04626,SUCCESS,AVAILABLE
+CHEMBL1827,"cGMP-specific 3',5'-cyclic phosphodiesterase",SINGLE PROTEIN,Homo sapiens,9606,"124:PROTEIN:O76074:cGMP-specific 3',5'-cyclic phosphodiesterase",O76074,SUCCESS,AVAILABLE
+CHEMBL1832,Calcitonin receptor,SINGLE PROTEIN,Homo sapiens,9606,131:PROTEIN:P30988:Calcitonin receptor,P30988,SUCCESS,AVAILABLE
+CHEMBL1833,5-hydroxytryptamine receptor 2B,SINGLE PROTEIN,Homo sapiens,9606,133:PROTEIN:P41595:5-hydroxytryptamine receptor 2B,P41595,SUCCESS,AVAILABLE
+CHEMBL1835,Thromboxane-A synthase,SINGLE PROTEIN,Homo sapiens,9606,135:PROTEIN:P24557:Thromboxane-A synthase,P24557,SUCCESS,AVAILABLE
+CHEMBL1841,Tyrosine-protein kinase Fyn,SINGLE PROTEIN,Homo sapiens,9606,141:PROTEIN:P06241:Tyrosine-protein kinase Fyn,P06241,SUCCESS,AVAILABLE
+CHEMBL1867,Alpha-2A adrenergic receptor,SINGLE PROTEIN,Homo sapiens,9606,180:PROTEIN:P08913:Alpha-2A adrenergic receptor,P08913,SUCCESS,AVAILABLE
+CHEMBL1868,Vascular endothelial growth factor receptor 1,SINGLE PROTEIN,Homo sapiens,9606,181:PROTEIN:P17948:Vascular endothelial growth factor receptor 1,P17948,SUCCESS,AVAILABLE
+CHEMBL1882,Neuronal acetylcholine receptor subunit alpha-4,SINGLE PROTEIN,Homo sapiens,9606,46:PROTEIN:P43681:Neuronal acetylcholine receptor subunit alpha-4,P43681,SUCCESS,AVAILABLE
+CHEMBL1889,Vasopressin V1a receptor,SINGLE PROTEIN,Homo sapiens,9606,203:PROTEIN:P37288:Vasopressin V1a receptor,P37288,SUCCESS,AVAILABLE
+CHEMBL1899,5-hydroxytryptamine receptor 3A,SINGLE PROTEIN,Homo sapiens,9606,214:PROTEIN:P46098:5-hydroxytryptamine receptor 3A,P46098,SUCCESS,AVAILABLE
+CHEMBL1901,Cholecystokinin receptor type A,SINGLE PROTEIN,Homo sapiens,9606,216:PROTEIN:P32238:Cholecystokinin receptor type A,P32238,SUCCESS,AVAILABLE
+CHEMBL1907603,Glutamate NMDA receptor; GRIN1/GRIN2B,PROTEIN COMPLEX,Homo sapiens,9606,"56:PROTEIN:Q05586:Glutamate receptor ionotropic, NMDA 1;59:PROTEIN:Q13224:Glutamate receptor ionotropic, NMDA 2B",Q05586;Q13224,SUCCESS,AVAILABLE
+CHEMBL1907604,Glutamate NMDA receptor; GRIN1/GRIN2A,PROTEIN COMPLEX,Homo sapiens,9606,"56:PROTEIN:Q05586:Glutamate receptor ionotropic, NMDA 1;58:PROTEIN:Q12879:Glutamate receptor ionotropic, NMDA 2A",Q05586;Q12879,SUCCESS,AVAILABLE
+CHEMBL1907608,Glutamate NMDA receptor,PROTEIN COMPLEX GROUP,Rattus norvegicus,10116,"44:PROTEIN:P35439:Glutamate receptor ionotropic, NMDA 1;52:PROTEIN:Q00959:Glutamate receptor ionotropic, NMDA 2A;53:PROTEIN:Q00960:Glutamate receptor ionotropic, NMDA 2B;54:PROTEIN:Q00961:Glutamate receptor ionotropic, NMDA 2C;61:PROTEIN:Q62645:Glutamate receptor ionotropic, NMDA 2D;62:PROTEIN:Q8VHN2:Glutamate receptor ionotropic, NMDA 3B;65:PROTEIN:Q9R1M7:Glutamate receptor ionotropic, NMDA 3A",P35439;Q00959;Q00960;Q00961;Q62645;Q8VHN2;Q9R1M7,SUCCESS,AVAILABLE
+CHEMBL1909043,Leukotriene C4 synthase,SINGLE PROTEIN,Cavia porcellus,10141,5780:PROTEIN:A6XA80:Leukotriene C4 synthase,A6XA80,SUCCESS,AVAILABLE
+CHEMBL1909044,Progesterone receptor,SINGLE PROTEIN,Bos taurus,9913,5781:PROTEIN:Q690N0:Progesterone receptor,Q690N0,SUCCESS,AVAILABLE
+CHEMBL1916,Alpha-2C adrenergic receptor,SINGLE PROTEIN,Homo sapiens,9606,230:PROTEIN:P18825:Alpha-2C adrenergic receptor,P18825,SUCCESS,AVAILABLE
+CHEMBL1941,Histamine H2 receptor,SINGLE PROTEIN,Homo sapiens,9606,262:PROTEIN:P25021:Histamine H2 receptor,P25021,SUCCESS,AVAILABLE
+CHEMBL1942,Alpha-2B adrenergic receptor,SINGLE PROTEIN,Homo sapiens,9606,263:PROTEIN:P18089:Alpha-2B adrenergic receptor,P18089,SUCCESS,AVAILABLE
+CHEMBL1951,Amine oxidase [flavin-containing] A,SINGLE PROTEIN,Homo sapiens,9606,274:PROTEIN:P21397:Amine oxidase [flavin-containing] A,P21397,SUCCESS,AVAILABLE
+CHEMBL1963,Thyrotropin receptor,SINGLE PROTEIN,Homo sapiens,9606,286:PROTEIN:P16473:Thyrotropin receptor,P16473,SUCCESS,AVAILABLE
+CHEMBL1997,Equilibrative nucleoside transporter 1,SINGLE PROTEIN,Homo sapiens,9606,328:PROTEIN:Q99808:Equilibrative nucleoside transporter 1,Q99808,SUCCESS,AVAILABLE
+CHEMBL203,Epidermal growth factor receptor,SINGLE PROTEIN,Homo sapiens,9606,147:PROTEIN:P00533:Epidermal growth factor receptor,P00533,SUCCESS,AVAILABLE
+CHEMBL2034,Glucocorticoid receptor,SINGLE PROTEIN,Homo sapiens,9606,371:PROTEIN:P04150:Glucocorticoid receptor,P04150,SUCCESS,AVAILABLE
+CHEMBL2035,Muscarinic acetylcholine receptor M5,SINGLE PROTEIN,Homo sapiens,9606,372:PROTEIN:P08912:Muscarinic acetylcholine receptor M5,P08912,SUCCESS,AVAILABLE
+CHEMBL205,Carbonic anhydrase 2,SINGLE PROTEIN,Homo sapiens,9606,94:PROTEIN:P00918:Carbonic anhydrase 2,P00918,SUCCESS,AVAILABLE
+CHEMBL2056,D(1A) dopamine receptor,SINGLE PROTEIN,Homo sapiens,9606,397:PROTEIN:P21728:D(1A) dopamine receptor,P21728,SUCCESS,AVAILABLE
+CHEMBL206,Estrogen receptor,SINGLE PROTEIN,Homo sapiens,9606,410:PROTEIN:P03372:Estrogen receptor,P03372,SUCCESS,AVAILABLE
+CHEMBL2069,Thromboxane A2 receptor,SINGLE PROTEIN,Homo sapiens,9606,409:PROTEIN:P21731:Thromboxane A2 receptor,P21731,SUCCESS,AVAILABLE
+CHEMBL208,Progesterone receptor,SINGLE PROTEIN,Homo sapiens,9606,4847:PROTEIN:P06401:Progesterone receptor,P06401,SUCCESS,AVAILABLE
+CHEMBL2093872,GABA-A receptor; anion channel,PROTEIN COMPLEX GROUP,Homo sapiens,9606,23:PROTEIN:P14867:Gamma-aminobutyric acid receptor subunit alpha-1;47:PROTEIN:P47870:Gamma-aminobutyric acid receptor subunit beta-2;79:PROTEIN:P18507:Gamma-aminobutyric acid receptor subunit gamma-2;153:PROTEIN:P28472:Gamma-aminobutyric acid receptor subunit beta-3;813:PROTEIN:P48169:Gamma-aminobutyric acid receptor subunit alpha-4;1075:PROTEIN:Q99928:Gamma-aminobutyric acid receptor subunit gamma-3;1173:PROTEIN:Q9UN88:Gamma-aminobutyric acid receptor subunit theta;1354:PROTEIN:P34903:Gamma-aminobutyric acid receptor subunit alpha-3;1827:PROTEIN:O00591:Gamma-aminobutyric acid receptor subunit pi;1911:PROTEIN:O14764:Gamma-aminobutyric acid receptor subunit delta;2363:PROTEIN:Q8N1C3:Gamma-aminobutyric acid receptor subunit gamma-1;2875:PROTEIN:P18505:Gamma-aminobutyric acid receptor subunit beta-1;2952:PROTEIN:P78334:Gamma-aminobutyric acid receptor subunit epsilon;3269:PROTEIN:P47869:Gamma-aminobutyric acid receptor subunit alpha-2;3417:PROTEIN:P31644:Gamma-aminobutyric acid receptor subunit alpha-5;4850:PROTEIN:Q16445:Gamma-aminobutyric acid receptor subunit alpha-6,O00591;O14764;P14867;P18505;P18507;P28472;P31644;P34903;P47869;P47870;P48169;P78334;Q16445;Q8N1C3;Q99928;Q9UN88,SUCCESS,AVAILABLE
+CHEMBL2094124,Glutamate [NMDA] receptor,PROTEIN COMPLEX GROUP,Homo sapiens,9606,"56:PROTEIN:Q05586:Glutamate receptor ionotropic, NMDA 1;58:PROTEIN:Q12879:Glutamate receptor ionotropic, NMDA 2A;59:PROTEIN:Q13224:Glutamate receptor ionotropic, NMDA 2B;926:PROTEIN:O15399:Glutamate receptor ionotropic, NMDA 2D;1243:PROTEIN:O60391:Glutamate receptor ionotropic, NMDA 3B;2427:PROTEIN:Q14957:Glutamate receptor ionotropic, NMDA 2C;3104:PROTEIN:Q8TCU5:Glutamate receptor ionotropic, NMDA 3A",O15399;O60391;Q05586;Q12879;Q13224;Q14957;Q8TCU5,SUCCESS,AVAILABLE
+CHEMBL2094252,Monoamine transporters; serotonin & dopamine,SELECTIVITY GROUP,Rattus norvegicus,10116,1165:PROTEIN:P31652:Sodium-dependent serotonin transporter;1719:PROTEIN:P23977:Sodium-dependent dopamine transporter,P23977;P31652,SUCCESS,AVAILABLE
+CHEMBL2095172,GABA-A receptor; alpha-1/beta-2/gamma-2,PROTEIN COMPLEX,Homo sapiens,9606,23:PROTEIN:P14867:Gamma-aminobutyric acid receptor subunit alpha-1;47:PROTEIN:P47870:Gamma-aminobutyric acid receptor subunit beta-2;79:PROTEIN:P18507:Gamma-aminobutyric acid receptor subunit gamma-2,P14867;P18507;P47870,SUCCESS,AVAILABLE
+CHEMBL2095175,Monoamine transporters; Norepininephrine & dopamine,SELECTIVITY GROUP,Rattus norvegicus,10116,1719:PROTEIN:P23977:Sodium-dependent dopamine transporter;2355:PROTEIN:Q9WTR4:Transporter,P23977;Q9WTR4,SUCCESS,AVAILABLE
+CHEMBL2095192,Opioid receptor,PROTEIN FAMILY,Mus musculus,10090,1188:PROTEIN:P42866:Mu-type opioid receptor;1544:PROTEIN:P32300:Delta-type opioid receptor;2646:PROTEIN:P33534:Kappa-type opioid receptor,P32300;P33534;P42866,SUCCESS,AVAILABLE
+CHEMBL2095201,Monoamine transporters; serotonin & dopamine,SELECTIVITY GROUP,Homo sapiens,9606,226:PROTEIN:P31645:Sodium-dependent serotonin transporter;346:PROTEIN:Q01959:Sodium-dependent dopamine transporter,P31645;Q01959,SUCCESS,AVAILABLE
+CHEMBL2095229,Voltage-gated L-type calcium channel,PROTEIN FAMILY,Homo sapiens,9606,261:PROTEIN:Q13936:Voltage-dependent L-type calcium channel subunit alpha-1C;2123:PROTEIN:Q13698:Voltage-dependent L-type calcium channel subunit alpha-1S;2457:PROTEIN:Q01668:Voltage-dependent L-type calcium channel subunit alpha-1D;3882:PROTEIN:O60840:Voltage-dependent L-type calcium channel subunit alpha-1F,O60840;Q01668;Q13698;Q13936,SUCCESS,AVAILABLE
+CHEMBL2096672,Monoamine transporters; Norepinephrine & serotonin,SELECTIVITY GROUP,Rattus norvegicus,10116,1165:PROTEIN:P31652:Sodium-dependent serotonin transporter;2355:PROTEIN:Q9WTR4:Transporter,P31652;Q9WTR4,SUCCESS,AVAILABLE
+CHEMBL2096682,"Sodium channel alpha subunits; brain (Types I, II, III)",PROTEIN FAMILY,Homo sapiens,9606,150:PROTEIN:P35498:Sodium channel protein type 1 subunit alpha;2506:PROTEIN:Q99250:Sodium channel protein type 2 subunit alpha;3467:PROTEIN:Q9NY46:Sodium channel protein type 3 subunit alpha,P35498;Q99250;Q9NY46,SUCCESS,AVAILABLE
+CHEMBL2096981,Cannabinoid receptor,PROTEIN FAMILY,Homo sapiens,9606,104:PROTEIN:P34972:Cannabinoid receptor 2;172:PROTEIN:P21554:Cannabinoid receptor 1,P21554;P34972,SUCCESS,AVAILABLE
+CHEMBL2096990,Monoamine transporters; Norepinephrine & dopamine,SELECTIVITY GROUP,Homo sapiens,9606,346:PROTEIN:Q01959:Sodium-dependent dopamine transporter;436:PROTEIN:P23975:Sodium-dependent noradrenaline transporter,P23975;Q01959,SUCCESS,AVAILABLE
+CHEMBL2097162,Muscarinic acetylcholine receptor,PROTEIN FAMILY,Mus musculus,10090,665:PROTEIN:Q920H4:Muscarinic acetylcholine receptor M5;1520:PROTEIN:Q9ERZ4:Muscarinic acetylcholine receptor M2;2049:PROTEIN:P12657:Muscarinic acetylcholine receptor M1;2888:PROTEIN:P32211:Muscarinic acetylcholine receptor M4;3411:PROTEIN:Q9ERZ3:Muscarinic acetylcholine receptor M3,P12657;P32211;Q920H4;Q9ERZ3;Q9ERZ4,SUCCESS,AVAILABLE
+CHEMBL210,Beta-2 adrenergic receptor,SINGLE PROTEIN,Homo sapiens,9606,213:PROTEIN:P07550:Beta-2 adrenergic receptor,P07550,SUCCESS,AVAILABLE
+CHEMBL211,Muscarinic acetylcholine receptor M2,SINGLE PROTEIN,Homo sapiens,9606,364:PROTEIN:P08172:Muscarinic acetylcholine receptor M2,P08172,SUCCESS,AVAILABLE
+CHEMBL2111346,Serotonin and norepinephrine transporters (SERT/NET),SELECTIVITY GROUP,Homo sapiens,9606,226:PROTEIN:P31645:Sodium-dependent serotonin transporter;436:PROTEIN:P23975:Sodium-dependent noradrenaline transporter,P23975;P31645,SUCCESS,AVAILABLE
+CHEMBL2111385,Cannabinoid receptor,PROTEIN FAMILY,Rattus norvegicus,10116,811:PROTEIN:Q9QZN9:Cannabinoid receptor 2;1891:PROTEIN:P20272:Cannabinoid receptor 1,P20272;Q9QZN9,SUCCESS,AVAILABLE
+CHEMBL213,Beta-1 adrenergic receptor,SINGLE PROTEIN,Homo sapiens,9606,185:PROTEIN:P08588:Beta-1 adrenergic receptor,P08588,SUCCESS,AVAILABLE
+CHEMBL214,5-hydroxytryptamine receptor 1A,SINGLE PROTEIN,Homo sapiens,9606,266:PROTEIN:P08908:5-hydroxytryptamine receptor 1A,P08908,SUCCESS,AVAILABLE
+CHEMBL2146315,Nuclear receptor subfamily 1 group I member 2,SINGLE PROTEIN,Rattus norvegicus,10116,6782:PROTEIN:Q9R1A7:Nuclear receptor subfamily 1 group I member 2,Q9R1A7,SUCCESS,AVAILABLE
+CHEMBL216,Muscarinic acetylcholine receptor M1,SINGLE PROTEIN,Homo sapiens,9606,170:PROTEIN:P11229:Muscarinic acetylcholine receptor M1,P11229,SUCCESS,AVAILABLE
+CHEMBL217,D(2) dopamine receptor,SINGLE PROTEIN,Homo sapiens,9606,129:PROTEIN:P14416:D(2) dopamine receptor,P14416,SUCCESS,AVAILABLE
+CHEMBL218,Cannabinoid receptor 1,SINGLE PROTEIN,Homo sapiens,9606,172:PROTEIN:P21554:Cannabinoid receptor 1,P21554,SUCCESS,AVAILABLE
+CHEMBL2189127,Monoacylglycerol lipase ABHD6,SINGLE PROTEIN,Homo sapiens,9606,7096:PROTEIN:Q9BV23:Monoacylglycerol lipase ABHD6,Q9BV23,SUCCESS,AVAILABLE
+CHEMBL219,D(4) dopamine receptor,SINGLE PROTEIN,Homo sapiens,9606,174:PROTEIN:P21917:D(4) dopamine receptor,P21917,SUCCESS,AVAILABLE
+CHEMBL220,Acetylcholinesterase,SINGLE PROTEIN,Homo sapiens,9606,357:PROTEIN:P22303:Acetylcholinesterase,P22303,SUCCESS,AVAILABLE
+CHEMBL2203,Motilin receptor,SINGLE PROTEIN,Homo sapiens,9606,544:PROTEIN:O43193:Motilin receptor,O43193,SUCCESS,AVAILABLE
+CHEMBL221,Prostaglandin G/H synthase 1,SINGLE PROTEIN,Homo sapiens,9606,162:PROTEIN:P23219:Prostaglandin G/H synthase 1,P23219,SUCCESS,AVAILABLE
+CHEMBL222,Sodium-dependent noradrenaline transporter,SINGLE PROTEIN,Homo sapiens,9606,436:PROTEIN:P23975:Sodium-dependent noradrenaline transporter,P23975,SUCCESS,AVAILABLE
+CHEMBL223,Alpha-1D adrenergic receptor,SINGLE PROTEIN,Homo sapiens,9606,233:PROTEIN:P25100:Alpha-1D adrenergic receptor,P25100,SUCCESS,AVAILABLE
+CHEMBL224,5-hydroxytryptamine receptor 2A,SINGLE PROTEIN,Homo sapiens,9606,308:PROTEIN:P28223:5-hydroxytryptamine receptor 2A,P28223,SUCCESS,AVAILABLE
+CHEMBL2243,Fatty-acid amide hydrolase 1,SINGLE PROTEIN,Homo sapiens,9606,584:PROTEIN:O00519:Fatty-acid amide hydrolase 1,O00519,SUCCESS,AVAILABLE
+CHEMBL225,5-hydroxytryptamine receptor 2C,SINGLE PROTEIN,Homo sapiens,9606,309:PROTEIN:P28335:5-hydroxytryptamine receptor 2C,P28335,SUCCESS,AVAILABLE
+CHEMBL226,Adenosine receptor A1,SINGLE PROTEIN,Homo sapiens,9606,159:PROTEIN:P30542:Adenosine receptor A1,P30542,SUCCESS,AVAILABLE
+CHEMBL2265,Liver carboxylesterase 1,SINGLE PROTEIN,Homo sapiens,9606,606:PROTEIN:P23141:Liver carboxylesterase 1,P23141,SUCCESS,AVAILABLE
+CHEMBL227,Type-1 angiotensin II receptor,SINGLE PROTEIN,Homo sapiens,9606,132:PROTEIN:P30556:Type-1 angiotensin II receptor,P30556,SUCCESS,AVAILABLE
+CHEMBL228,Sodium-dependent serotonin transporter,SINGLE PROTEIN,Homo sapiens,9606,226:PROTEIN:P31645:Sodium-dependent serotonin transporter,P31645,SUCCESS,AVAILABLE
+CHEMBL229,Alpha-1A adrenergic receptor,SINGLE PROTEIN,Homo sapiens,9606,146:PROTEIN:P35348:Alpha-1A adrenergic receptor,P35348,SUCCESS,AVAILABLE
+CHEMBL230,Prostaglandin G/H synthase 2,SINGLE PROTEIN,Homo sapiens,9606,148:PROTEIN:P35354:Prostaglandin G/H synthase 2,P35354,SUCCESS,AVAILABLE
+CHEMBL231,Histamine H1 receptor,SINGLE PROTEIN,Homo sapiens,9606,121:PROTEIN:P35367:Histamine H1 receptor,P35367,SUCCESS,AVAILABLE
+CHEMBL2327,Substance-K receptor,SINGLE PROTEIN,Homo sapiens,9606,668:PROTEIN:P21452:Substance-K receptor,P21452,SUCCESS,AVAILABLE
+CHEMBL233,Mu-type opioid receptor,SINGLE PROTEIN,Homo sapiens,9606,349:PROTEIN:P35372:Mu-type opioid receptor,P35372,SUCCESS,AVAILABLE
+CHEMBL2335,Lysosomal Pro-X carboxypeptidase,SINGLE PROTEIN,Homo sapiens,9606,676:PROTEIN:P42785:Lysosomal Pro-X carboxypeptidase,P42785,SUCCESS,AVAILABLE
+CHEMBL234,D(3) dopamine receptor,SINGLE PROTEIN,Homo sapiens,9606,149:PROTEIN:P35462:D(3) dopamine receptor,P35462,SUCCESS,AVAILABLE
+CHEMBL236,Delta-type opioid receptor,SINGLE PROTEIN,Homo sapiens,9606,242:PROTEIN:P41143:Delta-type opioid receptor,P41143,SUCCESS,AVAILABLE
+CHEMBL2362975,No relevant target,NO TARGET,,,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL2366640,Carnation latent virus,ORGANISM,Carnation latent virus,12164,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL2366831,Carnation ringspot virus,ORGANISM,Carnation ringspot virus,12268,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL2366935,Carnation mottle virus,ORGANISM,Carnation mottle virus,11986,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL2367137,Carnation Italian ringspot virus,ORGANISM,Carnation Italian ringspot virus,39443,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL2367286,Carnation vein mottle virus,ORGANISM,Carnation vein mottle virus,82847,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL2367289,Carnation etched ring virus,ORGANISM,Carnation etched ring virus,10640,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL237,Kappa-type opioid receptor,SINGLE PROTEIN,Homo sapiens,9606,177:PROTEIN:P41145:Kappa-type opioid receptor,P41145,SUCCESS,AVAILABLE
+CHEMBL238,Sodium-dependent dopamine transporter,SINGLE PROTEIN,Homo sapiens,9606,346:PROTEIN:Q01959:Sodium-dependent dopamine transporter,Q01959,SUCCESS,AVAILABLE
+CHEMBL2384898,N-arachidonyl glycine receptor,SINGLE PROTEIN,Homo sapiens,9606,8157:PROTEIN:Q14330:N-arachidonyl glycine receptor,Q14330,SUCCESS,AVAILABLE
+CHEMBL240,Voltage-gated inwardly rectifying potassium channel KCNH2,SINGLE PROTEIN,Homo sapiens,9606,295:PROTEIN:Q12809:Voltage-gated inwardly rectifying potassium channel KCNH2,Q12809,SUCCESS,AVAILABLE
+CHEMBL241,"cGMP-inhibited 3',5'-cyclic phosphodiesterase 3A",SINGLE PROTEIN,Homo sapiens,9606,"379:PROTEIN:Q14432:cGMP-inhibited 3',5'-cyclic phosphodiesterase 3A",Q14432,SUCCESS,AVAILABLE
+CHEMBL2414,C-C chemokine receptor type 4,SINGLE PROTEIN,Homo sapiens,9606,754:PROTEIN:P51679:C-C chemokine receptor type 4,P51679,SUCCESS,AVAILABLE
+CHEMBL242,Estrogen receptor beta,SINGLE PROTEIN,Homo sapiens,9606,317:PROTEIN:Q92731:Estrogen receptor beta,Q92731,SUCCESS,AVAILABLE
+CHEMBL2434,C-X-C chemokine receptor type 2,SINGLE PROTEIN,Homo sapiens,9606,775:PROTEIN:P25025:C-X-C chemokine receptor type 2,P25025,SUCCESS,AVAILABLE
+CHEMBL245,Muscarinic acetylcholine receptor M3,SINGLE PROTEIN,Homo sapiens,9606,69:PROTEIN:P20309:Muscarinic acetylcholine receptor M3,P20309,SUCCESS,AVAILABLE
+CHEMBL246,Beta-3 adrenergic receptor,SINGLE PROTEIN,Homo sapiens,9606,2091:PROTEIN:P13945:Beta-3 adrenergic receptor,P13945,SUCCESS,AVAILABLE
+CHEMBL248,Neutrophil elastase,SINGLE PROTEIN,Homo sapiens,9606,366:PROTEIN:P08246:Neutrophil elastase,P08246,SUCCESS,AVAILABLE
+CHEMBL249,Substance-P receptor,SINGLE PROTEIN,Homo sapiens,9606,235:PROTEIN:P25103:Substance-P receptor,P25103,SUCCESS,AVAILABLE
+CHEMBL250,Platelet-activating factor receptor,SINGLE PROTEIN,Homo sapiens,9606,127:PROTEIN:P25105:Platelet-activating factor receptor,P25105,SUCCESS,AVAILABLE
+CHEMBL251,Adenosine receptor A2a,SINGLE PROTEIN,Homo sapiens,9606,326:PROTEIN:P29274:Adenosine receptor A2a,P29274,SUCCESS,AVAILABLE
+CHEMBL252,Endothelin-1 receptor,SINGLE PROTEIN,Homo sapiens,9606,234:PROTEIN:P25101:Endothelin-1 receptor,P25101,SUCCESS,AVAILABLE
+CHEMBL2528,Cholinesterase,SINGLE PROTEIN,Mus musculus,10090,867:PROTEIN:Q03311:Cholinesterase,Q03311,SUCCESS,AVAILABLE
+CHEMBL253,Cannabinoid receptor 2,SINGLE PROTEIN,Homo sapiens,9606,104:PROTEIN:P34972:Cannabinoid receptor 2,P34972,SUCCESS,AVAILABLE
+CHEMBL256,Adenosine receptor A3,SINGLE PROTEIN,Homo sapiens,9606,275:PROTEIN:P0DMS8:Adenosine receptor A3,P0DMS8,SUCCESS,AVAILABLE
+CHEMBL258,Tyrosine-protein kinase Lck,SINGLE PROTEIN,Homo sapiens,9606,382:PROTEIN:P06239:Tyrosine-protein kinase Lck,P06239,SUCCESS,AVAILABLE
+CHEMBL259,Melanocortin receptor 4,SINGLE PROTEIN,Homo sapiens,9606,1215:PROTEIN:P32245:Melanocortin receptor 4,P32245,SUCCESS,AVAILABLE
+CHEMBL260,Mitogen-activated protein kinase 14,SINGLE PROTEIN,Homo sapiens,9606,2937:PROTEIN:Q16539:Mitogen-activated protein kinase 14,Q16539,SUCCESS,AVAILABLE
+CHEMBL2622,Aldo-keto reductase family 1 member B1,SINGLE PROTEIN,Rattus norvegicus,10116,957:PROTEIN:P07943:Aldo-keto reductase family 1 member B1,P07943,SUCCESS,AVAILABLE
+CHEMBL264,Histamine H3 receptor,SINGLE PROTEIN,Homo sapiens,9606,2467:PROTEIN:Q9Y5N1:Histamine H3 receptor,Q9Y5N1,SUCCESS,AVAILABLE
+CHEMBL273,5-hydroxytryptamine receptor 1A,SINGLE PROTEIN,Rattus norvegicus,10116,3093:PROTEIN:P19327:5-hydroxytryptamine receptor 1A,P19327,SUCCESS,AVAILABLE
+CHEMBL274,C-C chemokine receptor type 5,SINGLE PROTEIN,Homo sapiens,9606,256:PROTEIN:P51681:C-C chemokine receptor type 5,P51681,SUCCESS,AVAILABLE
+CHEMBL276,Muscarinic acetylcholine receptor M1,SINGLE PROTEIN,Rattus norvegicus,10116,10:PROTEIN:P08482:Muscarinic acetylcholine receptor M1,P08482,SUCCESS,AVAILABLE
+CHEMBL2799,Sodium-dependent dopamine transporter,SINGLE PROTEIN,Mus musculus,10090,1129:PROTEIN:Q61327:Sodium-dependent dopamine transporter,Q61327,SUCCESS,AVAILABLE
+CHEMBL287,Sigma non-opioid intracellular receptor 1,SINGLE PROTEIN,Homo sapiens,9606,186:PROTEIN:Q99720:Sigma non-opioid intracellular receptor 1,Q99720,SUCCESS,AVAILABLE
+CHEMBL288,"3',5'-cyclic-AMP phosphodiesterase 4D",SINGLE PROTEIN,Homo sapiens,9606,"2079:PROTEIN:Q08499:3',5'-cyclic-AMP phosphodiesterase 4D",Q08499,SUCCESS,AVAILABLE
+CHEMBL289,Cytochrome P450 2D6,SINGLE PROTEIN,Homo sapiens,9606,2197:PROTEIN:P10635:Cytochrome P450 2D6,P10635,SUCCESS,AVAILABLE
+CHEMBL298,Gastrin/cholecystokinin type B receptor,SINGLE PROTEIN,Homo sapiens,9606,109:PROTEIN:P32239:Gastrin/cholecystokinin type B receptor,P32239,SUCCESS,AVAILABLE
+CHEMBL2986,Sodium-dependent dopamine transporter,SINGLE PROTEIN,Bos taurus,9913,1317:PROTEIN:P27922:Sodium-dependent dopamine transporter,P27922,SUCCESS,AVAILABLE
+CHEMBL299,Protein kinase C alpha type,SINGLE PROTEIN,Homo sapiens,9606,966:PROTEIN:P17252:Protein kinase C alpha type,P17252,SUCCESS,AVAILABLE
+CHEMBL3037,Cannabinoid receptor 1,SINGLE PROTEIN,Mus musculus,10090,1364:PROTEIN:P47746:Cannabinoid receptor 1,P47746,SUCCESS,AVAILABLE
+CHEMBL304,Norepinephrine transporter,SINGLE PROTEIN,Rattus norvegicus,10116,2355:PROTEIN:Q9WTR4:Transporter,Q9WTR4,SUCCESS,AVAILABLE
+CHEMBL3048,Nitric oxide synthase 1,SINGLE PROTEIN,Rattus norvegicus,10116,1375:PROTEIN:P29476:Nitric oxide synthase 1,P29476,SUCCESS,AVAILABLE
+CHEMBL3072,Androgen receptor,SINGLE PROTEIN,Rattus norvegicus,10116,1400:PROTEIN:P15207:Androgen receptor,P15207,SUCCESS,AVAILABLE
+CHEMBL3097,Acetylcholine receptor subunit alpha,SINGLE PROTEIN,Torpedo californica,7787,1424:PROTEIN:P02710:Acetylcholine receptor subunit alpha,P02710,SUCCESS,AVAILABLE
+CHEMBL313,Sodium-dependent serotonin transporter,SINGLE PROTEIN,Rattus norvegicus,10116,1165:PROTEIN:P31652:Sodium-dependent serotonin transporter,P31652,SUCCESS,AVAILABLE
+CHEMBL315,Alpha-1B adrenergic receptor,SINGLE PROTEIN,Rattus norvegicus,10116,25:PROTEIN:P15823:Alpha-1B adrenergic receptor,P15823,SUCCESS,AVAILABLE
+CHEMBL3157,B2 bradykinin receptor,SINGLE PROTEIN,Homo sapiens,9606,1482:PROTEIN:P30411:B2 bradykinin receptor,P30411,SUCCESS,AVAILABLE
+CHEMBL319,Alpha-1A adrenergic receptor,SINGLE PROTEIN,Rattus norvegicus,10116,45:PROTEIN:P43140:Alpha-1A adrenergic receptor,P43140,SUCCESS,AVAILABLE
+CHEMBL321,Matrix metalloproteinase-9,SINGLE PROTEIN,Homo sapiens,9606,2453:PROTEIN:P14780:Matrix metalloproteinase-9,P14780,SUCCESS,AVAILABLE
+CHEMBL3243,Receptor-type tyrosine-protein phosphatase C,SINGLE PROTEIN,Homo sapiens,9606,1564:PROTEIN:P08575:Receptor-type tyrosine-protein phosphatase C,P08575,SUCCESS,AVAILABLE
+CHEMBL3259470,G-protein coupled receptor 183,SINGLE PROTEIN,Homo sapiens,9606,8555:PROTEIN:P32249:G-protein coupled receptor 183,P32249,SUCCESS,AVAILABLE
+CHEMBL330,"Glutamate receptor ionotropic, NMDA 1",SINGLE PROTEIN,Rattus norvegicus,10116,"44:PROTEIN:P35439:Glutamate receptor ionotropic, NMDA 1",P35439,SUCCESS,AVAILABLE
+CHEMBL332,Interstitial collagenase,SINGLE PROTEIN,Homo sapiens,9606,3290:PROTEIN:P03956:Interstitial collagenase,P03956,SUCCESS,AVAILABLE
+CHEMBL3335,Cytochrome P450 2B1,SINGLE PROTEIN,Rattus norvegicus,10116,1655:PROTEIN:P00176:Cytochrome P450 2B1,P00176,SUCCESS,AVAILABLE
+CHEMBL3356,Cytochrome P450 1A2,SINGLE PROTEIN,Homo sapiens,9606,1678:PROTEIN:P05177:Cytochrome P450 1A2,P05177,SUCCESS,AVAILABLE
+CHEMBL3371,5-hydroxytryptamine receptor 6,SINGLE PROTEIN,Homo sapiens,9606,1693:PROTEIN:P50406:5-hydroxytryptamine receptor 6,P50406,SUCCESS,AVAILABLE
+CHEMBL338,Sodium-dependent dopamine transporter,SINGLE PROTEIN,Rattus norvegicus,10116,1719:PROTEIN:P23977:Sodium-dependent dopamine transporter,P23977,SUCCESS,AVAILABLE
+CHEMBL3385,Mitogen-activated protein kinase 3,SINGLE PROTEIN,Homo sapiens,9606,37:PROTEIN:P27361:Mitogen-activated protein kinase 3,P27361,SUCCESS,AVAILABLE
+CHEMBL3392921,Glycine receptor,PROTEIN COMPLEX GROUP,Rattus norvegicus,10116,669:PROTEIN:P22771:Glycine receptor subunit alpha-2;1013:PROTEIN:P24524:Glycine receptor subunit alpha-3;1567:PROTEIN:P07727:Glycine receptor subunit alpha-1;2445:PROTEIN:P20781:Glycine receptor subunit beta,P07727;P20781;P22771;P24524,SUCCESS,AVAILABLE
+CHEMBL3397,Cytochrome P450 2C9,SINGLE PROTEIN,Homo sapiens,9606,1718:PROTEIN:P11712:Cytochrome P450 2C9,P11712,SUCCESS,AVAILABLE
+CHEMBL340,Cytochrome P450 3A4,SINGLE PROTEIN,Homo sapiens,9606,151:PROTEIN:P08684:Cytochrome P450 3A4,P08684,SUCCESS,AVAILABLE
+CHEMBL3401,Nuclear receptor subfamily 1 group I member 2,SINGLE PROTEIN,Homo sapiens,9606,1723:PROTEIN:O75469:Nuclear receptor subfamily 1 group I member 2,O75469,SUCCESS,AVAILABLE
+CHEMBL343,Gamma-aminobutyric acid receptor subunit alpha-1,SINGLE PROTEIN,Rattus norvegicus,10116,48:PROTEIN:P62813:Gamma-aminobutyric acid receptor subunit alpha-1,P62813,SUCCESS,AVAILABLE
+CHEMBL345,Nucleic Acid,NUCLEIC-ACID,,,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL3455,Fatty-acid amide hydrolase 1,SINGLE PROTEIN,Mus musculus,10090,1776:PROTEIN:O08914:Fatty-acid amide hydrolase 1,O08914,SUCCESS,AVAILABLE
+CHEMBL3459,5-hydroxytryptamine receptor 1B,SINGLE PROTEIN,Rattus norvegicus,10116,1780:PROTEIN:P28564:5-hydroxytryptamine receptor 1B,P28564,SUCCESS,AVAILABLE
+CHEMBL3464,"Nitric oxide synthase, inducible",SINGLE PROTEIN,Mus musculus,10090,"1785:PROTEIN:P29477:Nitric oxide synthase, inducible",P29477,SUCCESS,AVAILABLE
+CHEMBL3491,Cytochrome P450 2J2,SINGLE PROTEIN,Homo sapiens,9606,1812:PROTEIN:P51589:Cytochrome P450 2J2,P51589,SUCCESS,AVAILABLE
+CHEMBL351,Salmonella typhimurium,ORGANISM,Salmonella enterica subsp. enterica serovar Typhimurium,90371,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL352,Staphylococcus aureus,ORGANISM,Staphylococcus aureus,1280,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL354,Escherichia coli,ORGANISM,Escherichia coli,562,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL3571,Cannabinoid receptor 1,SINGLE PROTEIN,Rattus norvegicus,10116,1891:PROTEIN:P20272:Cannabinoid receptor 1,P20272,SUCCESS,AVAILABLE
+CHEMBL3577,Aldehyde dehydrogenase 1A1,SINGLE PROTEIN,Homo sapiens,9606,1897:PROTEIN:P00352:Aldehyde dehydrogenase 1A1,P00352,SUCCESS,AVAILABLE
+CHEMBL3602,Sigma non-opioid intracellular receptor 1,SINGLE PROTEIN,Rattus norvegicus,10116,1922:PROTEIN:Q9R0C9:Sigma non-opioid intracellular receptor 1,Q9R0C9,SUCCESS,AVAILABLE
+CHEMBL3622,Cytochrome P450 2C19,SINGLE PROTEIN,Homo sapiens,9606,1939:PROTEIN:P33261:Cytochrome P450 2C19,P33261,SUCCESS,AVAILABLE
+CHEMBL364,Plasmodium falciparum,ORGANISM,Plasmodium falciparum,5833,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL366,Candida albicans,ORGANISM,Candida albicans,5476,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL369,Cavia porcellus,ORGANISM,Cavia porcellus,10141,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL3691,Autotaxin,SINGLE PROTEIN,Homo sapiens,9606,2006:PROTEIN:Q13822:Autotaxin,Q13822,SUCCESS,AVAILABLE
+CHEMBL372,Homo sapiens,ORGANISM,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL373,Canis familiaris,ORGANISM,Canis lupus familiaris,9615,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL374,Oryctolagus cuniculus,ORGANISM,Oryctolagus cuniculus,9986,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL375,Mus musculus,ORGANISM,Mus musculus,10090,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL376,Rattus norvegicus,ORGANISM,Rattus norvegicus,10116,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL3762,Voltage-dependent L-type calcium channel subunit alpha-1C,SINGLE PROTEIN,Rattus norvegicus,10116,2078:PROTEIN:P22002:Voltage-dependent L-type calcium channel subunit alpha-1C,P22002,SUCCESS,AVAILABLE
+CHEMBL387,MCF7,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL3879801,NON-PROTEIN TARGET,NON-MOLECULAR,,,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL390,PC-3,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL392,A549,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL394,HCT-116,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL395,HepG2,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL400,MDA-MB-231,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL401,"Glutamate receptor ionotropic, NMDA 2C",SINGLE PROTEIN,Rattus norvegicus,10116,"54:PROTEIN:Q00961:Glutamate receptor ionotropic, NMDA 2C",Q00961,SUCCESS,AVAILABLE
+CHEMBL4015,C-C chemokine receptor type 2,SINGLE PROTEIN,Homo sapiens,9606,2334:PROTEIN:P41597:C-C chemokine receptor type 2,P41597,SUCCESS,AVAILABLE
+CHEMBL4018,Neuropeptide Y receptor type 2,SINGLE PROTEIN,Homo sapiens,9606,2337:PROTEIN:P49146:Neuropeptide Y receptor type 2,P49146,SUCCESS,AVAILABLE
+CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,SINGLE PROTEIN,Homo sapiens,9606,312:PROTEIN:P04035:3-hydroxy-3-methylglutaryl-coenzyme A reductase,P04035,SUCCESS,AVAILABLE
+CHEMBL4029,C-X-C chemokine receptor type 1,SINGLE PROTEIN,Homo sapiens,9606,2348:PROTEIN:P25024:C-X-C chemokine receptor type 1,P25024,SUCCESS,AVAILABLE
+CHEMBL4040,Mitogen-activated protein kinase 1,SINGLE PROTEIN,Homo sapiens,9606,40:PROTEIN:P28482:Mitogen-activated protein kinase 1,P28482,SUCCESS,AVAILABLE
+CHEMBL4042,Prostaglandin G/H synthase 1,SINGLE PROTEIN,Rattus norvegicus,10116,2361:PROTEIN:Q63921:Prostaglandin G/H synthase 1,Q63921,SUCCESS,AVAILABLE
+CHEMBL4071,Cathepsin G,SINGLE PROTEIN,Homo sapiens,9606,2390:PROTEIN:P08311:Cathepsin G,P08311,SUCCESS,AVAILABLE
+CHEMBL4074,Angiotensin-converting enzyme,SINGLE PROTEIN,Oryctolagus cuniculus,9986,2393:PROTEIN:P12822:Angiotensin-converting enzyme,P12822,SUCCESS,AVAILABLE
+CHEMBL4153,Sigma non-opioid intracellular receptor 1,SINGLE PROTEIN,Cavia porcellus,10141,2473:PROTEIN:Q60492:Sigma non-opioid intracellular receptor 1,Q60492,SUCCESS,AVAILABLE
+CHEMBL4191,Monoglyceride lipase,SINGLE PROTEIN,Homo sapiens,9606,2510:PROTEIN:Q99685:Monoglyceride lipase,Q99685,SUCCESS,AVAILABLE
+CHEMBL4302,ATP-dependent translocase ABCB1,SINGLE PROTEIN,Homo sapiens,9606,2619:PROTEIN:P08183:ATP-dependent translocase ABCB1,P08183,SUCCESS,AVAILABLE
+CHEMBL4303835,SARS-CoV-2,ORGANISM,Severe acute respiratory syndrome coronavirus 2,2697049,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL4303840,Vero C1008,CELL-LINE,Chlorocebus sabaeus,60711,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL4354,Mu-type opioid receptor,SINGLE PROTEIN,Cavia porcellus,10141,2671:PROTEIN:P97266:Mu-type opioid receptor,P97266,SUCCESS,AVAILABLE
+CHEMBL4358,Polyunsaturated fatty acid lipoxygenase ALOX15,SINGLE PROTEIN,Oryctolagus cuniculus,9986,2675:PROTEIN:P12530:Polyunsaturated fatty acid lipoxygenase ALOX15,P12530,SUCCESS,AVAILABLE
+CHEMBL4445,Protein phosphatase 3 catalytic subunit alpha,SINGLE PROTEIN,Homo sapiens,9606,2762:PROTEIN:Q08209:Protein phosphatase 3 catalytic subunit alpha,Q08209,SUCCESS,AVAILABLE
+CHEMBL4607,Type-2 angiotensin II receptor,SINGLE PROTEIN,Homo sapiens,9606,2924:PROTEIN:P50052:Type-2 angiotensin II receptor,P50052,SUCCESS,AVAILABLE
+CHEMBL4608,Melanocortin receptor 5,SINGLE PROTEIN,Homo sapiens,9606,2925:PROTEIN:P33032:Melanocortin receptor 5,P33032,SUCCESS,AVAILABLE
+CHEMBL4616,Growth hormone secretagogue receptor type 1,SINGLE PROTEIN,Homo sapiens,9606,2933:PROTEIN:Q92847:Growth hormone secretagogue receptor type 1,Q92847,SUCCESS,AVAILABLE
+CHEMBL4644,Melanocortin receptor 3,SINGLE PROTEIN,Homo sapiens,9606,2962:PROTEIN:P41968:Melanocortin receptor 3,P41968,SUCCESS,AVAILABLE
+CHEMBL4729,Cytochrome P450 2B6,SINGLE PROTEIN,Homo sapiens,9606,3046:PROTEIN:P20813:Cytochrome P450 2B6,P20813,SUCCESS,AVAILABLE
+CHEMBL4777,Neuropeptide Y receptor type 1,SINGLE PROTEIN,Homo sapiens,9606,3094:PROTEIN:P25929:Neuropeptide Y receptor type 1,P25929,SUCCESS,AVAILABLE
+CHEMBL4801,Caspase-1,SINGLE PROTEIN,Homo sapiens,9606,3119:PROTEIN:P29466:Caspase-1,P29466,SUCCESS,AVAILABLE
+CHEMBL4835,L-lactate dehydrogenase A chain,SINGLE PROTEIN,Homo sapiens,9606,3151:PROTEIN:P00338:L-lactate dehydrogenase A chain,P00338,SUCCESS,AVAILABLE
+CHEMBL4940,L-lactate dehydrogenase B chain,SINGLE PROTEIN,Homo sapiens,9606,3253:PROTEIN:P07195:L-lactate dehydrogenase B chain,P07195,SUCCESS,AVAILABLE
+CHEMBL5017,5-hydroxytryptamine receptor 4,SINGLE PROTEIN,Cavia porcellus,10141,3329:PROTEIN:O70528:5-hydroxytryptamine receptor 4,O70528,SUCCESS,AVAILABLE
+CHEMBL5032,Sodium-dependent dopamine transporter,SINGLE PROTEIN,Macaca fascicularis,9541,3343:PROTEIN:Q9GJT6:Sodium-dependent dopamine transporter,Q9GJT6,SUCCESS,AVAILABLE
+CHEMBL5144,Vasoactive intestinal polypeptide receptor 1,SINGLE PROTEIN,Homo sapiens,9606,3448:PROTEIN:P32241:Vasoactive intestinal polypeptide receptor 1,P32241,SUCCESS,AVAILABLE
+CHEMBL5160,Transient receptor potential cation channel subfamily A member 1,SINGLE PROTEIN,Rattus norvegicus,10116,3464:PROTEIN:Q6RI86:Transient receptor potential cation channel subfamily A member 1,Q6RI86,SUCCESS,AVAILABLE
+CHEMBL5281,Cytochrome P450 2E1,SINGLE PROTEIN,Homo sapiens,9606,5118:PROTEIN:P05181:Cytochrome P450 2E1,P05181,SUCCESS,AVAILABLE
+CHEMBL5282,Cytochrome P450 2A6,SINGLE PROTEIN,Homo sapiens,9606,3579:PROTEIN:P11509:Cytochrome P450 2A6,P11509,SUCCESS,AVAILABLE
+CHEMBL5303741,Gamma-aminobutyric acid receptor subunit alpha-1/alpha-2/beta-2/gamma-2,PROTEIN COMPLEX,Homo sapiens,9606,23:PROTEIN:P14867:Gamma-aminobutyric acid receptor subunit alpha-1;47:PROTEIN:P47870:Gamma-aminobutyric acid receptor subunit beta-2;79:PROTEIN:P18507:Gamma-aminobutyric acid receptor subunit gamma-2;3269:PROTEIN:P47869:Gamma-aminobutyric acid receptor subunit alpha-2,P14867;P18507;P47869;P47870,SUCCESS,AVAILABLE
+CHEMBL5373,Cannabinoid receptor 2,SINGLE PROTEIN,Mus musculus,10090,3669:PROTEIN:P47936:Cannabinoid receptor 2,P47936,SUCCESS,AVAILABLE
+CHEMBL5445,Sodium- and chloride-dependent GABA transporter 1,SINGLE PROTEIN,Mus musculus,10090,3738:PROTEIN:P31648:Sodium- and chloride-dependent GABA transporter 1,P31648,SUCCESS,AVAILABLE
+CHEMBL5486,Insulin receptor,SINGLE PROTEIN,Rattus norvegicus,10116,3778:PROTEIN:P15127:Insulin receptor,P15127,SUCCESS,AVAILABLE
+CHEMBL5516,Lysophosphatidylserine lipase ABHD12,SINGLE PROTEIN,Homo sapiens,9606,3808:PROTEIN:Q8N2K0:Lysophosphatidylserine lipase ABHD12,Q8N2K0,SUCCESS,AVAILABLE
+CHEMBL5619,DNA repair nuclease/redox regulator APEX1,SINGLE PROTEIN,Homo sapiens,9606,3920:PROTEIN:P27695:DNA repair nuclease/redox regulator APEX1,P27695,SUCCESS,AVAILABLE
+CHEMBL5845,Glycine receptor subunit alpha-1,SINGLE PROTEIN,Homo sapiens,9606,4289:PROTEIN:P23415:Glycine receptor subunit alpha-1,P23415,SUCCESS,AVAILABLE
+CHEMBL5849,Mas-related G-protein coupled receptor member X2,SINGLE PROTEIN,Homo sapiens,9606,4309:PROTEIN:Q96LB1:Mas-related G-protein coupled receptor member X2,Q96LB1,SUCCESS,AVAILABLE
+CHEMBL6007,Transient receptor potential cation channel subfamily A member 1,SINGLE PROTEIN,Homo sapiens,9606,4529:PROTEIN:O75762:Transient receptor potential cation channel subfamily A member 1,O75762,SUCCESS,AVAILABLE
+CHEMBL6066225,N-arachidonyl glycine receptor,SINGLE PROTEIN,Mus musculus,10090,23416:PROTEIN:Q8K1Z6:N-arachidonyl glycine receptor,Q8K1Z6,SUCCESS,AVAILABLE
+CHEMBL612442,Monoclonal antibody (mAb) 2E2,UNKNOWN,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL612545,Unchecked,UNCHECKED,,,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL612558,ADMET,ADMET,,,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL612647,Nakaseomyces glabratus,ORGANISM,Nakaseomyces glabratus,5478,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL612670,Felis catus,ORGANISM,Felis catus,9685,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL612868,Candida parapsilosis,ORGANISM,Candida parapsilosis,5480,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL612891,Tetrahymena pyriformis,ORGANISM,Tetrahymena pyriformis,5908,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL612906,Lithobates pipiens,ORGANISM,Lithobates pipiens,8404,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL613070,Bacillus cereus,ORGANISM,Bacillus cereus,1396,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL613348,Colletotrichum gloeosporioides,ORGANISM,Colletotrichum gloeosporioides,474922,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL613416,Blood,TISSUE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL613469,Musca domestica,ORGANISM,Musca domestica,7370,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL613484,Columba livia,ORGANISM,Columba livia,8932,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL613489,Bos taurus,ORGANISM,Bos taurus,9913,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL613652,Plasma,TISSUE,Rattus norvegicus,10116,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL613829,NCI/ADR-RES,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL613847,Cynomolgus monkey,ORGANISM,Macaca fascicularis,9541,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL613898,Hemozoin,MACROMOLECULE,Plasmodium falciparum,5833,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614058,Caco-2,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614123,J774,CELL-LINE,Mus musculus,10090,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614128,MCF7-VP,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614212,OVCAR,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614218,P388/ADR,CELL-LINE,Mus musculus,10090,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614403,Vibrio parahaemolyticus,ORGANISM,Vibrio parahaemolyticus,670,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614774,T-24,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614874,Monkey,ORGANISM,Cercopithecidae,9527,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614875,Rhesus monkey,ORGANISM,Macaca mulatta,9544,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614910,SH-SY5Y,CELL-LINE,Homo sapiens,9606,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL614974,Listeria monocytogenes,ORGANISM,Listeria monocytogenes,1639,,,SUCCESS,NO_COMPONENT_REPORTED
+CHEMBL6184,Transporter,SINGLE PROTEIN,Rattus norvegicus,10116,4763:PROTEIN:Q63380:Transporter,Q63380,SUCCESS,AVAILABLE

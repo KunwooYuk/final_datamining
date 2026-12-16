@@ -1,0 +1,13 @@
+﻿panel,node_label,role,source_file_or_record,context,visual_type
+A,PCP once at P7,study design,PMID 28648819,mouse,box
+A,Delta-9-THC P55-80,study design,PMID 28648819,mouse,box
+A,Selected behavior potentiation; NR1/CB1 expression changes,direct reported outcome,PMID 28648819,mouse,box
+A,AO 341 relevance / synergy unclassified / no full AOP,interpretive boundary,literature_validation.csv; aop_case_applicability.csv,context note,box
+A-context,Adult-rat subchronic PCP model; dose/endpoint-variable THC effects,separate contextual study,PMID 32163506,rat,unconnected callout
+A-context,Shared CHEMBL218 target records; heterogeneous endpoints,database context only,shared_target_evidence_summary.csv,Homo sapiens target annotation,unconnected callout
+B,Ethanol before IV cocaine,study design,PMID 14636972,human,box
+B,Cocaethylene 17짹6%; urinary benzoylecgonine decreased,direct PK observation,PMID 14636972,human,box
+B,PK interaction; not AO341 or formal synergy,interpretive boundary,literature_validation.csv,human acute,box
+C,CYP2B6 variation,guideline evidence,PMID 38863207,human clinical evidence,box
+C,"Methadone PK difference, especially S-methadone",PK finding,PMID 38863207,human clinical evidence,box
+C,No routine genotype-based standard dose change; no individual probability,clinical boundary,PMID 38863207,guideline,box

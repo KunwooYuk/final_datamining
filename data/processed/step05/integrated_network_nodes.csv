@@ -1,0 +1,81 @@
+﻿node_type,node_id,label
+Chemical,COCAINE,Cocaine
+Chemical,ETHANOL,Ethanol
+Chemical,METHADONE,Methadone
+Chemical,PCP,Phencyclidine
+Chemical,THC9,Delta-9-tetrahydrocannabinol
+ChEMBL target,CHEMBL1907603,Glutamate NMDA receptor; GRIN1/GRIN2B
+ChEMBL target,CHEMBL1907604,Glutamate NMDA receptor; GRIN1/GRIN2A
+ChEMBL target,CHEMBL1907608,Glutamate NMDA receptor
+ChEMBL target,CHEMBL2094124,Glutamate [NMDA] receptor
+ChEMBL target,CHEMBL218,Cannabinoid receptor 1
+Protein,P21554,Cannabinoid receptor 1
+ChEMBL target,CHEMBL228,Sodium-dependent serotonin transporter
+Protein,P31645,Sodium-dependent serotonin transporter
+ChEMBL target,CHEMBL233,Mu-type opioid receptor
+Protein,P35372,Mu-type opioid receptor
+ChEMBL target,CHEMBL238,Sodium-dependent dopamine transporter
+Protein,Q01959,Sodium-dependent dopamine transporter
+ChEMBL target,CHEMBL253,Cannabinoid receptor 2
+Protein,P34972,Cannabinoid receptor 2
+ChEMBL target,CHEMBL3037,Cannabinoid receptor 1
+ChEMBL target,CHEMBL330,"Glutamate receptor ionotropic, NMDA 1"
+ChEMBL target,CHEMBL401,"Glutamate receptor ionotropic, NMDA 2C"
+ChEMBL target,CHEMBL4729,Cytochrome P450 2B6
+ChEMBL target,CHEMBL5373,Cannabinoid receptor 2
+CTD chemical,D010622,Phencyclidine
+CTD chemical,D003042,Cocaine
+CTD chemical,D008691,Methadone
+Gene,6532,SLC6A4
+Gene,4988,OPRM1
+Gene,1268,CNR1
+Gene,ENSG00000142319,SLC6A3
+Gene,1269,CNR2
+Protein,Q05586,Q05586
+Protein,Q13224,Q13224
+Protein,Q12879,Q12879
+Protein,P35439,P35439
+Protein,Q00959,Q00959
+Protein,Q00960,Q00960
+Protein,Q00961,Q00961
+Protein,Q62645,Q62645
+Protein,Q8VHN2,Q8VHN2
+Protein,Q9R1M7,Q9R1M7
+Protein,O15399,O15399
+Protein,O60391,O60391
+Protein,Q14957,Q14957
+Protein,Q8TCU5,Q8TCU5
+Gene,6531,SLC6A3
+Protein,P47746,P47746
+Protein,P20813,P20813
+Protein,P47936,P47936
+Pathway,R-HSA-373076,Class A/1 (Rhodopsin-like receptors)
+Pathway,R-HSA-418594,G alpha (i) signalling events
+Pathway,R-HSA-111885,Opioid Signalling
+Pathway,R-HSA-202040,G-protein activation
+Pathway,R-HSA-375276,Peptide ligand-binding receptors
+Pathway,R-HSA-6785807,Interleukin-4 and Interleukin-13 signaling
+Pathway,R-HSA-9022699,MECP2 regulates neuronal receptors and channels
+Pathway,R-HSA-379401,Dopamine clearance from the synaptic cleft
+Pathway,R-HSA-442660,SLC-mediated transport of neurotransmitters
+Pathway,R-HSA-5619081,Defective neurotransmitter clearance by SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS)
+Pathway,R-HSA-5660724,Defective transport of neurotransmitters by SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS)
+Pathway,R-HSA-380615,Serotonin clearance from the synaptic cleft
+Disease,MESH:D007859,Learning Disabilities
+Disease,MESH:D011605,"Psychoses, Substance-Induced"
+Disease,MESH:D012559,Schizophrenia
+Disease,MESH:D001008,Anxiety Disorders
+Disease,MESH:D001714,Bipolar Disorder
+Disease,MESH:D003072,Cognition Disorders
+Disease,MESH:D003866,Depressive Disorder
+Disease,MESH:D008569,Memory Disorders
+Disease,MESH:D011595,Psychomotor Agitation
+Disease,MESH:D011596,Psychomotor Disorders
+Disease,MESH:D011618,Psychotic Disorders
+Disease,MESH:D020018,"Sexual Dysfunctions, Psychological"
+Disease,MONDO_0005090,schizophrenia
+Disease,MONDO_0004975,Alzheimer disease
+Disease,HP_0100543,Cognitive impairment
+Disease,MONDO_0005559,neurodegenerative disease
+Disease,EFO_0007948,HIV-associated neurocognitive disorder
+Disease,MONDO_0002039,cognitive disorder

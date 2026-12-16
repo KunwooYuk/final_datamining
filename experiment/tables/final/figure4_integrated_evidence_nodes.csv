@@ -1,0 +1,5 @@
+﻿evidence_category,source,key_finding,interpretation_boundary
+Direct evidence,PMID 28648819; mouse; abstract-level,Selected behavioral potentiation; cortical NR1 / CB1 expression changes reported.,Sequential exposure; no formal additivity/synergy test; mediation unestablished. The paper?s THC scope is not equated with the broad INCB entry.
+Supporting evidence,ChEMBL + UniProt; human target records,"PCP and dronabinol records map to CNR1 / Gene 1268; PCP has 2 AC50 records, both >30,000 nM; dronabinol has 34 mixed-endpoint records.",Assays are not matched. Target mapping does not provide a causal bridge to behavior.
+Biological context,CTD + AOP-Wiki,CTD cites the same PMID; AOP 12/13 developmental NMDAR-antagonist context differs from adult AOP 48 receptor-overactivation context.,CTD is not independent replication; no chemical-specific Event/KER assignment.
+Evidence gap,Integrated appraisal,No human AO 341 outcome or complete chemical-specific causal chain established.,Formal interaction class and chemical-specific AOP remain unestablished.

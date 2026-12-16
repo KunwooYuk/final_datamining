@@ -1,0 +1,11 @@
+﻿from_node,to_node,displayed_relationship,source_files,validation_or_limitation,evidence_class,displayed_in_figure
+INCB list entry,PubChem,CAS/CID/full InChIKey identity crosswalk,chemical_master.csv; mapping_validation.csv,Validated identity mapping; unresolved forms remain flagged,Identity only,True
+PubChem,ChEMBL molecule,Exact full InChIKey crosswalk,database_linkage_edges.csv,Exact-key links retained with row-level validation status,Identity only,True
+ChEMBL molecule,ChEMBL assay/target,Activity record links molecule to assay target,chembl_activities.csv; evidence_table.csv,Endpoint and assay conditions remain stratified,"Direct assay record, not adverse outcome",True
+ChEMBL target,UniProt,Target component/accession cross-reference,integrated_network_edges.csv; uniprot_proteins.csv,A complex target is not a single-protein measurement,Identifier cross-reference,True
+UniProt,NCBI Gene,Accession-to-gene cross-reference,uniprot_proteins.csv,Exact accession mapping in stored records,Identifier cross-reference,True
+UniProt,Reactome,Pathway membership,reactome_pathways.csv,Membership does not show chemical perturbation of the pathway,Pathway annotation,True
+CTD chemical,NCBI Gene,Literature-curated chemical-gene association,evidence_table.csv; integrated_network_edges.csv,Association is not causal evidence; PMIDs can be shared across records,Curated association,True
+CTD chemical,Disease term,Literature-curated chemical-disease association,evidence_table.csv; integrated_network_edges.csv,Not drawn in the figure to avoid clutter; retained in source graph,Curated association,False
+NCBI Gene,Disease term,Open Targets gene-disease association,evidence_table.csv; integrated_network_edges.csv,Gene-disease association does not prove chemical-caused disease,Curated association,True
+CTD record,PubMed,PMID citation attached to curated CTD record,ctd_data_quality_audit.csv; evidence_table.csv,Same PMID across DBs is not independent replication,Literature citation,True

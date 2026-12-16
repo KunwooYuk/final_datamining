@@ -1,0 +1,8 @@
+﻿from_node,to_node,relationship,join_key,relationship_class,source_file
+INCB,PubChem,chemical identity crosswalk,CID / CAS / full InChIKey,Identifier mapping,data/processed/chemical_master.csv
+PubChem,ChEMBL molecule,chemical cross-reference,CID / structure crosswalk,Identifier mapping,data/processed/step04_3/chemical_entities.csv
+ChEMBL molecule,ChEMBL target,measured activity record,Molecule ID / Target ID / Assay ID,Assay observation,data/processed/step04_3/chembl_activities.csv
+ChEMBL target,UniProt,target-component cross-reference,Target ID / accession,Protein identity,data/processed/step04_3/chembl_target_components.csv
+UniProt,NCBI Gene,protein-to-gene cross-reference,Accession / Gene ID,Identifier mapping,data/processed/step04_3/uniprot_proteins.csv
+UniProt,Reactome,pathway membership,Accession / Reactome pathway ID,Pathway annotation,data/processed/step04_3/reactome_pathways.csv
+CTD,Gene / Disease,curated literature association,CTD chemical / Gene / disease IDs,Curated association,data/processed/step04_3/ctd_chemical_gene_interactions.csv; ctd_chemical_disease.csv

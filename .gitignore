@@ -1,0 +1,71 @@
+# Python runtime and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local credentials and per-machine configuration
+.env
+.env.*
+credentials*.json
+*_api_key*
+config.local.yaml
+
+# Temporary operating-system/editor files
+.DS_Store
+Thumbs.db
+*.tmp
+# Public-release hold: local-only inputs pending rights review (see report_input_manifest.csv)
+/data/processed/chemical_master.csv
+/data/processed/manual_review_queue.csv
+/data/processed/mapping_validation.csv
+/data/processed/step04_3/aop_case_applicability.csv
+/data/processed/step04_3/ctd_chemical_disease.csv
+/data/processed/step04_3/ctd_chemical_gene_interactions.csv
+/data/raw/incb/INCB_수업안내.md
+/experiment/figures/final/figure1_database_integration.png
+/experiment/figures/final/figure2_species_data_coverage.png
+/experiment/figures/final/figure3_aop12_biological_mechanism.png
+/experiment/figures/final/figure4_integrated_evidence_appraisal.png
+/experiment/step05_fix_summary.md
+/experiment/tables/aop_step02_final_audit.csv
+/experiment/tables/final_claim_validation.csv
+/experiment/tables/final_figure_review.csv
+/experiment/tables/final_rubric_audit.csv
+/experiment/tables/literature_validation.csv
+/experiment/tables/step05_final/biological_process_interaction_evidence_map_data.csv
+/experiment/tables/step05_final/simplified_network_edges.csv
+/experiment/tables/step05_simplified/table1_database_extraction_summary.csv
+/데이터마이닝-채점기준표.txt
+/Downloads/w14-1-Final_Project_Network_Review_KO_v2 (1).pdf
+/data/processed/aop_events.csv
+/data/processed/aop_kers.csv
+/data/processed/aop_scope_notes.csv
+/data/processed/aops.csv
+/data/processed/step04_3/database_linkage_edges.csv
+/data/processed/step04_3/evidence_table.csv
+/data/processed/step04_3/pubmed_records.csv
+/data/processed/step04_3/chembl_target_components.csv
+/experiment/tables/step05_final/case_evidence_source_data.csv
+/experiment/tables/target_selection_audit.csv
+/data/processed/step04_3/literature_case_appraisal.csv
+/data/processed/step04_3/opentargets_target_disease_associations.csv
+/data/processed/step04_3/chembl_molecules.csv
+# User-confirmed instructor-provided assignment materials may be included in this course submission.
+!/Downloads/
+!/Downloads/w14-1-Final_Project_Network_Review_KO_v2 (1).pdf
+!/data/raw/
+!/data/raw/incb/
+!/data/raw/incb/INCB_수업안내.md
+!/데이터마이닝-채점기준표.txt
+
+# Internal backups and temporary report-authoring work; never submit
+/.archive/
+
+# Final project-created figures: include in educational GitHub submission with source-specific attributions documented in README.md
+!/experiment/figures/final/figure1_database_integration.png
+!/experiment/figures/final/figure2_species_data_coverage.png
+!/experiment/figures/final/figure3_aop12_biological_mechanism.png
+!/experiment/figures/final/figure4_integrated_evidence_appraisal.png
+

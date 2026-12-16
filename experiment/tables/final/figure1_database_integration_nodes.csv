@@ -1,0 +1,12 @@
+﻿database,data_object,identifier_or_content
+INCB,List entry,substance / schedule
+PubChem,Chemical record,CID / CAS / InChIKey
+ChEMBL molecule,Chemical / assay,Molecule ID / Assay ID
+ChEMBL target,Assay target,Target ID
+UniProt,Protein,Accession
+NCBI Gene,Gene,Gene ID
+Reactome,Pathway,Pathway ID
+CTD,Curated relation,Chemical / Gene / Disease IDs
+Gene / Disease concepts,Curated concepts,Gene / disease identifiers
+PubMed,Literature,PMID / DOI
+AOP-Wiki,AOP structure,AOP / Event / KER IDs

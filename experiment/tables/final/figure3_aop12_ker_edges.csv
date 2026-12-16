@@ -1,0 +1,9 @@
+﻿aop_id,ker_id,upstream_event_id,upstream_event,downstream_event_id,downstream_event,adjacency,evidence_level,quantitative_understanding,source_url
+12,229,201,"Binding of antagonist, NMDA receptors",195,"Inhibition, NMDARs",adjacent,High,,https://aopwiki.org/relationships/229
+12,213,195,"Inhibition, NMDARs",52,"Decreased, Calcium influx",adjacent,Moderate,,https://aopwiki.org/relationships/213
+12,347,52,"Decreased, Calcium influx",381,Reduced levels of BDNF,adjacent,Low,,https://aopwiki.org/relationships/347
+12,353,381,Reduced levels of BDNF,55,"Increase, Cell injury/death",adjacent,Low,,https://aopwiki.org/relationships/353
+12,365,55,"Increase, Cell injury/death",188,Neuroinflammation,adjacent,Moderate,,https://aopwiki.org/relationships/365
+12,208,188,Neuroinflammation,352,"N/A, Neurodegeneration",adjacent,Low,,https://aopwiki.org/relationships/208
+12,1069,352,"N/A, Neurodegeneration",341,"Impairment, Learning and memory",adjacent,High,,https://aopwiki.org/relationships/1069
+12,207,352,"N/A, Neurodegeneration",188,Neuroinflammation,adjacent,Moderate,,https://aopwiki.org/relationships/207

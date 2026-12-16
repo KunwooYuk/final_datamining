@@ -1,0 +1,8 @@
+﻿panel,from_node,to_node,visual_style,relationship_meaning,source
+A,PCP once at P7,Delta-9-THC P55-80,solid arrow,within-study sequential exposure order,PMID 28648819
+A,Delta-9-THC P55-80,Selected behavior potentiation; NR1/CB1 expression changes,solid arrow,reported observation in focal study; not formal synergy,PMID 28648819
+A,Selected behavior potentiation; NR1/CB1 expression changes,AO 341 relevance / synergy unclassified / no full AOP,dashed line,analyst interpretation / evidence boundary,literature_validation.csv
+B,Ethanol before IV cocaine,Cocaethylene 17짹6%; urinary benzoylecgonine decreased,solid arrow,direct PK observations,PMID 14636972
+B,Cocaethylene 17짹6%; urinary benzoylecgonine decreased,PK interaction; not AO341 or formal synergy,dashed line,study interpretation / scope boundary,literature_validation.csv
+C,CYP2B6 variation,"Methadone PK difference, especially S-methadone",solid arrow,guideline-supported PK association,PMID 38863207
+C,"Methadone PK difference, especially S-methadone",No routine genotype-based standard dose change; no individual probability,dashed line,clinical guidance and boundary,PMID 38863207

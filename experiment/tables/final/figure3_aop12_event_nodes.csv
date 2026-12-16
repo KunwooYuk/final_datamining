@@ -1,0 +1,9 @@
+﻿aop_id,event_id,role,official_event_name,display_label,display_biological_scale_interpretive,source_url
+12,201,MIE,"Binding of antagonist, NMDA receptors",NMDAR antagonist binding,Molecular,https://aopwiki.org/events/201
+12,195,KE,"Inhibition, NMDARs",NMDAR inhibition,Molecular,https://aopwiki.org/events/195
+12,52,KE,"Decreased, Calcium influx",Decreased calcium influx,Cellular,https://aopwiki.org/events/52
+12,381,KE,Reduced levels of BDNF,Reduced BDNF levels,Molecular,https://aopwiki.org/events/381
+12,55,KE,"Increase, Cell injury/death",Increased cell injury / death,Cellular,https://aopwiki.org/events/55
+12,188,KE,Neuroinflammation,Neuroinflammation,Neuroimmune process,https://aopwiki.org/events/188
+12,352,AO,"N/A, Neurodegeneration",Neurodegeneration,Tissue-level outcome,https://aopwiki.org/events/352
+12,341,AO,"Impairment, Learning and memory",Impaired learning and memory,Functional outcome,https://aopwiki.org/events/341

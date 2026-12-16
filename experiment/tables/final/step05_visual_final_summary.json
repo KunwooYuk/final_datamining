@@ -1,0 +1,35 @@
+{
+  "api_calls": 0,
+  "incb_records": 373,
+  "activity_records": 4488,
+  "species_counts": {
+    "Human": {
+      "records": 755,
+      "percent": 16.823
+    },
+    "Mouse": {
+      "records": 229,
+      "percent": 5.102
+    },
+    "Rat": {
+      "records": 2931,
+      "percent": 65.307
+    },
+    "Other / unknown": {
+      "records": 573,
+      "percent": 12.767
+    }
+  },
+  "aop_event_rows_all": 27,
+  "aop_unique_event_ids_all": 17,
+  "aop_ker_rows_all": 29,
+  "aop12_event_rows": 8,
+  "aop12_ker_rows": 8,
+  "evidence_rows": 38863,
+  "linkage_rows": 18543,
+  "full_network_nodes": 80,
+  "full_network_edges": 123,
+  "pcp_cnr1_records": 2,
+  "dronabinol_cnr1_records": 34,
+  "claim_boundary": "Coverage is not toxicity/risk; database associations are not causal; chemical-specific AOP and formal synergy/additivity remain unestablished."
+}

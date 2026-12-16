@@ -1,0 +1,13 @@
+# Analysis stack versions are carried from the research environment; the formatter dependency subset was installed and tested in isolated .venv on Windows with Python 3.14.7.
+requests==2.34.2
+beautifulsoup4==4.15.0
+pandas==3.0.5
+numpy==2.5.3
+openpyxl==3.1.5
+matplotlib==3.11.2
+networkx==3.7
+seaborn==0.13.2
+python-docx==1.2.0
+Pillow==13.0.0
+lxml==6.2.1
+typing_extensions==4.16.0
