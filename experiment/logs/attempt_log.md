@@ -562,6 +562,13 @@ Backed up the STEP 10 source Markdown, existing STEP 10 DOCX, and formatter unde
 - No external workspace was deleted or checked outside `D:/final_datamining/`. The external STEP 07 backup and STEP 08 run workspace mentioned in preserved history remain deletion-eligibility NOT VERIFIED. No GitHub commit or upload occurred.
 - Final disposition: local project organization CONDITIONAL PASS; report finalization CONDITIONAL PASS; GitHub publication NOT READY until Skill/report provenance is resolved and a rights-cleared public allowlist is approved.
 
+## FINAL REPRODUCIBILITY TEST and SKILL OPTIMIZATION — 2026-12-18
+
+- A one-session GitHub-only Solar Pro 4 report reproduction was completed from commit `4e15f42ca38cef100c172e226839f88693dfae0a` using OpenCode because OMX was unavailable. The existing canonical report was excluded from Solar inputs. The generated report was not promoted.
+- The generated DOCX passed structural and Microsoft Word rendering checks (12 pages, 11 pt, four embedded Figures, Table 1 kept to one page). Content review identified misplaced Figures 1–2, an incorrect lead-author attribution for PMID 38863207, a truncated CTD URL, and a missing numbered ChEMBL citation in the Figure 2 caption. The report also remained essentially the same length as the canonical report (4,992 versus 5,013 words). See the dated entry in `experiment/logs/ai_validation_log.md` for output hashes and execution details.
+- The canonical Skill was then optimized to address those observed reproduction failures while preserving its approved research scope, numerical results, and scientific interpretation rules. Its word count changed from 8,121 to 8,208 (+87 words): repeated quantitative values and placement instructions were consolidated while citation, source, placement, and same-session concision checks were made explicit. The prior Skill is preserved at `.archive/skill_final_optimization_20261218/SKILL.md.pre_optimization`.
+- No report, Formatter, research data, analysis result, or Figure was modified. No new Solar run, commit, or push was performed.
+
 ## FINAL SUBMISSION ??2026-12-17
 
 - Hash-verified STEP 10 Solar-authored report pair and actual STEP 10 Skill snapshot. Promoted report contents unchanged to canonical report filenames and restored that exact Skill snapshot as canonical. Existing canonical STEP 07 pair and Skill v2 were already preserved under `.archive/`; the active STEP 10 versioned report copies were removed only after their identical `.archive/step10_layout/*.bak` copies were confirmed.
