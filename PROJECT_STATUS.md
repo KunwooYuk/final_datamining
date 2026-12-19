@@ -179,3 +179,11 @@ The authoring Skill requires 57 Manifest paths, all of which exist in the GitHub
 - Formatter reproduction using an archive-only output succeeded: 10 rendered pages, 11 pt body, figure embedding and structure checks passed. Advisory length warnings were retained; no validation threshold was weakened. This test output is not the approved report. Full-page visual raster inspection remains NOT VERIFIED.
 - Manifest now contains 94 entries and 59 unique paths carrying a Required qualifier; all 59 exist locally. Seven required paths are newly added to the repository candidate: the verified reference registry, psychiatric/PGx summary, final figure manifest, three current composite Figures, and their generator.
 - Current publication changes are explicitly scoped to the approved report pair, report Skill/Formatter paths, final figure assets/generator/manifests, README instructions, and audit logs. No Solar call, scientific data analysis, or report prose edit was made. No GitHub operation has occurred yet.
+
+
+### FINAL SUBMISSION publication verified (2026-12-20)
+
+- Commit `c263d1253534c6de4c6a9c73e6cfbefa567014fd` was pushed successfully to `origin/main`; a fresh fetch confirmed local HEAD and remote main are identical. GitHub shows the repository as Public and renders the updated root README.
+- Remote main contains 101 files totaling 36,436,936 bytes. All 59 unique Required-qualified Manifest paths exist remotely. The 17-file release commit contained 7 new files and 10 updates; it deleted no tracked files. `.archive`, `.venv`, temporary formatter output, and superseded local helper assets were excluded.
+- Remote Git blobs for all 17 changed paths match the local Git-clean content; the approved DOCX, Markdown, current Skill, Formatter, and all four current Figure images match byte-for-byte.
+- The report remained unchanged after the successful isolated Formatter check; Solar was not rerun. The working tree is clean.
