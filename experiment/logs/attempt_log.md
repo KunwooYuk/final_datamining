@@ -437,7 +437,7 @@ Read the UTF-8 course guide directly. Confirmed that INCB rows are not unique co
 
 - Preserved the research source directory; copied files only. Restored all 21 extant missing Required Manifest assets (17 data/table/course-summary inputs plus four final PNGs) and the exact instructor review PDF from the user Downloads folder. Corrected that local-only pseudo-path to the actual repository-relative `Downloads/` location in the staging Manifest.
 - Restored 14 additional saved inputs referenced by the README-documented offline analysis/figure scripts where source copies existed (12 principal inputs plus ChEMBL target components and Figure 4 case-evidence source data). Added corresponding Manifest rows for these reproduction-only inputs. No script was executed.
-- Figure 1?4 SHA-256 values match the source; PNG signatures/IHDR dimensions were validated. Required Manifest paths resolve locally. The source directory inventory remains unmodified.
+- Figure 1 through 4 SHA-256 values match the source; PNG signatures/IHDR dimensions were validated. Required Manifest paths resolve locally. The source directory inventory remains unmodified.
 - Explicit `.gitignore` entries now exclude local/public-rights-pending inputs. `git ls-files` remains empty; no commit or upload. Ignore rules do not establish permission.
 - Current upstream terms reviewed for Upstage, CTD, PubMed and AOP-Wiki. External AI transmission was not performed: Upstage/API mode and account configuration are not established, and source-specific rights remain unresolved for multiple assets.
 - Static dependency check found the README analysis script's saved-data inputs present. The Figure-generation script still has a missing saved input, `data/processed/step04_3/chembl_target_components.csv` was restored; final static check should confirm no remaining direct inputs. Formatter remains unbuilt.
@@ -451,7 +451,7 @@ Read the UTF-8 course guide directly. Confirmed that INCB rows are not unique co
 
 ## STEP 07-FINAL preflight ? 2026-12-15 (blocked before Formatter/Solar)
 
-- Rechecked 53 Required Manifest entries: all exist locally. CSV/JSON/PDF/PNG structural checks found no malformed required inputs; Figure 1?4 hashes match the preserved source and all four PNGs decoded successfully. Static input-path checks for the README offline analysis and final-figure scripts resolve. No analysis code was run.
+- Rechecked 53 Required Manifest entries: all exist locally. CSV/JSON/PDF/PNG structural checks found no malformed required inputs; Figure 1 through 4 hashes match the preserved source and all four PNGs decoded successfully. Static input-path checks for the README offline analysis and final-figure scripts resolve. No analysis code was run.
 - Git-filtered checkout check: 22 required entries are omitted by public-hold ignore rules; no files are currently tracked. Therefore GitHub-only reproduction is not available from the present public-safe file set.
 - OpenCode config declares `upstage/solar-pro4` and `https://api.upstage.ai/v1`; no model request, auth test, or provider usage call was made. Provider/account service mode is unverified.
 - External transmission authorization remains unresolved for course-provided rubric/guide/review PDF, CTD-derived files, PubMed abstract-derived records, AOP-Wiki page-specific material, and derived evidence dependent on those sources. Per the task gate, stopped before Formatter creation, environment setup, and Solar execution.
@@ -460,7 +460,7 @@ Read the UTF-8 course guide directly. Confirmed that INCB rows are not unique co
 
 ## STEP 07-FORMATTER ? 2026-12-15
 
-- Created fixed `report/build_report.py`; it formats Markdown only and contains no report content. It validates the six report sections, Table 1, model attribution, exact Figure 1?4 syntax/captions/paths, unique figure IDs, in-text citation/reference agreement, embedded image count, DOCX ZIP/openability, 11 pt Normal style, and rendered page cap. It refuses to overwrite an existing deliverable and writes via a validated temporary DOCX.
+- Created fixed `report/build_report.py`; it formats Markdown only and contains no report content. It validates the six report sections, Table 1, model attribution, exact Figure 1 through 4 syntax/captions/paths, unique figure IDs, in-text citation/reference agreement, embedded image count, DOCX ZIP/openability, 11 pt Normal style, and rendered page cap. It refuses to overwrite an existing deliverable and writes via a validated temporary DOCX.
 - Created repository-local `.venv` on Windows using Python 3.14.7. Installed only `python-docx==1.2.0`, `Pillow==13.0.0` and their resolved dependencies (`lxml==6.2.1`, `typing_extensions==4.16.0`); updated `requirements.txt`. Shared Python environment unchanged.
 - Synthetic test DOCX: one table, four embedded existing PNGs, correct aspect ratios, page field, 11/14/12 pt styles; Microsoft Word paginated it to 3 pages. Seven negative cases were caught (missing figure directive/file, wrong path, duplicate figure, missing citation, mismatched references). Overwrite protection and >20-page rejection passed. CLI also succeeded when invoked from outside the repository root. Temporary test documents were removed.
 - Updated README, report status note, Skill formatter invocation, PROJECT_STATUS, and AI validation log. No actual report Markdown/DOCX, Solar request, PDF, analysis execution, package changes to shared Python, GitHub upload, or commit was made.
@@ -578,3 +578,117 @@ Backed up the STEP 10 source Markdown, existing STEP 10 DOCX, and formatter unde
 - Current Git index: no tracked files; no commit, push, or upload. Windows reproduction passed for report formatting and Word pagination. Analysis reproduction from Git-filtered files, Linux/WSL, and provider telemetry remain unverified.
 
 
+
+
+## 2026-12-19 ? FINAL RECOVERY Solar report reproduction
+
+- **Purpose:** Diagnose the prior GitHub-only DOCX generation failure, reconcile report-authoring inputs and references, and run one fresh Solar Pro 4 report with at most two model-authored corrections.
+- **Source workspace:** GitHub-only clean clone, commit `f8071f9491d6fa7472043a6d8bea0e679d292bd4`; comparison report excluded from Solar authoring inputs.
+- **Input scope:** 40 manifest rows marked Solar-direct; 42 project files in the isolated authoring copy before generated report/cache. The earlier successful run's 92-file count is in its log, but its exact path list is not preserved. The failed archive's 41-file count omitted PubMed citation records. Verified citation metadata was provided through the reference registry; raw PubMed export/abstract payload was not sent. No local project-only file was used to supplement the GitHub clone.
+- **Skill/formatter:** Solar read Skill SHA-256 `63898D47E2BD0A1AF10CA080B47FE7F88361ECA72F31A23E8EB8CF84EC75B537` (3,360 words); the fixed formatter SHA-256 is `5DD16A798B4F5B62E547BFF5EC770513901EBFB560C91BA983861F6030E02350`.
+- **Model/runtime:** OpenCode 1.19.5, `upstage/solar-pro4`, requested `max`; model config reports context 524,288 and output 131,072. Provider-effective context/telemetry unverified. OMX unavailable. No model fallback observed.
+- **Prompt:** `Read the provided SKILL.md and follow its instructions to generate the research report using the supplied repository files.`
+- **Attempts:** One initial report-generation call plus two bounded Solar corrections in the same session. Initial direct write was denied by path-scoped permission mismatch; the complete response was preserved without content changes. After narrowly allowing only the report output path, Solar performed correction 1 (section routing/table structure/heading/encoding) and correction 2 (formatter-required model disclosure and one supported citation). No Codex report-body authorship or edits.
+- **Output:** `report_content.md`, SHA-256 `1FE04CB9B7F3BEF4B8B524BB4EA56F51A6FC0A629A352DDC1D8F83B73CC16D9F`; `report.docx`, SHA-256 `C3264CBA6B131FCBE9EB827642F26C7A143CD91E9B87809CF28CD6F033A44C98`. DOCX formatter exit code 0.
+- **Validation:** Structural validation passed; 4 original figures embedded; Table 1 has 5 columns and remains on one page; body style 11 pt; A4 and 20 mm margins; Word pagination 13 pages. Figure directives routed/order checked. Citation/reference number sets [1]?[25] match. KER 353 validated as Event 381 ? Event 55, Low. Figure 2 cites ChEMBL. Full manual raster review was not completed.
+- **Length:** 4,592 body + 829 references = 5,421 words; advisory upper limit 4,150 exceeded by 1,271 (WARNING only). 13 pages meets the hard 20-page limit; advisory 8?10 page target not met.
+- **Reference registry:** PMID 32163506 title corrected to verified `Δ9` metadata; registry SHA-256 `C84AEEB31AAA61FBC451A1702A06537A7C862E4D0DBAC39C141A69C7A584AFB1`.
+- **No changes:** Existing final report, its source Markdown, study data/results and original Figures remain protected. No Solar rerun beyond the two corrections, no new research, and no GitHub commit/push.
+
+## STEP FINAL Abstract candidate (2026-12-19)
+
+| Stage | Result |
+|---|---|
+| Skill/Formatter | Added Abstract placement and 150-200-word validation to the existing Skill/Formatter. Formatter SHA-256: `BD76B4FA042836F391E3A71E0FB4A941E4BC4A7A44A21AE63021D4CC9D62430B`; Skill SHA-256: `3E046C553F74C47D5409F6940D21E0D184AEB5390C04AD1C050CCCF20F475E16`. |
+| Solar execution | Upstage Solar Pro 4 (`upstage/solar-pro4`), OpenCode 1.19.5, requested variant `max`; context metadata 524,288, effective provider context unverified. Initial tool writes failed on scoped path permissions. Solar subsequently returned Abstract text; the selected final response was 170 whitespace-delimited words (173 by Formatter visible-text tokenization) and includes the verified `[2]` citation. |
+| Body preservation | Solar response inserted mechanically; no body prose was edited. Removing the Abstract block exactly reproduces the supplied 5,421-word Markdown. |
+| Formatter and Word | Formatter exit 0; final DOCX SHA-256 `B48B26FDEB8E822E053703038F8EB083061D5CF84D7AADAB00A2BBB9E4A8F2D8`; Microsoft Word reports 13 pages. Table 1 spans page 2 only. Figures 1-4 are on pages 4/5/6/9 with captions on the same pages; four embedded PNG hashes match source. |
+| Review outputs | `D:/final_datamining_recovery_review/report_content_stepfinal.md` (SHA-256 `167EBDA18B902AD735BF86696EFF8FC948F7C2AEB583D3160805E6A94C9C1011`) and `D:/final_datamining_recovery_review/report_stepfinal_final.docx`. The original recovery source and canonical STEP 10 report remain preserved. |
+| Limitations | Total 5,595 words; above the 4,150 advisory guidance by 1,445, warning only. Page maximum and body format pass. No complete new bibliography audit, manual all-page screenshot review, OMX test, or GitHub update. |
+### STEP FINAL selected candidate (2026-12-19)
+
+The later Abstract revision added `[1]` for official AOP 12 and retained `[2]` for PMID 28648819. The selected Solar paragraph is 171 whitespace-delimited words (173 by Formatter). Final pair: `D:/final_datamining_recovery_review/report_content_stepfinal.md` SHA-256 `23B623F9B778637A88109DCAA8E5E4C3E5B7D8187104A5487D09420F903ADD72`; `D:/final_datamining_recovery_review/report_stepfinal_abstract_final.docx` SHA-256 `35001955562B3ED08CC3E18F601535DB8876BC5DB403D91B2EE52B5286244CCC`. Word reports 13 pages. Earlier DOCX iterations are retained but superseded.
+## STEP FINAL — 실행·교정 기록 (2026-12-19)
+
+- 전체 Skill 최적화 후 backup `D:/final_datamining/.archive/step_final_compression_20261219/skill__evidence-report__SKILL.md`와 비교했다. 기존 3,448단어/172행/ SHA-256 `3E046C553F74C47D5409F6940D21E0D184AEB5390C04AD1C050CCCF20F475E16`; 수정본 2,770단어/144행/SHA-256 `2022D77EA7079C2B2B24BBD02D40079E1BC5341C4DFC8D5F6AB0BC32E94D980D`.
+- Formatter의 보고서 단어 예산 및 Abstract 감사를 수정했다. Abstract는 150–180단어로 별도 집계되고 전체에도 포함된다. 섹션·캡션·전체 분량 초과는 경고이며 문서 생성을 차단하지 않는다. Formatter SHA-256 `6F07CC174CFC0F66C95020949D44DE0978A34FAD5922BD419E484BA879588A8F`.
+- 실제 Solar 모델은 `upstage/solar-pro4`; requested/applied variant `max`가 sanitized session에서 확인됐다. configured context limit 524,288; 실제 요청별 context 사용량은 미확인. 최초 편집은 권한 거부 12건으로 중단했고, 로컬 작업 폴더에 한정한 설정으로 교정 후 진행했다.
+- 사용자 제공 1차 프롬프트를 사용했다. 후속 Solar 교정은 분량 감사(초기 결과 5,669), 이후 5,302/4,969단어 감사, Formatter citation mismatch(Reference [23] 미인용), Figure 3 KER 중복 문제를 전달했다. 수정 패스별 JSONL은 `D:/final_datamining_final_review/solar_run*.jsonl`에 보존했다.
+- 최초 결과 감사 순서: baseline 5,573 → 첫 저장 결과 5,669 → 교정 5,302 → 4,969 → 인용 교정 4,911 → Figure 3 중복 교정 최종 4,857. 모든 수정은 Solar 세션에서 수행했으며, Codex는 보고서 본문 문장을 수정하지 않았다.
+- 최종 Formatter 실행은 성공했고 경고는 섹션 예산·캡션 길이 초과뿐이다. Reference 번호 일치, Figure 1–4 및 Table 1, 본문 11pt, Word 13페이지 검증은 통과했다. 사용자가 검토하기 전까지 canonical pair/GitHub는 변경하지 않는다.
+
+
+## STEP FINAL ? Human-centered report redesign (2026-12-20)
+
+- Preserved baseline hashes and copies before work under `.archive/final_editorial_review/`; baseline canonical report SHA-256 values remain unchanged (Markdown `78209CC7449F5353C7DD0AE64FA3C9374B47887F17CB3A17F70C9F1592AA551F`, DOCX `B1216CEE887A951423F40DACA83ED2C5A7E2A4FAD0B8CC3ACA23BF3198611757`). Original Figure 1 through 4 PNG hashes also match the snapshot.
+- Solar OpenCode execution: `upstage/solar-pro4`; requested reasoning `max`; configuration advertised context 524,288. Effective per-call context usage not verified; OMX unavailable. Exact first prompt: `Read the provided SKILL.md and follow its instructions to generate the research report using the supplied repository files.` Same-session corrections followed; no Codex report prose edits.
+- Final Solar Markdown SHA-256 `09B5AFF828EF9BD37A290E54FFFAD129BEBCCF636809B277F74B2154B69FB76F`; copy hash matches isolated workspace. Final DOCX SHA-256 `10554D3305AB1A30DA73EF2788D84CA711348D78BFC5762BE857652E19C9D3E9`; Word count 9 pages. Final Word render images are in `.archive/final_editorial_review/final_pages_final/`.
+- Fixed formatter reports 2,988 words, 190-word Abstract, citations/references structurally matched, 4 ordered figures and 3 tables; body 11 pt; formatter status passed with advisory budget warnings.
+- Figure script rerun with project `.venv` using pinned pandas 3.0.5 and Matplotlib 3.11.2. Recreated new PNG hashes match the DOCX embeds. Original PNGs were not overwritten.
+- Modifications are limited to Skill, Formatter, three added review PNGs and their generator, figure/input manifests, and review/log documentation. Existing research results, Reference Registry, canonical report pair and original Figure PNGs are preserved. No GitHub operation performed.
+
+
+### Final bounded correction record
+
+Solar received three narrowly scoped follow-up requests in the same `upstage/solar-pro4` session after the initial report: (1) remove the explicit answer label, shorten repeated Section 5/Table 2 prose and captions; (2) remove redundant prose around Tables 2 and 3; (3) add one concise interpretation sentence beneath 5.2. All edits were applied by Solar to the isolated review Markdown. The final local DOCX was rebuilt with the existing project formatter. A formatter-only rule then kept prose paragraphs up to 160 visible tokens together when possible; the 149-word paragraph no longer splits across pages. Final output is 9 Word-rendered pages.
+
+
+### Final editorial refinement - review-only run
+
+- Solar model: `upstage/solar-pro4`; OpenCode session `ses_d70461183ffeRN81dugcYXHc3e`; requested reasoning `max`; effective context NOT VERIFIED.
+- This was an editorial refinement using a supplied report draft, not a blind Skill-only reproduction. The initial bounded edit and same-session corrections were performed by Solar; Codex did not author or edit report prose.
+- During output handling, a copy command accidentally replaced the isolated workspace draft with the canonical Markdown. The canonical file was not modified. Solar's completed content was recovered from the OpenCode session export, reconstructed using the actual Solar write input and completed Solar edit operations, and verified byte-identical to the review Markdown.
+- Formatter validation passed; final DOCX is 10 Word pages, body 11 pt, 4 embedded figures, 3 tables. Word export-to-PDF stalled, so full page raster visual inspection is NOT VERIFIED.
+- Review Markdown SHA-256 `b3c5c97dac8c6f4ae39a30b70ed087afbf44f9fdd2bc368732935e03d058d1c7`; DOCX SHA-256 `509a3d00b55eea35d01150bbbac77a3b735e6512c7d948e57e9a249306ce21b9`.
+- Canonical report pair remains unchanged. No GitHub commit or push. Overall status CONDITIONAL PASS.
+
+
+### FINAL REPORT POLISH (2026-12-20)
+
+- Input basis: latest review Markdown at `.archive/final_submission_review/report_content.md` and its paired review DOCX; generated output is review-only.
+- Solar: `upstage/solar-pro4` via OpenCode, requested `--variant max`; effective context not verified. Initial prompt: `Read the provided SKILL.md and follow its instructions to generate the research report using the supplied repository files.` Solar made the Abstract, emphasis, and editorial changes in its file-edit tools. Formatter execution was local with the project Python.
+- OpenCode initially did not find a root-level `SKILL.md`; it then read `skill/evidence-report/SKILL.md`. An initial lookup for the psychiatric/PGx summary filename failed; Solar located the actual file under `experiment/tables/final/`. No data was missing. Bash/Python tool calls inside OpenCode were denied by the isolated config; Solar file writes succeeded, and Codex ran the formatter locally. No broad permissions were granted.
+- Formatter first rejected Abstract at 217 tokens and unmatched reference [22]. Solar corrected Abstract to 193 tokens and cited the project AOP source table [22] in Section 3. Formatter then passed structural/citation checks. Advisory word-budget warnings remain.
+- Solar also added limited bold emphasis to Section 2 identifier results and Table 3 psychiatric/PGx findings. References were unchanged.
+- Final Markdown SHA-256 `e2ec727b17b6056effd47e377deaa93435111516008748ab0679d03f57bb7e6c`; final DOCX SHA-256 `e8a8e7b1c34554c207441d36222e85cea74a878bf357a9e91e0d8655bde9bc82`. Final DOCX: 10 Word pages, 11 pt body, 3 tables and 4 embedded figures.
+- Table page map: Table 1 p.2; Table 2 p.7; Table 3 p.8. Figure/caption pages: Figures 1-2 p.3, Figure 3 p.4, Figure 4 p.5. Full page-image visual review NOT VERIFIED because PDF export stalled.
+- Protected canonical report pair unchanged (Markdown `78209cc7449f5353c7dd0ae64fa3c9374b47887f17cb3a17f70c9f1592aa551f`, DOCX `b1216cee887a951423f40daca83ed2c5a7e2a4fad0b8cc3aca23bf3198611757`). Original/display Figure hashes match the manifest. No canonical replacement and no GitHub operation.
+- Previous review DOCX was preserved as `report_before_final_polish.docx`; the intermediate pre-bold DOCX is `report_pre_bold.docx`.
+- Overall status CONDITIONAL PASS pending human visual review.
+
+
+### Figure provenance clarification (2026-12-20)
+
+- Final candidate image byte streams were compared against the preserved `report_final3.docx` baseline and match for all four images.
+- The current `experiment/tables/final_figure_manifest.csv` hashes differ from the report baseline/review images for Figures 1-3; Figure 4 matches. The manifest was not edited and no figure was regenerated. This is an existing provenance discrepancy, not a change in this final polish.
+- Review validation documents were corrected to distinguish baseline-image preservation from manifest-hash verification.
+
+
+### Final polish closeout (2026-12-20)
+
+- OpenCode was invoked with `upstage/solar-pro4 --variant max`. The first invocation checked the draft but made no edits; four bounded Solar edit passes then changed the Abstract, placed the existing project citation [22] on the AOP source-table statement, and added limited Markdown bold to existing Section 2 and Table 3 findings. The final draft was copied byte-for-byte from Solar's workspace.
+- Formatter warnings are advisory: Section 1 422 versus 300 guidance; whole document 2,472 versus 3,200-3,800 editorial range; Figure 4 caption 39 versus concise target. No minimum-length requirement or validation threshold was changed.
+- Microsoft Word confirmed 10 pages, tables 1-3 each on a single page, four inline figures, and figure/caption page pairing. Full-page visual inspection remains NOT VERIFIED because Word PDF export did not complete.
+- Updated review artifacts: `skill_before_after.md`, `report_comparison.md`, `validation_result.md`, and `figure_validation.md`. Figure provenance note: final embedded images match the preserved report_final3 baseline; the current Figure manifest differs for display Figures 1-3 and matches Figure 4.
+- Final candidate remains review-only. Canonical report pair remains unchanged; no GitHub commit/push.
+
+
+### FINAL SUBMISSION closeout (2026-12-20)
+
+- Resumed from the approved review candidate; no Solar process was running. Existing OpenCode and Word processes were observed but not terminated. Local `HEAD` and `origin/main` were both `f8071f9491d6fa7472043a6d8bea0e679d292bd4` before publication work. The existing `.archive/final_submission_review/pre_canonical_promotion/` backup contains 16 files (2,547,644 bytes).
+- Figure mismatch cause: the approved report uses the review-build image set under the local scientific-review archive. The then-current canonical Figure 1-3 files were produced by a later, smaller-type variant. The review-build script was adapted to write to canonical repository paths and to write its manifest under `experiment/tables/`. Regenerated Figures 1-3 byte-match the approved DOCX images; Figure 4 was already identical. No figure data or content was changed.
+- Approved DOCX promoted byte-for-byte: SHA-256 `e8a8e7b1c34554c207441d36222e85cea74a878bf357a9e91e0d8655bde9bc82`. The Solar Markdown was changed only in four image paths from local `.archive` paths to canonical `experiment/figures/final/` paths; reversing those four substitutions yields the original Solar Markdown byte-for-byte (original SHA-256 `e2ec727b17b6056effd47e377deaa93435111516008748ab0679d03f57bb7e6c`; repository Markdown SHA-256 `b838fe366b50f4bf241c975c2599a97300cda90a83e7de31b17e3b8f793cc091`).
+- Delivery Skill SHA-256 `846cc771e8f41e691ffdb84292c0e3a3a1f833175aab2ec9d03b4c02b5a378b0`; delivery Formatter SHA-256 `9ab34ba047ecd952b796211bf7b802992c49448cbd05a5378f0448041e148cf3`. Changes were limited to canonical Figure paths; report scientific prose was not changed. Final figure-generation script SHA-256 `5d79b8bdf3a362682bfeaaae3e9e01a8458a91e45ba0b8d3f33ba8cd6e133c6c`.
+- Final image SHA-256: F1 `bdf0cbb509bfa81e9adb5dbc48ccabe9c76d2ae7f5c4e18286fad3f78452bd25`; F2 `b2cfd13df96b6176f6c1dabb8b16317051dd5bc81b61610c51446f06ed3cdfa4`; F3 `749752460d04cf3fcf17c0d3f1a5b96d7fbbd4235839caab8a0dc8eb7c4d267f`; F4 `9477f92cf3eaba2df976fa841a1978240fc8e37df5edcd7e5e6e0f9575d6e5fd`.
+- The report-input manifest has 50 Required paths and 0 missing local paths after removing three superseded authoring-helper entries. Report registry, psychiatric/PGx summary, final Figure manifest, generator, final Figures, formatter, Skill, report, and logs are designated current inputs/support.
+- Final Word content remains the approved 10-page, 2,472-word report with 193-word Abstract, 4 figures, and 3 tables. Full-page raster review remains NOT VERIFIED (Word PDF export previously stalled); bibliography has not received a new external source audit.
+- Publication checks and exact explicit staging review are in progress; no Solar rerun or push has occurred at this log entry.
+
+
+### FINAL SUBMISSION pre-push verification (2026-12-20)
+
+- Approved report was promoted to `report/report.docx` without rebuilding; it remains SHA-256 `e8a8e7b1c34554c207441d36222e85cea74a878bf357a9e91e0d8655bde9bc82`. `report/report_content.md` is Solar-authored original text with only the four Markdown image paths normalized; SHA-256 `b838fe366b50f4bf241c975c2599a97300cda90a83e7de31b17e3b8f793cc091`.
+- Corrected Figure generator completed successfully. F1-F3 output hashes match the approved DOCX media and preserved baseline; F4 remains byte-identical. `final_figure_manifest.csv` now writes to `experiment/tables/` and records the canonical image paths.
+- Formatter reproduction using an archive-only output succeeded: 10 rendered pages, 11 pt body, figure embedding and structure checks passed. Advisory length warnings were retained; no validation threshold was weakened. This test output is not the approved report. Full-page visual raster inspection remains NOT VERIFIED.
+- Manifest now contains 94 entries and 59 unique paths carrying a Required qualifier; all 59 exist locally. Seven required paths are newly added to the repository candidate: the verified reference registry, psychiatric/PGx summary, final figure manifest, three current composite Figures, and their generator.
+- Current publication changes are explicitly scoped to the approved report pair, report Skill/Formatter paths, final figure assets/generator/manifests, README instructions, and audit logs. No Solar call, scientific data analysis, or report prose edit was made. No GitHub operation has occurred yet.
